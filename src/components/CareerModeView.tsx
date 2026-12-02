@@ -68,6 +68,7 @@ export interface CareerGameweek {
     viceCaptain?: CareerPlayer;
     transfersIn?: { id?: number; name: string; position?: string; costDisplay?: string }[];
     transfersOut?: { id?: number; name: string; position?: string; costDisplay?: string }[];
+    activeChip?: string | null;
   };
 }
 
@@ -231,19 +232,28 @@ export const CareerModeView = ({
             latestGw.humanComparison.viceCaptain.minutes = liveMap[latestGw.humanComparison.viceCaptain.id].minutes;
           }
 
+          const humanChipNorm = String(latestGw.humanComparison.activeChip || '').toLowerCase().trim();
+          const isHumanBB = humanChipNorm === 'bboost' || humanChipNorm === 'bb';
+          const isHumanTC = humanChipNorm === '3xc' || humanChipNorm === 'tc';
+
           // Active captain promotion for human
           if (latestGw.humanComparison.captain && latestGw.humanComparison.captain.minutes === 0 &&
               latestGw.humanComparison.viceCaptain && (liveMap[latestGw.humanComparison.viceCaptain.id]?.minutes || 0) > 0) {
             const capStarter = latestGw.humanComparison.startingXI.find(p => p.id === latestGw.humanComparison?.captain?.id);
             const vcStarter = latestGw.humanComparison.startingXI.find(p => p.id === latestGw.humanComparison?.viceCaptain?.id);
             if (capStarter) capStarter.multiplier = 1;
-            if (vcStarter) vcStarter.multiplier = 2;
+            if (vcStarter) vcStarter.multiplier = isHumanTC ? 3 : 2;
           }
 
           let humanGross = latestGw.humanComparison.startingXI.reduce((sum, p) => sum + (p.points || 0) * (p.multiplier || 1), 0);
 
-          // Auto-subs check if any starter featured with 0 mins
-          if (latestGw.humanComparison.bench && latestGw.humanComparison.bench.length > 0) {
+          // Bench Boost vs Auto-subs check
+          if (isHumanBB && latestGw.humanComparison.bench && latestGw.humanComparison.bench.length > 0) {
+            latestGw.humanComparison.bench.forEach(b => {
+              b.multiplier = 1;
+              humanGross += b.points || 0;
+            });
+          } else if (latestGw.humanComparison.bench && latestGw.humanComparison.bench.length > 0) {
             const usedSubIds = new Set<number>();
             latestGw.humanComparison.startingXI.forEach(starter => {
               if (starter.minutes === 0) {
@@ -715,39 +725,72 @@ export const CareerModeView = ({
           </div>
 
           {/* 2026/27 Two-Set Chip System HUD */}
-          <div className="bg-gradient-to-r from-purple-950/40 via-indigo-950/30 to-slate-950/60 p-3.5 rounded-2xl border border-purple-500/30 flex flex-col md:flex-row items-start md:items-center justify-between gap-3 shadow-sm">
-            <div className="space-y-1">
-              <div className="flex items-center gap-2">
-                <span className="inline-block w-2 h-2 rounded-full bg-purple-400 animate-pulse" />
-                <span className="text-xs font-black text-purple-300 uppercase tracking-widest">
-                  2026/27 Chip System: Set 1 Active (GW1–GW19)
-                </span>
-                <span className="text-[9px] font-extrabold px-1.5 py-0.2 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40 uppercase tracking-wider">
-                  GW19 Expiration Cutoff
-                </span>
-              </div>
-              <p className="text-[11px] text-slate-300">
-                Set 1 chips must be deployed before Gameweek 19 or they expire. All 4 chips held in reserve for high-xP/Double Gameweek execution. Fresh Set 2 unlocks in GW20.
-              </p>
-            </div>
+          {(() => {
+            const hudChips = data.chipInventory?.chips || [
+              { name: 'WC', label: 'Wildcard', status: 'AVAILABLE' as const },
+              { name: 'TC', label: 'Triple Captain', status: 'AVAILABLE' as const },
+              { name: 'BB', label: 'Bench Boost', status: 'AVAILABLE' as const },
+              { name: 'FH', label: 'Free Hit', status: 'AVAILABLE' as const }
+            ];
+            const currentSetLabel = data.chipInventory?.currentSet || 'Set 1 (GW1–19)';
+            const deadlineGw = data.chipInventory?.deadlineGw || 19;
+            const availableCount = hudChips.filter(c => c.status === 'AVAILABLE').length;
+            const isSet1Hud = deadlineGw <= 19;
 
-            <div className="flex items-center gap-1.5 flex-wrap">
-              {[
-                { id: 'WC', label: 'Wildcard' },
-                { id: 'TC', label: 'Triple Cap' },
-                { id: 'BB', label: 'Bench Boost' },
-                { id: 'FH', label: 'Free Hit' }
-              ].map(chip => (
-                <span 
-                  key={chip.id}
-                  className="px-2 py-0.5 rounded text-[9.5px] font-mono font-bold bg-slate-900 border border-emerald-500/40 text-emerald-300 flex items-center gap-1"
-                >
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                  {chip.label}
-                </span>
-              ))}
-            </div>
-          </div>
+            const hudSubtitle = availableCount === 0
+              ? isSet1Hud
+                ? 'All 4 Set 1 chips have been played. Already-used chips are locked out until fresh Set 2 unlocks in GW20.'
+                : 'All 4 Set 2 chips have been played for the 2026/27 campaign.'
+              : availableCount < 4
+                ? `${availableCount} of 4 chips remaining before GW${deadlineGw} cutoff. Already-played chips are automatically excluded from recommendations.`
+                : isSet1Hud
+                  ? 'Set 1 chips must be deployed before Gameweek 19 or they expire. All 4 chips held in reserve for high-xP/Double Gameweek execution. Fresh Set 2 unlocks in GW20.'
+                  : 'Set 2 chips active for GW20–GW38. Deploy before GW38 for Double and Blank Gameweek execution.';
+
+            return (
+              <div className="bg-gradient-to-r from-purple-950/40 via-indigo-950/30 to-slate-950/60 p-3.5 rounded-2xl border border-purple-500/30 flex flex-col md:flex-row items-start md:items-center justify-between gap-3 shadow-sm">
+                <div className="space-y-1">
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className={cn("inline-block w-2 h-2 rounded-full", availableCount > 0 ? "bg-purple-400 animate-pulse" : "bg-slate-500")} />
+                    <span className="text-xs font-black text-purple-300 uppercase tracking-widest">
+                      2026/27 Chip System: {currentSetLabel}
+                    </span>
+                    <span className="text-[9px] font-extrabold px-1.5 py-0.2 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40 uppercase tracking-wider">
+                      GW{deadlineGw} Expiration Cutoff
+                    </span>
+                  </div>
+                  <p className="text-[11px] text-slate-300">
+                    {hudSubtitle}
+                  </p>
+                </div>
+
+                <div className="flex items-center gap-1.5 flex-wrap">
+                  {hudChips.map(chip => {
+                    const isAvailable = chip.status === 'AVAILABLE';
+                    const shortLabel = chip.name === 'TC' ? 'Triple Cap' : chip.label;
+                    return (
+                      <span
+                        key={chip.name}
+                        className={cn(
+                          "px-2 py-0.5 rounded text-[9.5px] font-mono font-bold bg-slate-900 border flex items-center gap-1",
+                          isAvailable
+                            ? "border-emerald-500/40 text-emerald-300"
+                            : "border-slate-700/80 text-slate-500"
+                        )}
+                        title={isAvailable ? `${chip.label}: Available` : `${chip.label}: Used${chip.usedInGw ? ` in GW${chip.usedInGw}` : ''}`}
+                      >
+                        <span className={cn("w-1.5 h-1.5 rounded-full", isAvailable ? "bg-emerald-400" : "bg-slate-600")} />
+                        <span className={!isAvailable ? "line-through" : undefined}>{shortLabel}</span>
+                        {!isAvailable && chip.usedInGw && (
+                          <span className="text-[8.5px] text-amber-400/80 no-underline ml-0.5">GW{chip.usedInGw}</span>
+                        )}
+                      </span>
+                    );
+                  })}
+                </div>
+              </div>
+            );
+          })()}
 
           {/* Gameweek Step Timeline */}
           <div className="bg-slate-950 border border-fpl-border rounded-2xl p-3">
@@ -1298,9 +1341,17 @@ export const CareerModeView = ({
                         </div>
                       )}
                     </div>
-                    <span className="text-[10px] font-mono text-slate-400">
-                      Captain: <strong className={isHumanView ? "text-cyan-400" : isDynamicView ? "text-purple-400" : "text-emerald-400"}>{displayedCaptain?.web_name || 'Captain'} (2×)</strong>
-                    </span>
+                    {(() => {
+                      const isTCActive = isHumanView
+                        ? ['3xc', 'tc'].includes(String(activeGwData.humanComparison?.activeChip || '').toLowerCase()) || (displayedCaptain?.multiplier === 3)
+                        : activeGwData.chipActive === 'TC' || (displayedCaptain?.multiplier === 3);
+                      const capMult = isTCActive ? 3 : 2;
+                      return (
+                        <span className="text-[10px] font-mono text-slate-400">
+                          Captain: <strong className={isHumanView ? "text-cyan-400" : isDynamicView ? "text-purple-400" : "text-emerald-400"}>{displayedCaptain?.web_name || 'Captain'} ({capMult}×)</strong>
+                        </span>
+                      );
+                    })()}
                   </div>
 
                   {/* Starting XI List Cards / Loading Spinner */}
@@ -1316,7 +1367,12 @@ export const CareerModeView = ({
                       {displayedStartingXI.map((p) => {
                         const isCap = p.id === displayedCaptain?.id || p.isCaptain;
                         const isVc = (p.id === displayedViceCaptain?.id || p.isViceCaptain) && !isCap;
-                        const scoreDisplay = isCap ? p.points * 2 : p.points;
+                        const isTCActive = isHumanView
+                          ? ['3xc', 'tc'].includes(String(activeGwData.humanComparison?.activeChip || '').toLowerCase()) || (displayedCaptain?.multiplier === 3)
+                          : activeGwData.chipActive === 'TC' || (displayedCaptain?.multiplier === 3);
+                        const capMult = isTCActive ? 3 : 2;
+                        const effectiveMult = p.multiplier && p.multiplier > 1 ? p.multiplier : (isCap ? capMult : 1);
+                        const scoreDisplay = p.points * effectiveMult;
 
                         return (
                           <div 
@@ -1346,7 +1402,7 @@ export const CareerModeView = ({
                                   "px-1.5 py-0.2 rounded text-[8.5px] font-black",
                                   isHumanView ? "bg-cyan-500 text-slate-950" : isDynamicView ? "bg-purple-500 text-white" : "bg-emerald-500 text-slate-950"
                                 )}>
-                                  (C) 2×
+                                  (C) {capMult}×
                                 </span>
                               )}
                               {isVc && (
@@ -1366,14 +1422,14 @@ export const CareerModeView = ({
                                 <>
                                   <span className="text-[10px] text-slate-500">{p.costDisplay}</span>
                                   <span className="text-xs font-black min-w-[28px] text-right text-emerald-400">
-                                    {p.xP !== undefined ? `${(isCap ? p.xP * (activeGwData.chipActive === 'TC' ? 3 : 2) : p.xP).toFixed(1)} xP` : '—'}
+                                    {p.xP !== undefined ? `${(isCap ? p.xP * capMult : p.xP).toFixed(1)} xP` : '—'}
                                   </span>
                                 </>
                               ) : (
                                 <>
                                   {p.xP !== undefined && (
                                     <span className="text-[10px] text-slate-400">
-                                      Exp: <span className="text-slate-300 font-bold">{(isCap ? p.xP * (activeGwData.chipActive === 'TC' ? 3 : 2) : p.xP).toFixed(1)} xP</span>
+                                      Exp: <span className="text-slate-300 font-bold">{(isCap ? p.xP * capMult : p.xP).toFixed(1)} xP</span>
                                     </span>
                                   )}
                                   <span className="text-[10px] text-slate-500">{p.costDisplay}</span>
@@ -1395,12 +1451,19 @@ export const CareerModeView = ({
 
                 {/* Bench Section */}
                 <div className="mt-4 pt-3 border-t border-fpl-border/60">
-                  <div className="text-[10px] font-mono uppercase font-bold text-slate-400 mb-2">
-                    {isHumanView 
-                      ? (teamId === '532002' ? "Your Real Substitutes Bench" : "Real Substitutes Bench") 
-                      : isDynamicView 
-                      ? "Dynamic AI Substitutes Bench" 
-                      : "Substitutes Bench (Reserve GK + Ordered Priority)"}
+                  <div className="flex items-center justify-between gap-2 mb-2">
+                    <div className="text-[10px] font-mono uppercase font-bold text-slate-400">
+                      {isHumanView 
+                        ? (teamId === '532002' ? "Your Real Substitutes Bench" : "Real Substitutes Bench") 
+                        : isDynamicView 
+                        ? "Dynamic AI Substitutes Bench" 
+                        : "Substitutes Bench (Reserve GK + Ordered Priority)"}
+                    </div>
+                    {isHumanView && ['bboost', 'bb'].includes(String(activeGwData.humanComparison?.activeChip || '').toLowerCase()) && (
+                      <span className="text-[9px] font-mono font-black px-2 py-0.5 rounded bg-purple-500/25 text-purple-300 border border-purple-500/40 uppercase tracking-wider">
+                        Bench Boost Active · All 4 Score
+                      </span>
+                    )}
                   </div>
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                     {(() => {

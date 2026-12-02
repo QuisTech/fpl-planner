@@ -70,6 +70,7 @@ export interface CareerGameweek {
     viceCaptain?: CareerPlayer;
     transfersIn?: { id?: number; name: string; position?: string; costDisplay?: string }[];
     transfersOut?: { id?: number; name: string; position?: string; costDisplay?: string }[];
+    activeChip?: string | null;
   };
 }
 
@@ -218,6 +219,88 @@ export class CareerService {
 
   private static oracleCache = new Map<string, XPOracle>();
 
+  /**
+   * Reconstructs point-in-time player stats strictly from GW1..GW(targetGw-1) snapshots
+   * when replaying historical gameweeks, eliminating future minutes/injury/xG leakage.
+   */
+  private static buildPointInTimePlayers(baseData: any, targetGw: number): any[] {
+    const currentEventId = baseData.currentEventId || 1;
+    if (targetGw >= currentEventId || !Array.isArray(baseData.players)) {
+      return baseData.players || [];
+    }
+
+    const cumMins: Record<number, number> = {};
+    const cumStarts: Record<number, number> = {};
+    const cumPts: Record<number, number> = {};
+    const recentPts: Record<number, number[]> = {};
+    const formWindowStart = Math.max(1, targetGw - 4);
+
+    for (let g = 1; g < targetGw; g++) {
+      const statsFile = path.join(process.cwd(), `data/snapshots/gw_${g}/player_stats.json`);
+      if (!fs.existsSync(statsFile)) continue;
+      try {
+        const statsObj = JSON.parse(fs.readFileSync(statsFile, 'utf8'));
+        for (const idStr of Object.keys(statsObj)) {
+          const pid = Number(idStr);
+          const st = statsObj[idStr];
+          const mins = Number(st?.minutes || 0);
+          const pts = Number(st?.points || 0);
+          cumMins[pid] = (cumMins[pid] || 0) + mins;
+          if (mins >= 60) cumStarts[pid] = (cumStarts[pid] || 0) + 1;
+          cumPts[pid] = (cumPts[pid] || 0) + pts;
+          if (g >= formWindowStart) {
+            if (!recentPts[pid]) recentPts[pid] = [];
+            recentPts[pid].push(pts);
+          }
+        }
+      } catch { }
+    }
+
+    const completedGws = Math.max(0, targetGw - 1);
+
+    return baseData.players.map((p: any) => {
+      const pid = p.id;
+      const pitMins = completedGws > 0 ? (cumMins[pid] || 0) : 0;
+      const pitStarts = completedGws > 0 ? (cumStarts[pid] || 0) : 0;
+      const pitTotalPts = completedGws > 0 ? (cumPts[pid] || 0) : 0;
+      const rec = recentPts[pid] || [];
+      const pitForm = rec.length > 0 ? (rec.reduce((a, b) => a + b, 0) / rec.length) : 0;
+
+      // Estimate point-in-time attacking rates strictly from past GW1..GW(targetGw-1) output
+      let pitXG90 = 0;
+      let pitXA90 = 0;
+      if (pitMins >= 90) {
+        const ptsPer90 = (pitTotalPts / pitMins) * 90;
+        const nonAppPts = Math.max(0, ptsPer90 - 2.0);
+        if (p.element_type === 4) { // FWD
+          pitXG90 = Math.min(0.95, nonAppPts / 5.5);
+          pitXA90 = Math.min(0.35, nonAppPts / 15.0);
+        } else if (p.element_type === 3) { // MID
+          pitXG90 = Math.min(0.70, nonAppPts / 9.5);
+          pitXA90 = Math.min(0.55, nonAppPts / 9.5);
+        } else if (p.element_type === 2) { // DEF
+          pitXG90 = 0.04;
+          pitXA90 = 0.06;
+        }
+      }
+
+      return {
+        ...p,
+        minutes: pitMins,
+        starts: pitStarts,
+        total_points: pitTotalPts,
+        form: pitForm.toFixed(1),
+        expected_goals_per_90: pitXG90,
+        expected_assists_per_90: pitXA90,
+        threat: '0',
+        creativity: '0',
+        // Prevent current live GW injuries/suspensions from retroactively disqualifying past GWs
+        status: 'a',
+        chance_of_playing_next_round: 100
+      };
+    });
+  }
+
   private static getOracleForGw(gw: number, baseData: any, fuel: string, riskMode: string): XPOracle {
     const cacheKey = `${gw}_${fuel}_${riskMode}`;
     if (this.oracleCache.has(cacheKey)) {
@@ -245,9 +328,11 @@ export class CareerService {
       }
     }
 
+    const pointInTimePlayers = this.buildPointInTimePlayers(baseData, gw);
+
     const oracle = OracleFactory.create(
       csvPath,
-      baseData.players,
+      pointInTimePlayers,
       fuel,
       baseData.fixtures,
       baseData.teams,
@@ -853,7 +938,11 @@ export class CareerService {
     let squadValueDisplay = existingHuman?.squadValueDisplay;
     let teamValueDisplay = existingHuman?.teamValueDisplay;
 
-    const gwPickData = userRealHistory?.picksByGw?.[String(gw)] || userRealHistory?.picksByGw?.[gw] || (userGwRecord?.livePicks ? { picks: userGwRecord.livePicks, entry_history: userGwRecord } : null);
+    const gwPickData = userRealHistory?.picksByGw?.[String(gw)] || userRealHistory?.picksByGw?.[gw] || (userGwRecord?.livePicks ? { picks: userGwRecord.livePicks, entry_history: userGwRecord, active_chip: userGwRecord.active_chip || null } : null);
+    const activeChip: string | null = gwPickData?.active_chip || userGwRecord?.active_chip || existingHuman?.activeChip || null;
+    const normalizedChip = String(activeChip || '').toLowerCase().trim();
+    const isBenchBoost = normalizedChip === 'bboost' || normalizedChip === 'bb';
+    const isTripleCaptain = normalizedChip === '3xc' || normalizedChip === 'tc';
     const prevGwPickData = gw > 1 ? (userRealHistory?.picksByGw?.[String(gw - 1)] || userRealHistory?.picksByGw?.[gw - 1]) : null;
     if ((!startingXI || startingXI.length === 0) && gwPickData?.picks && Array.isArray(gwPickData.picks)) {
       const starters = gwPickData.picks.filter((p: any) => p.position <= 11);
@@ -882,10 +971,10 @@ export class CareerService {
         this.mapPlayer(p.element, baseData, dummyOracle, actualStats, p.is_captain, p.is_vice_captain, p.multiplier || 1, gw)
       );
       bench = reserves.map((p: any) =>
-        this.mapPlayer(p.element, baseData, dummyOracle, actualStats, false, false, 0, gw)
+        this.mapPlayer(p.element, baseData, dummyOracle, actualStats, false, false, isBenchBoost ? 1 : (p.multiplier || 0), gw)
       );
       if (capPick) {
-        captain = this.mapPlayer(capPick.element, baseData, dummyOracle, actualStats, true, false, capPick.multiplier || 2, gw);
+        captain = this.mapPlayer(capPick.element, baseData, dummyOracle, actualStats, true, false, capPick.multiplier || (isTripleCaptain ? 3 : 2), gw);
       }
       if (vcPick) {
         viceCaptain = this.mapPlayer(vcPick.element, baseData, dummyOracle, actualStats, false, true, 1, gw);
@@ -985,13 +1074,20 @@ export class CareerService {
         const cStarter = startingXI.find((p: any) => p.id === captain.id);
         const vcStarter = startingXI.find((p: any) => p.id === viceCaptain.id);
         if (cStarter) cStarter.multiplier = 1;
-        if (vcStarter) vcStarter.multiplier = 2;
+        if (vcStarter) vcStarter.multiplier = isTripleCaptain ? 3 : 2;
       }
     }
 
-    // Auto-substitutions calculation for human team if any starter featured with 0 minutes
+    // Bench Boost vs Auto-substitutions calculation for human team
     const autoSubs: { outPlayer: string; inPlayer: string; points: number }[] = [];
-    if (startingXI && startingXI.length > 0 && bench && bench.length > 0) {
+    let benchBoostPts = 0;
+    if (isBenchBoost && bench && bench.length > 0) {
+      // On Bench Boost, all 4 bench players score directly (1x multiplier); no auto-subs occur
+      bench.forEach((b: any) => {
+        b.multiplier = 1;
+        benchBoostPts += b.points || 0;
+      });
+    } else if (startingXI && startingXI.length > 0 && bench && bench.length > 0) {
       const usedSubIds = new Set<number>();
       startingXI.forEach((starter: any) => {
         if (starter.minutes === 0) {
@@ -1020,7 +1116,7 @@ export class CareerService {
       ? startingXI.reduce((sum: number, p: any) => sum + (p.points || 0) * (p.multiplier || 1), 0)
       : 0;
     const autoSubPts = autoSubs.reduce((sum, a) => sum + a.points, 0);
-    const liveStartersGross = starterPointsSum + autoSubPts;
+    const liveStartersGross = starterPointsSum + (isBenchBoost ? benchBoostPts : autoSubPts);
 
     let humanGross = userGwRecord ? (typeof userGwRecord.points === 'number' ? userGwRecord.points : aiNetPoints) : aiNetPoints;
     if (liveStartersGross > 0 && (liveStartersGross > humanGross || !userGwRecord || typeof userGwRecord.points !== 'number')) {
@@ -1040,18 +1136,24 @@ export class CareerService {
     const alphaDelta = aiNetPoints - humanNet;
     const cumulativeAlphaDelta = runningAlpha + alphaDelta;
 
+    const chipLabel = isBenchBoost ? 'Bench Boost' : isTripleCaptain ? 'Triple Captain' : normalizedChip === 'freehit' ? 'Free Hit' : normalizedChip === 'wildcard' ? 'Wildcard' : null;
+    const chipPrefix = chipLabel ? `[CHIP: ${chipLabel}] ` : '';
+    const capMultStr = isTripleCaptain ? '3×' : '2×';
+
     let decisionLog = '';
     if (transfersIn.length > 0 && transfersOut.length > 0) {
       const transferStr = transfersIn.map((t: any, idx: number) => {
         const out = transfersOut[idx];
         return `${out?.name || 'Player'} (${out?.position || ''}) → ${t.name} (${t.position || ''})`;
       }).join(', ');
-      decisionLog = `Real Transfer: ${transferStr}. Captain: ${captain?.web_name || 'Captain'} (2×).`;
+      decisionLog = `${chipPrefix}Real Transfer: ${transferStr}. Captain: ${captain?.web_name || 'Captain'} (${capMultStr}).`;
     } else if (userGwRecord?.event_transfers === 0 || transfersIn.length === 0) {
-      decisionLog = `No transfers made in real life (Free Transfer rolled). Captain: ${captain?.web_name || 'Captain'} (2×).`;
+      decisionLog = `${chipPrefix}No transfers made in real life (Free Transfer rolled). Captain: ${captain?.web_name || 'Captain'} (${capMultStr}).`;
     }
 
-    if (autoSubs.length > 0) {
+    if (isBenchBoost) {
+      decisionLog += ` Bench Boost: +${benchBoostPts} pts from bench.`;
+    } else if (autoSubs.length > 0) {
       decisionLog += ` Auto-sub: ${autoSubs.map(a => `${a.inPlayer} (+${a.points} pts)`).join(', ')}.`;
     }
 
@@ -1075,7 +1177,8 @@ export class CareerService {
       squadValueDisplay,
       teamValueDisplay,
       decisionLog,
-      autoSubs
+      autoSubs,
+      activeChip
     };
   }
 
@@ -1136,7 +1239,8 @@ export class CareerService {
               event_transfers_cost: entryHist.event_transfers_cost || 0,
               total_points: entryHist.total_points || 0,
               overall_rank: entryHist.overall_rank || 0,
-              livePicks: livePicksRes.data.picks
+              livePicks: livePicksRes.data.picks,
+              active_chip: livePicksRes.data.active_chip || null
             });
           }
         } catch {
@@ -1687,6 +1791,31 @@ export class CareerService {
     let managerName = 'Autonomous Squad';
     let teamName = 'AI Optimization Unit';
 
+    const mapFplChipKey = (rawName?: string | null): 'WC' | 'FH' | 'BB' | 'TC' | null => {
+      if (!rawName) return null;
+      const normalized = String(rawName).toLowerCase().trim();
+      if (normalized === 'wildcard' || normalized === 'wc') return 'WC';
+      if (normalized === 'freehit' || normalized === 'fh') return 'FH';
+      if (normalized === 'bboost' || normalized === 'bb') return 'BB';
+      if (normalized === '3xc' || normalized === 'tc') return 'TC';
+      return null;
+    };
+
+    const isStartingInSet1 = startGw <= 19;
+    const activeSetMinGw = isStartingInSet1 ? 1 : 20;
+    const activeSetMaxGw = isStartingInSet1 ? 19 : 38;
+    const initialChipState: Record<'WC' | 'FH' | 'BB' | 'TC', number> = { WC: 1, FH: 1, BB: 1, TC: 1 };
+    const initialChipUsedInGw: Partial<Record<'WC' | 'FH' | 'BB' | 'TC', number>> = {};
+
+    const markChipUsedIfInActiveSet = (rawName: string | null | undefined, eventGw: number) => {
+      const key = mapFplChipKey(rawName);
+      if (!key) return;
+      if (eventGw >= activeSetMinGw && eventGw <= activeSetMaxGw && eventGw <= currentGw) {
+        initialChipState[key] = 0;
+        initialChipUsedInGw[key] = eventGw;
+      }
+    };
+
     if (forwardSource === 'duel' && teamId) {
       const cleanId = String(teamId).trim();
       try {
@@ -1699,6 +1828,11 @@ export class CareerService {
           initialAccumulatedScore = duelCareer.totalPoints;
           managerName = duelCareer.managerName ? `${duelCareer.managerName} (AI Co-Pilot)` : 'AI Co-Pilot (Duel)';
           teamName = duelCareer.teamName ? `${duelCareer.teamName} (AI Co-Pilot)` : 'AI Co-Pilot Team';
+        }
+        for (const g of duelCareer.gameweeks) {
+          if (g.chipActive) {
+            markChipUsedIfInActiveSet(g.chipActive, g.gameweek);
+          }
         }
       } catch (e: any) {
         console.warn(`[CareerService] Forward roadmap duel fetch failed for ${teamId}:`, e.message);
@@ -1715,6 +1849,9 @@ export class CareerService {
           squad = picksRes.data.picks.map((p: any) => p.element);
           bank = picksRes.data.entry_history?.bank || 0;
         }
+        if (picksRes.data?.active_chip) {
+          markChipUsedIfInActiveSet(picksRes.data.active_chip, currentGw);
+        }
         if (entryRes.data) {
           managerName = `${entryRes.data.player_first_name || ''} ${entryRes.data.player_last_name || ''}`.trim() || 'Manager';
           teamName = entryRes.data.name || teamName;
@@ -1724,6 +1861,11 @@ export class CareerService {
           const lastEvent = histRes.data.current[histRes.data.current.length - 1];
           if (lastEvent?.total_points) {
             initialAccumulatedScore = Number(lastEvent.total_points);
+          }
+        }
+        if (histRes.data?.chips && Array.isArray(histRes.data.chips)) {
+          for (const chip of histRes.data.chips) {
+            markChipUsedIfInActiveSet(chip?.name, Number(chip?.event || 0));
           }
         }
       } catch (e: any) {
@@ -1741,6 +1883,11 @@ export class CareerService {
           initialAccumulatedScore = autoCareer.totalPoints;
           managerName = 'Autonomous AI Squad';
           teamName = `AI Optimization Unit (GW${currentGw} Seed)`;
+        }
+        for (const g of autoCareer.gameweeks) {
+          if (g.chipActive) {
+            markChipUsedIfInActiveSet(g.chipActive, g.gameweek);
+          }
         }
       } catch (e: any) {
         console.warn('[CareerService] Failed to seed from Autonomous Career:', e.message);
@@ -1773,7 +1920,7 @@ export class CareerService {
       squad,
       bank,
       freeTransfers: initialFt,
-      chipState: { 'WC': 1, 'FH': 1, 'BB': 1, 'TC': 1 },
+      chipState: { ...initialChipState },
       gameweek: startGw,
       accumulatedScore: initialAccumulatedScore,
       purchasePrices
@@ -1783,11 +1930,28 @@ export class CareerService {
     let totalTransfersMade = 0;
     let totalTransfersRolled = 0;
 
+    const simulatedSteps: {
+      gw: number;
+      squad: number[];
+      xiIds: number[];
+      benchIds: number[];
+      captain: number;
+      viceCaptain: number;
+      transfersInList: any[];
+      transfersOutList: any[];
+      isRolled: boolean;
+      freeTransfersAvailable: number;
+      freeTransfersRemaining: number;
+      bank: number;
+      squadValue: number;
+      teamValue: number;
+      capXp: number;
+      benchXp: number;
+      bbQualityScore: number;
+      isEliteTalisman: boolean;
+    }[] = [];
+
     for (let gw = startGw; gw <= endGw; gw++) {
-      // Set 2 Chip Renewal: At GW20, any remaining Set 1 chips expire and Set 2 chips become available
-      if (gw === 20) {
-        state.chipState = { 'WC': 1, 'FH': 1, 'BB': 1, 'TC': 1 };
-      }
       let transfersInList: any[] = [];
       let transfersOutList: any[] = [];
       let isRolled = false;
@@ -1869,39 +2033,132 @@ export class CareerService {
       const benchIds = this.orderBenchIds(rawBenchIds, oracle, gw);
       const { captain, viceCaptain } = solveCaptain(oracle, gw, xiIds, params);
 
-      // In forward projections, points are based on Expected Points (xP)
-      let grossPoints = 0;
-      let activeChip: string | undefined = undefined;
-
-      // Smart Chip Evaluation (Set 1: GW1–19 SGW Optimization vs Set 2: GW20–38 DGW/BGW Optimization)
-      // Key Real-World Rule: Double Gameweeks (DGWs) virtually NEVER occur in GW1–19 because domestic cup clashes
-      // (FA Cup QF/SF, EFL Cup Final) only create postponements in the spring (GW20–38).
-      // Therefore, Set 1 chips MUST be triggered on elite Single Gameweek peaks before expiring after GW19:
-      // - TC1: Elite Single Gameweek fixture (e.g. Haaland/Salah home to promoted side, capXp >= 8.5) or deadline (GW19)
-      // - BB1: High-ceiling bench with favorable single fixtures (benchXp >= 11.0) or deadline (GW19)
-      // In Set 2 (GW20–38), true DGWs occur, so thresholds target double-fixture upside:
-      // - TC2: Double Gameweek captaincy (capXp >= 12.0) or GW38
-      // - BB2: Double Gameweek bench depth (benchXp >= 16.0) or GW38
-      const isSet1 = gw <= 19;
-      const tcThreshold = isSet1 ? 8.5 : 12.0;
-      const bbThreshold = isSet1 ? 11.0 : 16.0;
-      const chipDeadline = isSet1 ? 19 : 38;
+      let squadValue = 0;
+      state.squad.forEach(id => {
+        squadValue += getSellingPrice(oracle.getCost(id), state.purchasePrices[id] || oracle.getCost(id));
+      });
+      const teamValue = squadValue + state.bank;
 
       const capXp = oracle.getXP(captain, gw);
       const benchXp = benchIds.reduce((sum, id) => sum + oracle.getXP(id, gw), 0);
 
-      const capPlayer = baseData.players.find((p: any) => p.id === captain);
-      const isEliteTalisman = capPlayer && (capPlayer.now_cost >= 90 || (oracle.getPosition(captain) === 'FWD' && capPlayer.now_cost >= 75));
-
-      if (state.chipState['TC'] > 0 && isEliteTalisman && (capXp >= tcThreshold || gw === chipDeadline)) {
-        activeChip = 'TC';
-        state.chipState['TC'] -= 1;
-      } else if (state.chipState['BB'] > 0 && (benchXp >= bbThreshold || gw === chipDeadline)) {
-        activeChip = 'BB';
-        state.chipState['BB'] -= 1;
+      // Bench Boost Quality Guardrail:
+      // Penalize tough FDR >= 4 bench games, dead/low-xP bench fodder, and negatively correlated head-to-head DEF/GKP clashes
+      let bbQualityScore = benchXp;
+      const gwFixtures = (baseData.fixtures || []).filter((f: any) => f.event === gw);
+      const benchPlayersMeta = benchIds.map(id => {
+        const pl = baseData.players.find((p: any) => p.id === id);
+        return {
+          id,
+          teamId: pl?.team || 0,
+          pos: oracle.getPosition(id),
+          xp: oracle.getXP(id, gw),
+          fdr: oracle.getFixtureDifficulty ? oracle.getFixtureDifficulty(id, gw) : 3
+        };
+      });
+      for (const bp of benchPlayersMeta) {
+        if (bp.fdr >= 4) bbQualityScore -= 0.8;
+        if (bp.xp < 1.2) bbQualityScore -= 1.5;
+      }
+      for (let i = 0; i < benchPlayersMeta.length; i++) {
+        for (let j = i + 1; j < benchPlayersMeta.length; j++) {
+          const a = benchPlayersMeta[i];
+          const b = benchPlayersMeta[j];
+          if (a.teamId && b.teamId && a.teamId !== b.teamId) {
+            const clash = gwFixtures.some((f: any) =>
+              (f.team_h === a.teamId && f.team_a === b.teamId) ||
+              (f.team_h === b.teamId && f.team_a === a.teamId)
+            );
+            if (clash && (a.pos === 'DEF' || a.pos === 'GKP' || b.pos === 'DEF' || b.pos === 'GKP')) {
+              bbQualityScore -= 2.5;
+            }
+          }
+        }
       }
 
-      state.squad.forEach(id => {
+      const capPlayer = baseData.players.find((p: any) => p.id === captain);
+      const isEliteTalisman = Boolean(capPlayer && (capPlayer.now_cost >= 90 || (oracle.getPosition(captain) === 'FWD' && capPlayer.now_cost >= 75)));
+
+      simulatedSteps.push({
+        gw,
+        squad: [...state.squad],
+        xiIds,
+        benchIds,
+        captain,
+        viceCaptain,
+        transfersInList,
+        transfersOutList,
+        isRolled,
+        freeTransfersAvailable,
+        freeTransfersRemaining: state.freeTransfers,
+        bank: state.bank,
+        squadValue,
+        teamValue,
+        capXp,
+        benchXp,
+        bbQualityScore,
+        isEliteTalisman
+      });
+    }
+
+    // Pass 2: Global Peak Chip Selection per Half-Season Set (replaces greedy first-match trigger)
+    const assignedChipByGw: Record<number, 'TC' | 'BB'> = {};
+    const assignBestChipsForSet = (
+      setSteps: typeof simulatedSteps,
+      availTC: boolean,
+      availBB: boolean,
+      isSet1Set: boolean
+    ) => {
+      if (setSteps.length === 0) return;
+      const deadlineGw = isSet1Set ? 19 : 38;
+      const deadlineInHorizon = setSteps.some(s => s.gw === deadlineGw);
+      const tcThreshold = isSet1Set ? 8.5 : 12.0;
+      const bbRawThreshold = isSet1Set ? 13.5 : 16.5;
+      const bbQualityThreshold = isSet1Set ? 11.5 : 15.0;
+
+      // 1. Pick single global peak GW for Triple Captain
+      if (availTC) {
+        const eligibleTc = setSteps.filter(s => s.isEliteTalisman);
+        const candidates = eligibleTc.length > 0 ? eligibleTc : setSteps;
+        const bestTc = candidates.reduce((best, cur) => (cur.capXp > best.capXp ? cur : best), candidates[0]);
+        if (bestTc && (bestTc.capXp >= tcThreshold || deadlineInHorizon)) {
+          assignedChipByGw[bestTc.gw] = 'TC';
+        }
+      }
+
+      // 2. Pick single global peak GW for Bench Boost (excluding any GW already assigned TC)
+      if (availBB) {
+        const eligibleBb = setSteps.filter(s => !assignedChipByGw[s.gw]);
+        if (eligibleBb.length > 0) {
+          const bestBb = eligibleBb.reduce((best, cur) => (cur.bbQualityScore > best.bbQualityScore ? cur : best), eligibleBb[0]);
+          if (bestBb && ((bestBb.benchXp >= bbRawThreshold && bestBb.bbQualityScore >= bbQualityThreshold) || deadlineInHorizon)) {
+            assignedChipByGw[bestBb.gw] = 'BB';
+          }
+        }
+      }
+    };
+
+    const set1Steps = simulatedSteps.filter(s => s.gw <= 19);
+    const set2Steps = simulatedSteps.filter(s => s.gw >= 20);
+    if (set1Steps.length > 0) {
+      assignBestChipsForSet(set1Steps, initialChipState['TC'] > 0, initialChipState['BB'] > 0, true);
+    }
+    if (set2Steps.length > 0) {
+      // If forward horizon crossed from Set 1 into Set 2, Set 2 renews fresh chips; if already in Set 2, use initialChipState
+      const set2TcAvail = isStartingInSet1 ? true : initialChipState['TC'] > 0;
+      const set2BbAvail = isStartingInSet1 ? true : initialChipState['BB'] > 0;
+      assignBestChipsForSet(set2Steps, set2TcAvail, set2BbAvail, false);
+    }
+
+    // Pass 3: Materialize final gameweeks using globally selected peak chips
+    let runningScore = initialAccumulatedScore;
+    for (const step of simulatedSteps) {
+      const { gw, xiIds, benchIds, captain, viceCaptain, transfersInList, transfersOutList, isRolled } = step;
+      const xiSet = new Set(xiIds);
+      const activeChip = assignedChipByGw[gw];
+
+      let grossPoints = 0;
+      step.squad.forEach(id => {
         const xp = Math.round(oracle.getXP(id, gw));
         if (xiSet.has(id)) {
           if (id === captain) {
@@ -1918,13 +2175,8 @@ export class CareerService {
         });
       }
 
-      state.accumulatedScore += grossPoints;
-
-      let squadValue = 0;
-      state.squad.forEach(id => {
-        squadValue += getSellingPrice(oracle.getCost(id), state.purchasePrices[id] || oracle.getCost(id));
-      });
-      const teamValue = squadValue + state.bank;
+      runningScore += grossPoints;
+      state.accumulatedScore = runningScore;
 
       const emptyActualStats: Record<number, { points: number; minutes: number }> = {};
       const startingXIModels = xiIds.map(id => {
@@ -1935,10 +2187,10 @@ export class CareerService {
       });
 
       const benchModels = benchIds.map(id => {
-        return this.mapPlayer(id, baseData, oracle, emptyActualStats, false, false, 0, gw);
+        return this.mapPlayer(id, baseData, oracle, emptyActualStats, false, false, activeChip === 'BB' ? 1 : 0, gw);
       });
 
-      const capModel = startingXIModels.find(p => p.id === captain) || this.mapPlayer(captain, baseData, oracle, emptyActualStats, true, false, 2, gw);
+      const capModel = startingXIModels.find(p => p.id === captain) || this.mapPlayer(captain, baseData, oracle, emptyActualStats, true, false, activeChip === 'TC' ? 3 : 2, gw);
       const vcModel = startingXIModels.find(p => p.id === viceCaptain) || this.mapPlayer(viceCaptain, baseData, oracle, emptyActualStats, false, true, 1, gw);
 
       let expectedSum = 0;
@@ -1953,16 +2205,15 @@ export class CareerService {
       }
       const expectedPoints = Number(expectedSum.toFixed(1));
 
-      let logPrefix = activeChip ? `[CHIP: ${activeChip === 'TC' ? 'Triple Captain' : activeChip === 'BB' ? 'Bench Boost' : activeChip}] ` : '';
-      let capXpFormatted = Number((oracle.getXP(captain, gw) * (activeChip === 'TC' ? 3 : 2)).toFixed(1));
+      const logPrefix = activeChip ? `[CHIP: ${activeChip === 'TC' ? 'Triple Captain' : activeChip === 'BB' ? 'Bench Boost' : activeChip}] ` : '';
+      const capXpFormatted = Number((oracle.getXP(captain, gw) * (activeChip === 'TC' ? 3 : 2)).toFixed(1));
       let log = isRolled
-        ? `${logPrefix}GW${gw} Projected: Roll Free Transfer (Bank: ${state.freeTransfers} FTs). Captain: ${capModel.web_name} (${capXpFormatted} xP).`
+        ? `${logPrefix}GW${gw} Projected: Roll Free Transfer (Bank: ${step.freeTransfersRemaining} FTs). Captain: ${capModel.web_name} (${capXpFormatted} xP).`
         : transfersInList.length > 1
           ? `${logPrefix}GW${gw} Projected: Double Transfer ${transfersInList.map((t, i) => `${transfersOutList[i]?.name || 'Player'} (${transfersOutList[i]?.position || ''}) → ${t.name} (${t.position || ''})`).join(', ')} (${transfersInList.length} FTs used, 0 hit). Captain: ${capModel.web_name} (${capXpFormatted} xP).`
           : `${logPrefix}GW${gw} Projected: Transfer ${transfersOutList[0]?.name} (${transfersOutList[0]?.position || ''}) → ${transfersInList[0]?.name} (${transfersInList[0]?.position || ''}). Captain: ${capModel.web_name} (${capXpFormatted} xP).`;
       if (activeChip === 'BB') {
-        const benchXpSum = benchIds.reduce((sum, id) => sum + oracle.getXP(id, gw), 0);
-        log += ` Bench Boost added +${benchXpSum.toFixed(1)} xP from bench.`;
+        log += ` Bench Boost added +${step.benchXp.toFixed(1)} xP from bench.`;
       }
 
       gameweeks.push({
@@ -1975,20 +2226,20 @@ export class CareerService {
         transfersIn: transfersInList,
         transfersOut: transfersOutList,
         isRolledTransfer: isRolled,
-        freeTransfersAvailable,
-        freeTransfersRemaining: state.freeTransfers,
+        freeTransfersAvailable: step.freeTransfersAvailable,
+        freeTransfersRemaining: step.freeTransfersRemaining,
         hitsTaken: 0,
         hitCostPoints: 0,
         autoSubs: [],
         grossPoints,
         netPoints: grossPoints,
         expectedPoints,
-        cumulativePoints: state.accumulatedScore,
-        bank: state.bank,
-        bankDisplay: `£${(state.bank / 10).toFixed(1)}m`,
-        squadValue,
-        teamValue,
-        teamValueDisplay: `£${(teamValue / 10).toFixed(1)}m`,
+        cumulativePoints: runningScore,
+        bank: step.bank,
+        bankDisplay: `£${(step.bank / 10).toFixed(1)}m`,
+        squadValue: step.squadValue,
+        teamValue: step.teamValue,
+        teamValueDisplay: `£${(step.teamValue / 10).toFixed(1)}m`,
         chipActive: activeChip,
         decisionLog: log
       });
@@ -2016,13 +2267,13 @@ export class CareerService {
       finalBank: `£${(state.bank / 10).toFixed(1)}m`,
       finalTeamValue: `£${((gameweeks[gameweeks.length - 1]?.teamValue || 1000) / 10).toFixed(1)}m`,
       chipInventory: {
-        currentSet: (gameweeks[gameweeks.length - 1]?.gameweek || startGw) <= 19 ? 'Set 1 (GW1–19)' : 'Set 2 (GW20–38)',
-        deadlineGw: (gameweeks[gameweeks.length - 1]?.gameweek || startGw) <= 19 ? 19 : 38,
+        currentSet: isStartingInSet1 ? 'Set 1 (GW1–19)' : 'Set 2 (GW20–38)',
+        deadlineGw: isStartingInSet1 ? 19 : 38,
         chips: [
-          { name: 'WC', label: 'Wildcard', status: state.chipState['WC'] > 0 ? 'AVAILABLE' : 'USED' },
-          { name: 'TC', label: 'Triple Captain', status: state.chipState['TC'] > 0 ? 'AVAILABLE' : 'USED' },
-          { name: 'BB', label: 'Bench Boost', status: state.chipState['BB'] > 0 ? 'AVAILABLE' : 'USED' },
-          { name: 'FH', label: 'Free Hit', status: state.chipState['FH'] > 0 ? 'AVAILABLE' : 'USED' }
+          { name: 'WC', label: 'Wildcard', status: initialChipState['WC'] > 0 ? 'AVAILABLE' : 'USED', usedInGw: initialChipUsedInGw['WC'] },
+          { name: 'TC', label: 'Triple Captain', status: initialChipState['TC'] > 0 ? 'AVAILABLE' : 'USED', usedInGw: initialChipUsedInGw['TC'] },
+          { name: 'BB', label: 'Bench Boost', status: initialChipState['BB'] > 0 ? 'AVAILABLE' : 'USED', usedInGw: initialChipUsedInGw['BB'] },
+          { name: 'FH', label: 'Free Hit', status: initialChipState['FH'] > 0 ? 'AVAILABLE' : 'USED', usedInGw: initialChipUsedInGw['FH'] }
         ]
       },
       gameweeks
