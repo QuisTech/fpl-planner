@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { cn } from '../lib/utils';
-import { TrendingUp, Award, Clock, ChevronLeft, ChevronRight, ArrowUpDown, ArrowUp, ArrowDown, Trophy, Filter, BarChart3, Sparkles, Eye, EyeOff, RefreshCw } from 'lucide-react';
+import { TrendingUp, Award, Clock, ChevronLeft, ChevronRight, ArrowUpDown, ArrowUp, ArrowDown, Trophy, Filter, BarChart3, Sparkles } from 'lucide-react';
 
 interface PerformanceViewProps {
   history: any;
@@ -85,23 +85,51 @@ export const PerformanceView = ({ history, fetchLivePoints, reconcileUserSquad, 
     const benchPlayers = snapshot.benchPlayers || [];
     const usedBenchIds = new Set<number>();
 
+    // Track active (playing) formation counts to strictly enforce official FPL min 3 DEF, 2 MID, 1 FWD rules
+    const activeCounts: Record<string, number> = { GKP: 0, DEF: 0, MID: 0, FWD: 0 };
+    const isDnp = (id: number) => {
+      const pd = actualScores[gwId][id];
+      return Boolean(pd && pd.finished && pd.minutes === 0);
+    };
+    let remOutfieldDnps = 0;
+    playerIds.forEach((id: number) => {
+      const orig = players.find((p: any) => p.id === id);
+      const pos = orig?.position || 'MID';
+      if (!isDnp(id)) {
+        if (activeCounts[pos] !== undefined) activeCounts[pos]++;
+      } else if (pos !== 'GKP') {
+        remOutfieldDnps++;
+      }
+    });
+
     playerIds.forEach((id: number) => {
       const pData = actualScores[gwId][id];
       if (pData !== undefined) {
         // Official FPL Auto-sub Rule:
-        // A player is ONLY substituted out if their fixture has FINISHED and they played 0 minutes!
-        // If their fixture has not finished yet (e.g. match scheduled for later today), they REMAIN in the starting XI!
+        // Only substitute out if fixture has FINISHED and minutes === 0, while keeping >= 3 DEF, >= 2 MID, >= 1 FWD
         if (pData.finished && pData.minutes === 0 && benchPlayers.length > 0) {
           const originalPlayer = players.find((p: any) => p.id === id);
+          const sPos = originalPlayer?.position || 'MID';
+          const slotsLeftAfter = sPos === 'GKP' ? 0 : Math.max(0, remOutfieldDnps - 1);
           const sub = benchPlayers.find((b: any) => {
             if (usedBenchIds.has(b.id)) return false;
-            if (originalPlayer?.position === 'GKP') return b.position === 'GKP';
+            const bStats = actualScores[gwId][b.id];
+            if (!bStats || bStats.minutes <= 0) return false;
+            if (sPos === 'GKP') return b.position === 'GKP';
             if (b.position === 'GKP') return false;
-            return true;
+            const nextDef = activeCounts.DEF + (b.position === 'DEF' ? 1 : 0);
+            const nextMid = activeCounts.MID + (b.position === 'MID' ? 1 : 0);
+            const nextFwd = activeCounts.FWD + (b.position === 'FWD' ? 1 : 0);
+            const needDef = Math.max(0, 3 - nextDef);
+            const needMid = Math.max(0, 2 - nextMid);
+            const needFwd = Math.max(0, 1 - nextFwd);
+            return needDef + needMid + needFwd <= slotsLeftAfter;
           });
+          if (sPos !== 'GKP') remOutfieldDnps = Math.max(0, remOutfieldDnps - 1);
 
           if (sub && actualScores[gwId][sub.id] && actualScores[gwId][sub.id].minutes > 0) {
             usedBenchIds.add(sub.id);
+            if (activeCounts[sub.position] !== undefined) activeCounts[sub.position]++;
             const subData = actualScores[gwId][sub.id];
             total += subData.points;
             if (id === activeCaptainId) total += subData.points;
@@ -198,23 +226,6 @@ export const PerformanceView = ({ history, fetchLivePoints, reconcileUserSquad, 
   const toggleExpand = (gwId: number, modeKey: string) => {
     const key = `${gwId}-${modeKey}`;
     setExpandedModes(prev => ({ ...prev, [key]: !prev[key] }));
-  };
-
-  const toggleExpandAll = (gwId: number, snapshots: any[]) => {
-    const allExpanded = snapshots.length > 0 && snapshots.every(s => !!expandedModes[`${gwId}-${s.uniqueId}`]);
-    
-    // Automatically trigger fresh live score refresh whenever viewing/expanding all squads
-    if (!allExpanded && !loading[gwId]) {
-      refreshActuals(gwId);
-    }
-
-    setExpandedModes(prev => {
-      const next = { ...prev };
-      snapshots.forEach(s => {
-        next[`${gwId}-${s.uniqueId}`] = !allExpanded;
-      });
-      return next;
-    });
   };
 
   const refreshActuals = async (gwId: number) => {
@@ -663,41 +674,6 @@ export const PerformanceView = ({ history, fetchLivePoints, reconcileUserSquad, 
               </div>
 
             </div>
-
-            {/* List Header & Batch Expand / Hide All Squads Controls */}
-            {sortedSnapshots.length > 0 && (() => {
-              const allExpanded = sortedSnapshots.every(s => !!expandedModes[`${gwId}-${s.uniqueId}`]);
-              return (
-                <div className="flex items-center justify-between px-1 py-0.5">
-                  <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-400">
-                    Showing {sortedSnapshots.length} Scenario{sortedSnapshots.length === 1 ? '' : 's'}
-                  </span>
-                  <button
-                    onClick={() => toggleExpandAll(gwId, sortedSnapshots)}
-                    disabled={loading[gwId]}
-                    className="flex items-center gap-1.5 text-[10px] font-bold text-slate-300 hover:text-white bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-slate-700 px-3 py-1.5 rounded-lg transition-all shadow-sm active:scale-95 disabled:opacity-60"
-                    title={allExpanded ? "Collapse all squads" : "Expand all squads and refresh latest live scores"}
-                  >
-                    {loading[gwId] ? (
-                      <>
-                        <RefreshCw className="w-3.5 h-3.5 animate-spin text-fpl-green" />
-                        <span>[ REFRESHING SCORES... ]</span>
-                      </>
-                    ) : allExpanded ? (
-                      <>
-                        <EyeOff className="w-3.5 h-3.5 text-slate-400" />
-                        <span>[ HIDE ALL SQUADS ]</span>
-                      </>
-                    ) : (
-                      <>
-                        <Eye className="w-3.5 h-3.5 text-fpl-green" />
-                        <span>[ VIEW ALL SQUADS ]</span>
-                      </>
-                    )}
-                  </button>
-                </div>
-              );
-            })()}
 
             {/* Scenario Performance Cards Grid/List */}
             <div className="flex flex-col gap-3.5">
