@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:16:24.310Z",
+  "generatedAt": "2026-12-19T09:49:55.224Z",
   "fuel": "fplform",
   "startGw": 1,
   "endGw": 15,
@@ -15,36 +15,36 @@
   ],
   "calibrationSummary": {
     "totalEvaluated": 90,
-    "ciHitCount": 24,
-    "ciCoverageRate": 26.7,
-    "avgAbsoluteError": 26.8,
-    "haulHitCount": 30,
+    "ciHitCount": 28,
+    "ciCoverageRate": 31.1,
+    "avgAbsoluteError": 26.4,
+    "haulHitCount": 29,
     "haulPredictedCount": 0
   },
   "cumulativeTotals": {
     "quant_safe": {
-      "totalPoints": 980,
-      "netAlpha": -59.4
+      "totalPoints": 981,
+      "netAlpha": -58.4
     },
     "quant_aggressive": {
-      "totalPoints": 930,
-      "netAlpha": -109.4
+      "totalPoints": 925,
+      "netAlpha": -114.4
     },
     "quant_value": {
-      "totalPoints": 1110,
-      "netAlpha": 70.6
+      "totalPoints": 1121,
+      "netAlpha": 81.6
     },
     "template_safe": {
-      "totalPoints": 970,
-      "netAlpha": -69.4
+      "totalPoints": 956,
+      "netAlpha": -83.4
     },
     "template_aggressive": {
-      "totalPoints": 997,
-      "netAlpha": -42.4
+      "totalPoints": 975,
+      "netAlpha": -64.4
     },
     "template_value": {
-      "totalPoints": 964,
-      "netAlpha": -75.4
+      "totalPoints": 948,
+      "netAlpha": -91.4
     }
   },
   "gameweeks": [
@@ -58,6 +58,16 @@
           "scenario": "quant",
           "scenarioLabel": "Quant Optimal",
           "startingXI": [
+            {
+              "id": 127,
+              "name": "Gomez",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 2.4,
+              "actualPoints": 6,
+              "played": true,
+              "subbedIn": true
+            },
             {
               "id": 60,
               "name": "Hill",
@@ -83,15 +93,6 @@
               "position": "MID",
               "projectedXp": 2.8,
               "actualPoints": 2,
-              "played": true
-            },
-            {
-              "id": 127,
-              "name": "Gomez",
-              "team": "BHA",
-              "position": "MID",
-              "projectedXp": 2.4,
-              "actualPoints": 6,
               "played": true
             },
             {
@@ -160,22 +161,23 @@
           ],
           "bench": [
             {
-              "id": 1,
-              "name": "Raya",
-              "team": "ARS",
+              "id": 597,
+              "name": "Suzuki",
+              "team": "AVL",
               "position": "GKP",
-              "projectedXp": 2.1,
-              "actualPoints": 6,
-              "played": true
+              "projectedXp": 2,
+              "actualPoints": 0,
+              "played": false
             },
             {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
               "position": "FWD",
-              "projectedXp": 2.3,
-              "actualPoints": 4,
-              "played": true
+              "projectedXp": 2.4,
+              "actualPoints": 0,
+              "played": false,
+              "subbedIn": false
             },
             {
               "id": 504,
@@ -216,15 +218,15 @@
           "monteCarlo": {
             "meanXp": 34,
             "median": 33,
-            "p10": 23,
-            "p90": 45,
+            "p10": 24,
+            "p90": 46,
             "confidenceInterval": [
-              23,
-              45
+              24,
+              46
             ],
             "haulProbability": 0,
-            "blankProbability": 80,
-            "variance": 73.9
+            "blankProbability": 79,
+            "variance": 87.9
           },
           "reconciliation": {
             "actualScore": 48,
@@ -241,6 +243,25 @@
           "scenario": "quant",
           "scenarioLabel": "Quant Optimal",
           "startingXI": [
+            {
+              "id": 13,
+              "name": "Rice",
+              "team": "ARS",
+              "position": "MID",
+              "projectedXp": 2.2,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 366,
+              "name": "Wirtz",
+              "team": "LIV",
+              "position": "MID",
+              "projectedXp": 2.8,
+              "actualPoints": 2,
+              "played": true,
+              "subbedIn": true
+            },
             {
               "id": 60,
               "name": "Hill",
@@ -296,15 +317,6 @@
               "played": true
             },
             {
-              "id": 155,
-              "name": "Enzo",
-              "team": "MCI",
-              "position": "MID",
-              "projectedXp": 2.2,
-              "actualPoints": 1,
-              "played": true
-            },
-            {
               "id": 449,
               "name": "Hall",
               "team": "NEW",
@@ -330,15 +342,6 @@
               "projectedXp": 2.7,
               "actualPoints": 2,
               "played": true
-            },
-            {
-              "id": 539,
-              "name": "O'Nien",
-              "team": "SUN",
-              "position": "DEF",
-              "projectedXp": 2.1,
-              "actualPoints": 1,
-              "played": true
             }
           ],
           "bench": [
@@ -352,31 +355,32 @@
               "played": false
             },
             {
-              "id": 411,
-              "name": "Haaland",
-              "team": "MCI",
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
               "position": "FWD",
-              "projectedXp": 3.2,
-              "actualPoints": 2,
-              "played": true
-            },
-            {
-              "id": 366,
-              "name": "Wirtz",
-              "team": "LIV",
-              "position": "MID",
-              "projectedXp": 2.8,
-              "actualPoints": 2,
-              "played": true
-            },
-            {
-              "id": 650,
-              "name": "Affengruber",
-              "team": "FUL",
-              "position": "DEF",
-              "projectedXp": 2,
+              "projectedXp": 2.4,
               "actualPoints": 0,
-              "played": false
+              "played": false,
+              "subbedIn": false
+            },
+            {
+              "id": 539,
+              "name": "O'Nien",
+              "team": "SUN",
+              "position": "DEF",
+              "projectedXp": 2.1,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 362,
+              "name": "Jacquet",
+              "team": "LIV",
+              "position": "DEF",
+              "projectedXp": 2.1,
+              "actualPoints": 1,
+              "played": true
             }
           ],
           "captain": {
@@ -397,26 +401,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 30.9,
-            "median": 30,
-            "p10": 21,
-            "p90": 41,
+            "meanXp": 32.8,
+            "median": 31,
+            "p10": 22,
+            "p90": 45,
             "confidenceInterval": [
-              21,
-              41
+              22,
+              45
             ],
             "haulProbability": 0,
-            "blankProbability": 89,
-            "variance": 62.3
+            "blankProbability": 83,
+            "variance": 90.8
           },
           "reconciliation": {
-            "actualScore": 44,
-            "netActualScore": 44,
+            "actualScore": 47,
+            "netActualScore": 47,
             "insideConfidenceInterval": false,
-            "predictionError": 13.1,
+            "predictionError": 14.2,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -31.4
+            "alphaVsTemplate": -28.4
           }
         },
         "quant_value": {
@@ -580,23 +584,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 30.1,
-            "median": 29,
+            "meanXp": 29.4,
+            "median": 28,
             "p10": 20,
-            "p90": 41,
+            "p90": 40,
             "confidenceInterval": [
               20,
-              41
+              40
             ],
             "haulProbability": 0,
-            "blankProbability": 88,
-            "variance": 72.5
+            "blankProbability": 91,
+            "variance": 68.6
           },
           "reconciliation": {
             "actualScore": 79,
             "netActualScore": 79,
             "insideConfidenceInterval": false,
-            "predictionError": 48.9,
+            "predictionError": 49.6,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 3.6
@@ -763,23 +767,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 33.5,
+            "meanXp": 33.4,
             "median": 32,
-            "p10": 24,
-            "p90": 45,
+            "p10": 23,
+            "p90": 46,
             "confidenceInterval": [
-              24,
-              45
+              23,
+              46
             ],
             "haulProbability": 0,
-            "blankProbability": 82,
-            "variance": 80.7
+            "blankProbability": 81,
+            "variance": 96.9
           },
           "reconciliation": {
             "actualScore": 42,
             "netActualScore": 42,
             "insideConfidenceInterval": true,
-            "predictionError": 8.5,
+            "predictionError": 8.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -33.4
@@ -790,6 +794,16 @@
           "scenario": "template",
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
+            {
+              "id": 366,
+              "name": "Wirtz",
+              "team": "LIV",
+              "position": "MID",
+              "projectedXp": 2.8,
+              "actualPoints": 2,
+              "played": true,
+              "subbedIn": true
+            },
             {
               "id": 60,
               "name": "Hill",
@@ -809,30 +823,12 @@
               "played": true
             },
             {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
-              "position": "FWD",
-              "projectedXp": 2.3,
-              "actualPoints": 4,
-              "played": true
-            },
-            {
               "id": 223,
               "name": "Mateta",
               "team": "CRY",
               "position": "FWD",
               "projectedXp": 2.4,
               "actualPoints": 2,
-              "played": true
-            },
-            {
-              "id": 230,
-              "name": "Branthwaite",
-              "team": "EVE",
-              "position": "DEF",
-              "projectedXp": 2.1,
-              "actualPoints": 6,
               "played": true
             },
             {
@@ -888,6 +884,15 @@
               "projectedXp": 2.7,
               "actualPoints": 2,
               "played": true
+            },
+            {
+              "id": 539,
+              "name": "O'Nien",
+              "team": "SUN",
+              "position": "DEF",
+              "projectedXp": 2.1,
+              "actualPoints": 1,
+              "played": true
             }
           ],
           "bench": [
@@ -901,22 +906,14 @@
               "played": false
             },
             {
-              "id": 366,
-              "name": "Wirtz",
-              "team": "LIV",
-              "position": "MID",
-              "projectedXp": 2.8,
-              "actualPoints": 2,
-              "played": true
-            },
-            {
-              "id": 539,
-              "name": "O'Nien",
-              "team": "SUN",
-              "position": "DEF",
-              "projectedXp": 2.1,
-              "actualPoints": 1,
-              "played": true
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.4,
+              "actualPoints": 0,
+              "played": false,
+              "subbedIn": false
             },
             {
               "id": 650,
@@ -926,6 +923,15 @@
               "projectedXp": 2,
               "actualPoints": 0,
               "played": false
+            },
+            {
+              "id": 362,
+              "name": "Jacquet",
+              "team": "LIV",
+              "position": "DEF",
+              "projectedXp": 2.1,
+              "actualPoints": 1,
+              "played": true
             }
           ],
           "captain": {
@@ -946,26 +952,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 32.9,
-            "median": 32,
-            "p10": 22,
-            "p90": 44,
+            "meanXp": 33.3,
+            "median": 33,
+            "p10": 23,
+            "p90": 45,
             "confidenceInterval": [
-              22,
-              44
+              23,
+              45
             ],
             "haulProbability": 0,
-            "blankProbability": 82,
-            "variance": 75.2
+            "blankProbability": 81,
+            "variance": 83.6
           },
           "reconciliation": {
-            "actualScore": 45,
-            "netActualScore": 45,
-            "insideConfidenceInterval": false,
-            "predictionError": 12.1,
+            "actualScore": 38,
+            "netActualScore": 38,
+            "insideConfidenceInterval": true,
+            "predictionError": 4.7,
             "haulAchieved": false,
-            "blankOccurred": false,
-            "alphaVsTemplate": -30.4
+            "blankOccurred": true,
+            "alphaVsTemplate": -37.4
           }
         },
         "template_value": {
@@ -1129,23 +1135,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 34.8,
+            "meanXp": 33.7,
             "median": 33,
-            "p10": 25,
-            "p90": 47,
+            "p10": 23,
+            "p90": 45,
             "confidenceInterval": [
-              25,
-              47
+              23,
+              45
             ],
             "haulProbability": 0,
-            "blankProbability": 76,
-            "variance": 90.8
+            "blankProbability": 81,
+            "variance": 77.9
           },
           "reconciliation": {
             "actualScore": 42,
             "netActualScore": 42,
             "insideConfidenceInterval": true,
-            "predictionError": 7.2,
+            "predictionError": 8.3,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -33.4
@@ -1173,15 +1179,6 @@
               "played": true
             },
             {
-              "id": 68,
-              "name": "Tavernier",
-              "team": "BOU",
-              "position": "MID",
-              "projectedXp": 2.6,
-              "actualPoints": 1,
-              "played": true
-            },
-            {
               "id": 124,
               "name": "Groß",
               "team": "BHA",
@@ -1191,12 +1188,21 @@
               "played": true
             },
             {
-              "id": 115,
-              "name": "De Cuyper",
+              "id": 127,
+              "name": "Gomez",
               "team": "BHA",
-              "position": "DEF",
-              "projectedXp": 2.3,
-              "actualPoints": 0,
+              "position": "MID",
+              "projectedXp": 2.5,
+              "actualPoints": 5,
+              "played": true
+            },
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.4,
+              "actualPoints": 2,
               "played": true,
               "subbedIn": true
             },
@@ -1266,12 +1272,12 @@
           ],
           "bench": [
             {
-              "id": 597,
-              "name": "Suzuki",
-              "team": "AVL",
+              "id": 567,
+              "name": "Horníček",
+              "team": "NEW",
               "position": "GKP",
               "projectedXp": 2.1,
-              "actualPoints": 2,
+              "actualPoints": 7,
               "played": true
             },
             {
@@ -1285,18 +1291,18 @@
               "subbedIn": false
             },
             {
-              "id": 249,
-              "name": "Barry",
-              "team": "EVE",
-              "position": "FWD",
+              "id": 115,
+              "name": "De Cuyper",
+              "team": "BHA",
+              "position": "DEF",
               "projectedXp": 2.3,
-              "actualPoints": 2,
+              "actualPoints": 0,
               "played": true
             },
             {
-              "id": 539,
-              "name": "O'Nien",
-              "team": "SUN",
+              "id": 650,
+              "name": "Affengruber",
+              "team": "FUL",
               "position": "DEF",
               "projectedXp": 2.1,
               "actualPoints": 0,
@@ -1321,26 +1327,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 36,
-            "median": 35,
+            "meanXp": 35.5,
+            "median": 34,
             "p10": 25,
-            "p90": 48,
+            "p90": 47,
             "confidenceInterval": [
               25,
-              48
+              47
             ],
             "haulProbability": 0,
-            "blankProbability": 71,
-            "variance": 87.9
+            "blankProbability": 75,
+            "variance": 80.7
           },
           "reconciliation": {
-            "actualScore": 90,
-            "netActualScore": 90,
+            "actualScore": 96,
+            "netActualScore": 96,
             "insideConfidenceInterval": false,
-            "predictionError": 54,
+            "predictionError": 60.5,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": -32.8
+            "alphaVsTemplate": -26.8
           }
         },
         "quant_aggressive": {
@@ -1348,6 +1354,15 @@
           "scenario": "quant",
           "scenarioLabel": "Quant Optimal",
           "startingXI": [
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.4,
+              "actualPoints": 2,
+              "played": true
+            },
             {
               "id": 60,
               "name": "Hill",
@@ -1364,15 +1379,6 @@
               "position": "MID",
               "projectedXp": 2.6,
               "actualPoints": 1,
-              "played": true
-            },
-            {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
-              "position": "FWD",
-              "projectedXp": 2.4,
-              "actualPoints": 5,
               "played": true
             },
             {
@@ -1506,26 +1512,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 33.4,
+            "meanXp": 33.1,
             "median": 32,
             "p10": 23,
-            "p90": 45,
+            "p90": 44,
             "confidenceInterval": [
               23,
-              45
+              44
             ],
             "haulProbability": 0,
-            "blankProbability": 81,
-            "variance": 82.1
+            "blankProbability": 82,
+            "variance": 72.5
           },
           "reconciliation": {
-            "actualScore": 73,
-            "netActualScore": 73,
+            "actualScore": 70,
+            "netActualScore": 70,
             "insideConfidenceInterval": false,
-            "predictionError": 39.6,
+            "predictionError": 36.9,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -49.8
+            "alphaVsTemplate": -52.8
           }
         },
         "quant_value": {
@@ -1691,23 +1697,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 30.4,
-            "median": 29,
+            "meanXp": 30.6,
+            "median": 30,
             "p10": 21,
-            "p90": 41,
+            "p90": 42,
             "confidenceInterval": [
               21,
-              41
+              42
             ],
             "haulProbability": 0,
             "blankProbability": 88,
-            "variance": 68.6
+            "variance": 79.3
           },
           "reconciliation": {
             "actualScore": 125,
             "netActualScore": 125,
             "insideConfidenceInterval": false,
-            "predictionError": 94.6,
+            "predictionError": 94.4,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 2.2
@@ -1746,12 +1752,12 @@
               "played": true
             },
             {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
+              "id": 249,
+              "name": "Barry",
+              "team": "EVE",
               "position": "FWD",
-              "projectedXp": 2.4,
-              "actualPoints": 5,
+              "projectedXp": 2.3,
+              "actualPoints": 2,
               "played": true,
               "subbedIn": true
             },
@@ -1840,6 +1846,15 @@
               "subbedIn": false
             },
             {
+              "id": 650,
+              "name": "Affengruber",
+              "team": "FUL",
+              "position": "DEF",
+              "projectedXp": 2.1,
+              "actualPoints": 0,
+              "played": false
+            },
+            {
               "id": 539,
               "name": "O'Nien",
               "team": "SUN",
@@ -1847,15 +1862,6 @@
               "projectedXp": 2.1,
               "actualPoints": 0,
               "played": false
-            },
-            {
-              "id": 173,
-              "name": "Thomas",
-              "team": "COV",
-              "position": "DEF",
-              "projectedXp": 2,
-              "actualPoints": 8,
-              "played": true
             }
           ],
           "captain": {
@@ -1876,26 +1882,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 34.4,
-            "median": 33,
+            "meanXp": 34.6,
+            "median": 34,
             "p10": 24,
-            "p90": 46,
+            "p90": 47,
             "confidenceInterval": [
               24,
-              46
+              47
             ],
             "haulProbability": 0,
-            "blankProbability": 79,
-            "variance": 82.1
+            "blankProbability": 77,
+            "variance": 93.8
           },
           "reconciliation": {
-            "actualScore": 117,
-            "netActualScore": 117,
+            "actualScore": 114,
+            "netActualScore": 114,
             "insideConfidenceInterval": false,
-            "predictionError": 82.6,
+            "predictionError": 79.4,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": -5.8
+            "alphaVsTemplate": -8.8
           }
         },
         "template_aggressive": {
@@ -2006,12 +2012,12 @@
           ],
           "bench": [
             {
-              "id": 597,
-              "name": "Suzuki",
-              "team": "AVL",
+              "id": 567,
+              "name": "Horníček",
+              "team": "NEW",
               "position": "GKP",
               "projectedXp": 2.1,
-              "actualPoints": 2,
+              "actualPoints": 7,
               "played": true
             },
             {
@@ -2061,8 +2067,8 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 35.2,
-            "median": 35,
+            "meanXp": 35.3,
+            "median": 34,
             "p10": 24,
             "p90": 47,
             "confidenceInterval": [
@@ -2071,13 +2077,13 @@
             ],
             "haulProbability": 0,
             "blankProbability": 74,
-            "variance": 85
+            "variance": 83.6
           },
           "reconciliation": {
             "actualScore": 104,
             "netActualScore": 104,
             "insideConfidenceInterval": false,
-            "predictionError": 68.8,
+            "predictionError": 68.7,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -18.8
@@ -2248,14 +2254,14 @@
           "monteCarlo": {
             "meanXp": 34.9,
             "median": 34,
-            "p10": 25,
+            "p10": 24,
             "p90": 47,
             "confidenceInterval": [
-              25,
+              24,
               47
             ],
             "haulProbability": 0,
-            "blankProbability": 76,
+            "blankProbability": 75,
             "variance": 89.4
           },
           "reconciliation": {
@@ -2308,11 +2314,11 @@
               "played": true
             },
             {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
               "position": "FWD",
-              "projectedXp": 2.4,
+              "projectedXp": 2.5,
               "actualPoints": 2,
               "played": true,
               "subbedIn": true
@@ -2383,12 +2389,12 @@
           ],
           "bench": [
             {
-              "id": 1,
-              "name": "Raya",
-              "team": "ARS",
+              "id": 597,
+              "name": "Suzuki",
+              "team": "AVL",
               "position": "GKP",
-              "projectedXp": 2.2,
-              "actualPoints": 3,
+              "projectedXp": 2.1,
+              "actualPoints": 10,
               "played": true
             },
             {
@@ -2411,9 +2417,9 @@
               "played": true
             },
             {
-              "id": 539,
-              "name": "O'Nien",
-              "team": "SUN",
+              "id": 650,
+              "name": "Affengruber",
+              "team": "FUL",
               "position": "DEF",
               "projectedXp": 2.2,
               "actualPoints": 0,
@@ -2440,14 +2446,14 @@
           "monteCarlo": {
             "meanXp": 35.9,
             "median": 35,
-            "p10": 25,
+            "p10": 26,
             "p90": 48,
             "confidenceInterval": [
-              25,
+              26,
               48
             ],
             "haulProbability": 0,
-            "blankProbability": 72,
+            "blankProbability": 73,
             "variance": 89.4
           },
           "reconciliation": {
@@ -2481,6 +2487,15 @@
               "position": "MID",
               "projectedXp": 2.4,
               "actualPoints": 5,
+              "played": true
+            },
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.5,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -2539,15 +2554,6 @@
               "played": true
             },
             {
-              "id": 453,
-              "name": "Barnes",
-              "team": "NEW",
-              "position": "MID",
-              "projectedXp": 2.5,
-              "actualPoints": 12,
-              "played": true
-            },
-            {
               "id": 480,
               "name": "Gibbs-White",
               "team": "NFO",
@@ -2557,12 +2563,12 @@
               "played": true
             },
             {
-              "id": 106,
-              "name": "Thiago",
-              "team": "BRE",
-              "position": "FWD",
-              "projectedXp": 2.4,
-              "actualPoints": 2,
+              "id": 453,
+              "name": "Barnes",
+              "team": "NEW",
+              "position": "MID",
+              "projectedXp": 2.5,
+              "actualPoints": 12,
               "played": true,
               "subbedIn": true
             }
@@ -2627,15 +2633,15 @@
           "monteCarlo": {
             "meanXp": 33.9,
             "median": 33,
-            "p10": 24,
-            "p90": 45,
+            "p10": 23,
+            "p90": 46,
             "confidenceInterval": [
-              24,
-              45
+              23,
+              46
             ],
             "haulProbability": 0,
-            "blankProbability": 81,
-            "variance": 75.2
+            "blankProbability": 80,
+            "variance": 89.4
           },
           "reconciliation": {
             "actualScore": 52,
@@ -2671,13 +2677,22 @@
               "played": true
             },
             {
-              "id": 623,
-              "name": "Bentley",
+              "id": 173,
+              "name": "Thomas",
               "team": "COV",
+              "position": "DEF",
+              "projectedXp": 2.1,
+              "actualPoints": 4,
+              "played": true
+            },
+            {
+              "id": 572,
+              "name": "Tzolakis",
+              "team": "HUL",
               "position": "GKP",
-              "projectedXp": 0.1,
-              "actualPoints": 0,
-              "played": false
+              "projectedXp": 2.2,
+              "actualPoints": 6,
+              "played": true
             },
             {
               "id": 367,
@@ -2716,15 +2731,6 @@
               "played": true
             },
             {
-              "id": 481,
-              "name": "Anderson",
-              "team": "MCI",
-              "position": "MID",
-              "projectedXp": 2.4,
-              "actualPoints": 3,
-              "played": true
-            },
-            {
               "id": 426,
               "name": "B.Fernandes",
               "team": "MUN",
@@ -2743,25 +2749,25 @@
               "played": true
             },
             {
-              "id": 173,
-              "name": "Thomas",
-              "team": "COV",
+              "id": 586,
+              "name": "Mendy",
+              "team": "HUL",
               "position": "DEF",
               "projectedXp": 2.1,
-              "actualPoints": 4,
+              "actualPoints": 8,
               "played": true,
               "subbedIn": true
             }
           ],
           "bench": [
             {
-              "id": 497,
-              "name": "Dubravka",
-              "team": "TOT",
+              "id": 250,
+              "name": "Leno",
+              "team": "FUL",
               "position": "GKP",
-              "projectedXp": 0.1,
-              "actualPoints": 0,
-              "played": false
+              "projectedXp": 1.9,
+              "actualPoints": 1,
+              "played": true
             },
             {
               "id": 539,
@@ -2774,15 +2780,6 @@
               "subbedIn": false
             },
             {
-              "id": 305,
-              "name": "Davis",
-              "team": "IPS",
-              "position": "DEF",
-              "projectedXp": 1.9,
-              "actualPoints": 1,
-              "played": true
-            },
-            {
               "id": 613,
               "name": "Ahoka",
               "team": "SUN",
@@ -2790,6 +2787,15 @@
               "projectedXp": 1.8,
               "actualPoints": 0,
               "played": false
+            },
+            {
+              "id": 290,
+              "name": "Slater",
+              "team": "HUL",
+              "position": "MID",
+              "projectedXp": 1.7,
+              "actualPoints": 3,
+              "played": true
             }
           ],
           "captain": {
@@ -2810,26 +2816,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 30.1,
-            "median": 29,
-            "p10": 20,
-            "p90": 41,
+            "meanXp": 31.3,
+            "median": 30,
+            "p10": 22,
+            "p90": 42,
             "confidenceInterval": [
-              20,
-              41
+              22,
+              42
             ],
             "haulProbability": 0,
-            "blankProbability": 88,
-            "variance": 72.5
+            "blankProbability": 87,
+            "variance": 69.9
           },
           "reconciliation": {
-            "actualScore": 70,
-            "netActualScore": 70,
+            "actualScore": 81,
+            "netActualScore": 81,
             "insideConfidenceInterval": false,
-            "predictionError": 39.9,
-            "haulAchieved": false,
+            "predictionError": 49.7,
+            "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 9.6
+            "alphaVsTemplate": 20.6
           }
         },
         "template_safe": {
@@ -2995,7 +3001,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 36,
+            "meanXp": 35.8,
             "median": 35,
             "p10": 25,
             "p90": 48,
@@ -3004,14 +3010,14 @@
               48
             ],
             "haulProbability": 0,
-            "blankProbability": 71,
-            "variance": 87.9
+            "blankProbability": 72,
+            "variance": 90.8
           },
           "reconciliation": {
             "actualScore": 48,
             "netActualScore": 48,
             "insideConfidenceInterval": true,
-            "predictionError": 12,
+            "predictionError": 12.2,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -12.4
@@ -3023,30 +3029,30 @@
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
             {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.5,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 60,
+              "name": "Hill",
+              "team": "BOU",
+              "position": "DEF",
+              "projectedXp": 2.5,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
               "id": 68,
               "name": "Tavernier",
               "team": "BOU",
               "position": "MID",
               "projectedXp": 2.7,
               "actualPoints": 10,
-              "played": true
-            },
-            {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
-              "position": "FWD",
-              "projectedXp": 2.4,
-              "actualPoints": 2,
-              "played": true
-            },
-            {
-              "id": 566,
-              "name": "Silva",
-              "team": "BOU",
-              "position": "DEF",
-              "projectedXp": 2.3,
-              "actualPoints": 1,
               "played": true
             },
             {
@@ -3060,12 +3066,12 @@
               "subbedIn": true
             },
             {
-              "id": 586,
-              "name": "Mendy",
-              "team": "HUL",
+              "id": 445,
+              "name": "Thiaw",
+              "team": "NEW",
               "position": "DEF",
-              "projectedXp": 2.1,
-              "actualPoints": 8,
+              "projectedXp": 2.2,
+              "actualPoints": -1,
               "played": true,
               "subbedIn": true
             },
@@ -3097,21 +3103,21 @@
               "played": true
             },
             {
+              "id": 481,
+              "name": "Anderson",
+              "team": "MCI",
+              "position": "MID",
+              "projectedXp": 2.4,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
               "id": 426,
               "name": "B.Fernandes",
               "team": "MUN",
               "position": "MID",
               "projectedXp": 3.1,
               "actualPoints": 2,
-              "played": true
-            },
-            {
-              "id": 480,
-              "name": "Gibbs-White",
-              "team": "NFO",
-              "position": "MID",
-              "projectedXp": 2.9,
-              "actualPoints": 3,
               "played": true
             },
             {
@@ -3127,12 +3133,12 @@
           ],
           "bench": [
             {
-              "id": 597,
-              "name": "Suzuki",
-              "team": "AVL",
+              "id": 567,
+              "name": "Horníček",
+              "team": "NEW",
               "position": "GKP",
               "projectedXp": 2.1,
-              "actualPoints": 10,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -3184,26 +3190,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 35.7,
-            "median": 35,
+            "meanXp": 35.1,
+            "median": 34,
             "p10": 25,
-            "p90": 48,
+            "p90": 47,
             "confidenceInterval": [
               25,
-              48
+              47
             ],
             "haulProbability": 0,
-            "blankProbability": 75,
-            "variance": 92.3
+            "blankProbability": 76,
+            "variance": 86.4
           },
           "reconciliation": {
-            "actualScore": 59,
-            "netActualScore": 59,
+            "actualScore": 50,
+            "netActualScore": 50,
             "insideConfidenceInterval": false,
-            "predictionError": 23.3,
+            "predictionError": 14.9,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -1.4
+            "alphaVsTemplate": -10.4
           }
         },
         "template_value": {
@@ -3369,8 +3375,8 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 36.7,
-            "median": 36,
+            "meanXp": 36.1,
+            "median": 35,
             "p10": 25,
             "p90": 49,
             "confidenceInterval": [
@@ -3378,14 +3384,14 @@
               49
             ],
             "haulProbability": 0,
-            "blankProbability": 69,
-            "variance": 92.3
+            "blankProbability": 72,
+            "variance": 101.6
           },
           "reconciliation": {
             "actualScore": 43,
             "netActualScore": 43,
             "insideConfidenceInterval": true,
-            "predictionError": 6.3,
+            "predictionError": 6.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -17.4
@@ -3403,6 +3409,15 @@
           "scenario": "quant",
           "scenarioLabel": "Quant Optimal",
           "startingXI": [
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.6,
+              "actualPoints": 0,
+              "played": true
+            },
             {
               "id": 60,
               "name": "Hill",
@@ -3440,12 +3455,12 @@
               "played": true
             },
             {
-              "id": 249,
-              "name": "Barry",
-              "team": "EVE",
-              "position": "FWD",
-              "projectedXp": 2.4,
-              "actualPoints": 2,
+              "id": 127,
+              "name": "Gomez",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 2.6,
+              "actualPoints": 3,
               "played": true,
               "subbedIn": true
             },
@@ -3464,15 +3479,6 @@
               "team": "LIV",
               "position": "MID",
               "projectedXp": 3,
-              "actualPoints": 3,
-              "played": true
-            },
-            {
-              "id": 368,
-              "name": "Szoboszlai",
-              "team": "LIV",
-              "position": "MID",
-              "projectedXp": 2.7,
               "actualPoints": 3,
               "played": true
             },
@@ -3534,13 +3540,13 @@
               "played": true
             },
             {
-              "id": 539,
-              "name": "O'Nien",
-              "team": "SUN",
+              "id": 650,
+              "name": "Affengruber",
+              "team": "FUL",
               "position": "DEF",
               "projectedXp": 2.2,
-              "actualPoints": 0,
-              "played": false
+              "actualPoints": 8,
+              "played": true
             }
           ],
           "captain": {
@@ -3561,7 +3567,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 37.1,
+            "meanXp": 37.3,
             "median": 36,
             "p10": 26,
             "p90": 49,
@@ -3570,17 +3576,17 @@
               49
             ],
             "haulProbability": 0,
-            "blankProbability": 69,
-            "variance": 86.4
+            "blankProbability": 67,
+            "variance": 83.6
           },
           "reconciliation": {
-            "actualScore": 69,
-            "netActualScore": 69,
+            "actualScore": 67,
+            "netActualScore": 67,
             "insideConfidenceInterval": false,
-            "predictionError": 31.9,
+            "predictionError": 29.7,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -30.2
+            "alphaVsTemplate": -32.2
           }
         },
         "quant_aggressive": {
@@ -3595,6 +3601,15 @@
               "position": "MID",
               "projectedXp": 2.4,
               "actualPoints": 6,
+              "played": true
+            },
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.6,
+              "actualPoints": 0,
               "played": true
             },
             {
@@ -3613,15 +3628,6 @@
               "position": "MID",
               "projectedXp": 2.8,
               "actualPoints": 8,
-              "played": true
-            },
-            {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
-              "position": "FWD",
-              "projectedXp": 2.5,
-              "actualPoints": 5,
               "played": true
             },
             {
@@ -3746,8 +3752,8 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 34.1,
-            "median": 33,
+            "meanXp": 34.5,
+            "median": 34,
             "p10": 24,
             "p90": 46,
             "confidenceInterval": [
@@ -3756,16 +3762,16 @@
             ],
             "haulProbability": 0,
             "blankProbability": 78,
-            "variance": 86.4
+            "variance": 80.7
           },
           "reconciliation": {
-            "actualScore": 49,
-            "netActualScore": 49,
-            "insideConfidenceInterval": false,
-            "predictionError": 14.9,
+            "actualScore": 44,
+            "netActualScore": 44,
+            "insideConfidenceInterval": true,
+            "predictionError": 9.5,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -50.2
+            "alphaVsTemplate": -55.2
           }
         },
         "quant_value": {
@@ -3876,9 +3882,9 @@
           ],
           "bench": [
             {
-              "id": 623,
-              "name": "Bentley",
-              "team": "COV",
+              "id": 497,
+              "name": "Dubravka",
+              "team": "TOT",
               "position": "GKP",
               "projectedXp": 0.1,
               "actualPoints": 0,
@@ -3931,23 +3937,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 33.1,
-            "median": 32,
-            "p10": 23,
+            "meanXp": 32.6,
+            "median": 31,
+            "p10": 22,
             "p90": 45,
             "confidenceInterval": [
-              23,
+              22,
               45
             ],
             "haulProbability": 0,
             "blankProbability": 82,
-            "variance": 86.4
+            "variance": 93.8
           },
           "reconciliation": {
             "actualScore": 104,
             "netActualScore": 104,
             "insideConfidenceInterval": false,
-            "predictionError": 70.9,
+            "predictionError": 71.4,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 4.8
@@ -4116,23 +4122,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 36.6,
+            "meanXp": 37,
             "median": 36,
             "p10": 26,
-            "p90": 48,
+            "p90": 50,
             "confidenceInterval": [
               26,
-              48
+              50
             ],
             "haulProbability": 0,
-            "blankProbability": 72,
-            "variance": 79.3
+            "blankProbability": 68,
+            "variance": 103.1
           },
           "reconciliation": {
             "actualScore": 89,
             "netActualScore": 89,
             "insideConfidenceInterval": false,
-            "predictionError": 52.4,
+            "predictionError": 52,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -10.2
@@ -4143,6 +4149,15 @@
           "scenario": "template",
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.6,
+              "actualPoints": 0,
+              "played": true
+            },
             {
               "id": 60,
               "name": "Hill",
@@ -4159,15 +4174,6 @@
               "position": "MID",
               "projectedXp": 2.8,
               "actualPoints": 8,
-              "played": true
-            },
-            {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
-              "position": "FWD",
-              "projectedXp": 2.5,
-              "actualPoints": 5,
               "played": true
             },
             {
@@ -4301,26 +4307,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 36.6,
-            "median": 35,
+            "meanXp": 37.4,
+            "median": 37,
             "p10": 25,
-            "p90": 49,
+            "p90": 50,
             "confidenceInterval": [
               25,
-              49
+              50
             ],
             "haulProbability": 0,
-            "blankProbability": 69,
-            "variance": 93.8
+            "blankProbability": 65,
+            "variance": 96.9
           },
           "reconciliation": {
-            "actualScore": 66,
-            "netActualScore": 66,
+            "actualScore": 61,
+            "netActualScore": 61,
             "insideConfidenceInterval": false,
-            "predictionError": 29.4,
+            "predictionError": 23.6,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -33.2
+            "alphaVsTemplate": -38.2
           }
         },
         "template_value": {
@@ -4431,12 +4437,12 @@
           ],
           "bench": [
             {
-              "id": 597,
-              "name": "Suzuki",
-              "team": "AVL",
+              "id": 567,
+              "name": "Horníček",
+              "team": "NEW",
               "position": "GKP",
               "projectedXp": 2.2,
-              "actualPoints": 2,
+              "actualPoints": 1,
               "played": true
             },
             {
@@ -4486,23 +4492,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 37.4,
+            "meanXp": 36.8,
             "median": 36,
             "p10": 26,
-            "p90": 50,
+            "p90": 48,
             "confidenceInterval": [
               26,
-              50
+              48
             ],
             "haulProbability": 0,
-            "blankProbability": 67,
-            "variance": 96.9
+            "blankProbability": 69,
+            "variance": 76.6
           },
           "reconciliation": {
             "actualScore": 79,
             "netActualScore": 79,
             "insideConfidenceInterval": false,
-            "predictionError": 41.6,
+            "predictionError": 42.2,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -20.2
@@ -4678,23 +4684,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 38.6,
+            "meanXp": 38.2,
             "median": 38,
-            "p10": 28,
+            "p10": 27,
             "p90": 50,
             "confidenceInterval": [
-              28,
+              27,
               50
             ],
             "haulProbability": 0,
-            "blankProbability": 63,
-            "variance": 79.3
+            "blankProbability": 62,
+            "variance": 85
           },
           "reconciliation": {
             "actualScore": 73,
             "netActualScore": 73,
             "insideConfidenceInterval": false,
-            "predictionError": 34.4,
+            "predictionError": 34.8,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 6.1
@@ -4715,6 +4721,15 @@
               "played": true
             },
             {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.6,
+              "actualPoints": 6,
+              "played": true
+            },
+            {
               "id": 60,
               "name": "Hill",
               "team": "BOU",
@@ -4729,15 +4744,6 @@
               "team": "BOU",
               "position": "MID",
               "projectedXp": 2.9,
-              "actualPoints": 2,
-              "played": true
-            },
-            {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
-              "position": "FWD",
-              "projectedXp": 2.6,
               "actualPoints": 2,
               "played": true
             },
@@ -4864,25 +4870,25 @@
           },
           "monteCarlo": {
             "meanXp": 35.3,
-            "median": 34,
+            "median": 35,
             "p10": 25,
-            "p90": 48,
+            "p90": 47,
             "confidenceInterval": [
               25,
-              48
+              47
             ],
             "haulProbability": 0,
-            "blankProbability": 76,
-            "variance": 98.4
+            "blankProbability": 74,
+            "variance": 83.6
           },
           "reconciliation": {
-            "actualScore": 69,
-            "netActualScore": 69,
+            "actualScore": 73,
+            "netActualScore": 73,
             "insideConfidenceInterval": false,
-            "predictionError": 33.7,
+            "predictionError": 37.7,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 2.1
+            "alphaVsTemplate": 6.1
           }
         },
         "quant_value": {
@@ -5048,23 +5054,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 35.7,
-            "median": 35,
-            "p10": 24,
-            "p90": 48,
+            "meanXp": 36.6,
+            "median": 36,
+            "p10": 26,
+            "p90": 49,
             "confidenceInterval": [
-              24,
-              48
+              26,
+              49
             ],
             "haulProbability": 0,
-            "blankProbability": 73,
-            "variance": 92.3
+            "blankProbability": 70,
+            "variance": 93.8
           },
           "reconciliation": {
             "actualScore": 74,
             "netActualScore": 74,
             "insideConfidenceInterval": false,
-            "predictionError": 38.3,
+            "predictionError": 37.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 7.1
@@ -5233,8 +5239,8 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 37.8,
-            "median": 37,
+            "meanXp": 37.6,
+            "median": 36,
             "p10": 27,
             "p90": 50,
             "confidenceInterval": [
@@ -5243,13 +5249,13 @@
             ],
             "haulProbability": 0,
             "blankProbability": 65,
-            "variance": 90.8
+            "variance": 93.8
           },
           "reconciliation": {
             "actualScore": 70,
             "netActualScore": 70,
             "insideConfidenceInterval": false,
-            "predictionError": 32.2,
+            "predictionError": 32.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 3.1
@@ -5260,6 +5266,15 @@
           "scenario": "template",
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.6,
+              "actualPoints": 6,
+              "played": true
+            },
             {
               "id": 60,
               "name": "Hill",
@@ -5275,15 +5290,6 @@
               "team": "BOU",
               "position": "MID",
               "projectedXp": 2.9,
-              "actualPoints": 2,
-              "played": true
-            },
-            {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
-              "position": "FWD",
-              "projectedXp": 2.6,
               "actualPoints": 2,
               "played": true
             },
@@ -5418,26 +5424,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 37.5,
-            "median": 36,
+            "meanXp": 37.3,
+            "median": 37,
             "p10": 26,
-            "p90": 50,
+            "p90": 49,
             "confidenceInterval": [
               26,
-              50
+              49
             ],
             "haulProbability": 0,
-            "blankProbability": 64,
-            "variance": 95.4
+            "blankProbability": 66,
+            "variance": 83.6
           },
           "reconciliation": {
-            "actualScore": 82,
-            "netActualScore": 82,
+            "actualScore": 86,
+            "netActualScore": 86,
             "insideConfidenceInterval": false,
-            "predictionError": 44.5,
+            "predictionError": 48.7,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 15.1
+            "alphaVsTemplate": 19.1
           }
         },
         "template_value": {
@@ -5603,23 +5609,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 38.3,
-            "median": 38,
+            "meanXp": 38.1,
+            "median": 37,
             "p10": 27,
-            "p90": 51,
+            "p90": 50,
             "confidenceInterval": [
               27,
-              51
+              50
             ],
             "haulProbability": 0,
-            "blankProbability": 61,
-            "variance": 98.4
+            "blankProbability": 64,
+            "variance": 86.4
           },
           "reconciliation": {
             "actualScore": 73,
             "netActualScore": 73,
             "insideConfidenceInterval": false,
-            "predictionError": 34.7,
+            "predictionError": 34.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 6.1
@@ -5741,12 +5747,12 @@
           ],
           "bench": [
             {
-              "id": 597,
-              "name": "Suzuki",
-              "team": "AVL",
+              "id": 567,
+              "name": "Horníček",
+              "team": "NEW",
               "position": "GKP",
               "projectedXp": 2.3,
-              "actualPoints": 2,
+              "actualPoints": 0,
               "played": true
             },
             {
@@ -5798,15 +5804,15 @@
           },
           "monteCarlo": {
             "meanXp": 38.9,
-            "median": 39,
-            "p10": 27,
+            "median": 38,
+            "p10": 28,
             "p90": 51,
             "confidenceInterval": [
-              27,
+              28,
               51
             ],
             "haulProbability": 0,
-            "blankProbability": 59,
+            "blankProbability": 60,
             "variance": 89.4
           },
           "reconciliation": {
@@ -5834,6 +5840,15 @@
               "played": true
             },
             {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.7,
+              "actualPoints": 9,
+              "played": true
+            },
+            {
               "id": 60,
               "name": "Hill",
               "team": "BOU",
@@ -5858,15 +5873,6 @@
               "position": "FWD",
               "projectedXp": 2.6,
               "actualPoints": 7,
-              "played": true
-            },
-            {
-              "id": 106,
-              "name": "Thiago",
-              "team": "BRE",
-              "position": "FWD",
-              "projectedXp": 2.6,
-              "actualPoints": 4,
               "played": true
             },
             {
@@ -5974,9 +5980,9 @@
             "isVcPromoted": false
           },
           "viceCaptain": {
-            "id": 106,
-            "name": "Thiago",
-            "actualPoints": 4
+            "id": 68,
+            "name": "Tavernier",
+            "actualPoints": 1
           },
           "transfers": {
             "in": [],
@@ -5984,26 +5990,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 37,
+            "meanXp": 37.1,
             "median": 36,
             "p10": 26,
-            "p90": 50,
+            "p90": 49,
             "confidenceInterval": [
               26,
-              50
+              49
             ],
             "haulProbability": 0,
-            "blankProbability": 71,
-            "variance": 103.1
+            "blankProbability": 67,
+            "variance": 86.4
           },
           "reconciliation": {
-            "actualScore": 33,
-            "netActualScore": 33,
+            "actualScore": 38,
+            "netActualScore": 38,
             "insideConfidenceInterval": true,
-            "predictionError": -4,
+            "predictionError": 0.9,
             "haulAchieved": false,
             "blankOccurred": true,
-            "alphaVsTemplate": -49.2
+            "alphaVsTemplate": -44.2
           }
         },
         "quant_value": {
@@ -6171,7 +6177,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 36.4,
+            "meanXp": 36.1,
             "median": 36,
             "p10": 25,
             "p90": 48,
@@ -6180,14 +6186,14 @@
               48
             ],
             "haulProbability": 0,
-            "blankProbability": 70,
-            "variance": 82.1
+            "blankProbability": 69,
+            "variance": 86.4
           },
           "reconciliation": {
             "actualScore": 83,
             "netActualScore": 83,
             "insideConfidenceInterval": false,
-            "predictionError": 46.6,
+            "predictionError": 46.9,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 0.8
@@ -6354,23 +6360,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 38.8,
-            "median": 38,
-            "p10": 28,
-            "p90": 50,
+            "meanXp": 39,
+            "median": 39,
+            "p10": 27,
+            "p90": 51,
             "confidenceInterval": [
-              28,
-              50
+              27,
+              51
             ],
             "haulProbability": 0,
             "blankProbability": 60,
-            "variance": 76.6
+            "variance": 87.9
           },
           "reconciliation": {
             "actualScore": 61,
             "netActualScore": 61,
             "insideConfidenceInterval": false,
-            "predictionError": 22.2,
+            "predictionError": 22,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -21.2
@@ -6391,6 +6397,15 @@
               "played": true
             },
             {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.7,
+              "actualPoints": 9,
+              "played": true
+            },
+            {
               "id": 60,
               "name": "Hill",
               "team": "BOU",
@@ -6406,15 +6421,6 @@
               "position": "MID",
               "projectedXp": 3,
               "actualPoints": 1,
-              "played": true
-            },
-            {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
-              "position": "FWD",
-              "projectedXp": 2.6,
-              "actualPoints": 7,
               "played": true
             },
             {
@@ -6484,12 +6490,12 @@
           ],
           "bench": [
             {
-              "id": 597,
-              "name": "Suzuki",
-              "team": "AVL",
+              "id": 529,
+              "name": "Roefs",
+              "team": "SUN",
               "position": "GKP",
-              "projectedXp": 2.3,
-              "actualPoints": 2,
+              "projectedXp": 2.2,
+              "actualPoints": 1,
               "played": true
             },
             {
@@ -6539,26 +6545,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 38.5,
+            "meanXp": 38.9,
             "median": 38,
-            "p10": 27,
-            "p90": 50,
+            "p10": 28,
+            "p90": 51,
             "confidenceInterval": [
-              27,
-              50
+              28,
+              51
             ],
             "haulProbability": 0,
-            "blankProbability": 62,
-            "variance": 80.7
+            "blankProbability": 60,
+            "variance": 89.4
           },
           "reconciliation": {
-            "actualScore": 41,
-            "netActualScore": 41,
+            "actualScore": 43,
+            "netActualScore": 43,
             "insideConfidenceInterval": true,
-            "predictionError": 2.5,
+            "predictionError": 4.1,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -41.2
+            "alphaVsTemplate": -39.2
           }
         },
         "template_value": {
@@ -6722,23 +6728,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 39.4,
-            "median": 39,
-            "p10": 28,
-            "p90": 53,
+            "meanXp": 38.5,
+            "median": 37,
+            "p10": 27,
+            "p90": 51,
             "confidenceInterval": [
-              28,
-              53
+              27,
+              51
             ],
             "haulProbability": 0,
-            "blankProbability": 58,
-            "variance": 112.9
+            "blankProbability": 62,
+            "variance": 95.4
           },
           "reconciliation": {
             "actualScore": 54,
             "netActualScore": 54,
             "insideConfidenceInterval": false,
-            "predictionError": 14.6,
+            "predictionError": 15.5,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -28.2
@@ -6784,6 +6790,15 @@
               "played": true
             },
             {
+              "id": 127,
+              "name": "Gomez",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 2.9,
+              "actualPoints": 8,
+              "played": true
+            },
+            {
               "id": 223,
               "name": "Mateta",
               "team": "CRY",
@@ -6820,15 +6835,6 @@
               "played": true
             },
             {
-              "id": 368,
-              "name": "Szoboszlai",
-              "team": "LIV",
-              "position": "MID",
-              "projectedXp": 3,
-              "actualPoints": 1,
-              "played": true
-            },
-            {
               "id": 411,
               "name": "Haaland",
               "team": "MCI",
@@ -6847,12 +6853,12 @@
               "played": true
             },
             {
-              "id": 504,
-              "name": "Vuskovic",
-              "team": "BHA",
-              "position": "DEF",
-              "projectedXp": 2.6,
-              "actualPoints": 11,
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.8,
+              "actualPoints": 2,
               "played": true,
               "subbedIn": true
             }
@@ -6878,21 +6884,21 @@
               "subbedIn": false
             },
             {
-              "id": 249,
-              "name": "Barry",
-              "team": "EVE",
-              "position": "FWD",
+              "id": 504,
+              "name": "Vuskovic",
+              "team": "BHA",
+              "position": "DEF",
               "projectedXp": 2.6,
-              "actualPoints": 2,
+              "actualPoints": 11,
               "played": true
             },
             {
-              "id": 539,
-              "name": "O'Nien",
-              "team": "SUN",
+              "id": 650,
+              "name": "Affengruber",
+              "team": "FUL",
               "position": "DEF",
               "projectedXp": 2.4,
-              "actualPoints": 1,
+              "actualPoints": 6,
               "played": true
             }
           ],
@@ -6914,7 +6920,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 40.2,
+            "meanXp": 40.3,
             "median": 40,
             "p10": 29,
             "p90": 53,
@@ -6924,16 +6930,16 @@
             ],
             "haulProbability": 0,
             "blankProbability": 54,
-            "variance": 100
+            "variance": 98.4
           },
           "reconciliation": {
-            "actualScore": 78,
-            "netActualScore": 78,
+            "actualScore": 76,
+            "netActualScore": 76,
             "insideConfidenceInterval": false,
-            "predictionError": 37.8,
+            "predictionError": 35.7,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 3.8
+            "alphaVsTemplate": 1.8
           }
         },
         "quant_aggressive": {
@@ -6948,6 +6954,15 @@
               "position": "DEF",
               "projectedXp": 2.9,
               "actualPoints": 8,
+              "played": true
+            },
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.8,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -6975,15 +6990,6 @@
               "position": "FWD",
               "projectedXp": 2.7,
               "actualPoints": 12,
-              "played": true
-            },
-            {
-              "id": 106,
-              "name": "Thiago",
-              "team": "BRE",
-              "position": "FWD",
-              "projectedXp": 2.7,
-              "actualPoints": 4,
               "played": true
             },
             {
@@ -7087,9 +7093,9 @@
             "isVcPromoted": false
           },
           "viceCaptain": {
-            "id": 106,
-            "name": "Thiago",
-            "actualPoints": 4
+            "id": 68,
+            "name": "Tavernier",
+            "actualPoints": 10
           },
           "transfers": {
             "in": [],
@@ -7097,26 +7103,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 38,
-            "median": 37,
-            "p10": 26,
-            "p90": 51,
+            "meanXp": 38.4,
+            "median": 38,
+            "p10": 27,
+            "p90": 50,
             "confidenceInterval": [
-              26,
-              51
+              27,
+              50
             ],
             "haulProbability": 0,
-            "blankProbability": 64,
-            "variance": 103.1
+            "blankProbability": 63,
+            "variance": 82.1
           },
           "reconciliation": {
-            "actualScore": 69,
-            "netActualScore": 69,
+            "actualScore": 67,
+            "netActualScore": 67,
             "insideConfidenceInterval": false,
-            "predictionError": 31,
+            "predictionError": 28.6,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -5.2
+            "alphaVsTemplate": -7.2
           }
         },
         "quant_value": {
@@ -7226,12 +7232,12 @@
           ],
           "bench": [
             {
-              "id": 572,
-              "name": "Tzolakis",
-              "team": "HUL",
+              "id": 250,
+              "name": "Leno",
+              "team": "FUL",
               "position": "GKP",
-              "projectedXp": 2.5,
-              "actualPoints": 3,
+              "projectedXp": 2.2,
+              "actualPoints": 6,
               "played": true
             },
             {
@@ -7280,23 +7286,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 35.4,
+            "meanXp": 35.7,
             "median": 35,
             "p10": 24,
-            "p90": 47,
+            "p90": 49,
             "confidenceInterval": [
               24,
-              47
+              49
             ],
             "haulProbability": 0,
             "blankProbability": 73,
-            "variance": 82.1
+            "variance": 108
           },
           "reconciliation": {
             "actualScore": 69,
             "netActualScore": 69,
             "insideConfidenceInterval": false,
-            "predictionError": 33.6,
+            "predictionError": 33.3,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -5.2
@@ -7465,23 +7471,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 39,
+            "meanXp": 39.7,
             "median": 39,
             "p10": 28,
-            "p90": 51,
+            "p90": 52,
             "confidenceInterval": [
               28,
-              51
+              52
             ],
             "haulProbability": 0,
             "blankProbability": 57,
-            "variance": 87.9
+            "variance": 92.3
           },
           "reconciliation": {
             "actualScore": 78,
             "netActualScore": 78,
             "insideConfidenceInterval": false,
-            "predictionError": 39,
+            "predictionError": 38.3,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 3.8
@@ -7492,6 +7498,15 @@
           "scenario": "template",
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.8,
+              "actualPoints": 2,
+              "played": true
+            },
             {
               "id": 60,
               "name": "Hill",
@@ -7508,15 +7523,6 @@
               "position": "MID",
               "projectedXp": 3.1,
               "actualPoints": 10,
-              "played": true
-            },
-            {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
-              "position": "FWD",
-              "projectedXp": 2.7,
-              "actualPoints": 12,
               "played": true
             },
             {
@@ -7556,15 +7562,6 @@
               "played": true
             },
             {
-              "id": 362,
-              "name": "Jacquet",
-              "team": "LIV",
-              "position": "DEF",
-              "projectedXp": 2.5,
-              "actualPoints": 3,
-              "played": true
-            },
-            {
               "id": 366,
               "name": "Wirtz",
               "team": "LIV",
@@ -7590,6 +7587,15 @@
               "projectedXp": 3.8,
               "actualPoints": 13,
               "played": true
+            },
+            {
+              "id": 539,
+              "name": "O'Nien",
+              "team": "SUN",
+              "position": "DEF",
+              "projectedXp": 2.4,
+              "actualPoints": 1,
+              "played": true
             }
           ],
           "bench": [
@@ -7612,6 +7618,15 @@
               "played": true
             },
             {
+              "id": 445,
+              "name": "Thiaw",
+              "team": "NEW",
+              "position": "DEF",
+              "projectedXp": 2.5,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
               "id": 36,
               "name": "Maatsen",
               "team": "AVL",
@@ -7619,15 +7634,6 @@
               "projectedXp": 2.4,
               "actualPoints": 0,
               "played": false
-            },
-            {
-              "id": 539,
-              "name": "O'Nien",
-              "team": "SUN",
-              "position": "DEF",
-              "projectedXp": 2.4,
-              "actualPoints": 1,
-              "played": true
             }
           ],
           "captain": {
@@ -7648,26 +7654,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 39.2,
-            "median": 38,
-            "p10": 28,
-            "p90": 52,
+            "meanXp": 38.3,
+            "median": 37,
+            "p10": 27,
+            "p90": 51,
             "confidenceInterval": [
-              28,
-              52
+              27,
+              51
             ],
             "haulProbability": 0,
-            "blankProbability": 59,
-            "variance": 100
+            "blankProbability": 65,
+            "variance": 98.4
           },
           "reconciliation": {
-            "actualScore": 75,
-            "netActualScore": 75,
+            "actualScore": 63,
+            "netActualScore": 63,
             "insideConfidenceInterval": false,
-            "predictionError": 35.8,
-            "haulAchieved": true,
+            "predictionError": 24.7,
+            "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 0.8
+            "alphaVsTemplate": -11.2
           }
         },
         "template_value": {
@@ -7778,12 +7784,12 @@
           ],
           "bench": [
             {
-              "id": 597,
-              "name": "Suzuki",
-              "team": "AVL",
+              "id": 567,
+              "name": "Horníček",
+              "team": "NEW",
               "position": "GKP",
               "projectedXp": 2.4,
-              "actualPoints": 8,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -7833,23 +7839,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 40.1,
-            "median": 39,
+            "meanXp": 40.4,
+            "median": 40,
             "p10": 28,
-            "p90": 53,
+            "p90": 54,
             "confidenceInterval": [
               28,
-              53
+              54
             ],
             "haulProbability": 0,
-            "blankProbability": 56,
-            "variance": 101.6
+            "blankProbability": 53,
+            "variance": 112.9
           },
           "reconciliation": {
             "actualScore": 67,
             "netActualScore": 67,
             "insideConfidenceInterval": false,
-            "predictionError": 26.9,
+            "predictionError": 26.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -7.2
@@ -7895,6 +7901,15 @@
               "played": true
             },
             {
+              "id": 127,
+              "name": "Gomez",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 3,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
               "id": 223,
               "name": "Mateta",
               "team": "CRY",
@@ -7929,16 +7944,6 @@
               "projectedXp": 3.4,
               "actualPoints": 6,
               "played": true
-            },
-            {
-              "id": 504,
-              "name": "Vuskovic",
-              "team": "BHA",
-              "position": "DEF",
-              "projectedXp": 2.7,
-              "actualPoints": 1,
-              "played": true,
-              "subbedIn": true
             },
             {
               "id": 411,
@@ -7979,31 +7984,30 @@
               "played": true
             },
             {
-              "id": 368,
-              "name": "Szoboszlai",
-              "team": "LIV",
-              "position": "MID",
-              "projectedXp": 3.1,
-              "actualPoints": 0,
-              "played": false,
-              "subbedIn": false
-            },
-            {
-              "id": 249,
-              "name": "Barry",
-              "team": "EVE",
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
               "position": "FWD",
-              "projectedXp": 2.7,
-              "actualPoints": 2,
+              "projectedXp": 2.9,
+              "actualPoints": 13,
               "played": true
             },
             {
-              "id": 539,
-              "name": "O'Nien",
-              "team": "SUN",
+              "id": 504,
+              "name": "Vuskovic",
+              "team": "BHA",
+              "position": "DEF",
+              "projectedXp": 2.7,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 650,
+              "name": "Affengruber",
+              "team": "FUL",
               "position": "DEF",
               "projectedXp": 2.5,
-              "actualPoints": 9,
+              "actualPoints": 6,
               "played": true
             }
           ],
@@ -8025,26 +8029,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 42.2,
-            "median": 42,
+            "meanXp": 41.4,
+            "median": 40,
             "p10": 30,
             "p90": 55,
             "confidenceInterval": [
               30,
               55
             ],
-            "haulProbability": 0,
-            "blankProbability": 46,
-            "variance": 100
+            "haulProbability": 1,
+            "blankProbability": 52,
+            "variance": 112.9
           },
           "reconciliation": {
-            "actualScore": 65,
-            "netActualScore": 65,
+            "actualScore": 66,
+            "netActualScore": 66,
             "insideConfidenceInterval": false,
-            "predictionError": 22.8,
+            "predictionError": 24.6,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 33.4
+            "alphaVsTemplate": 34.4
           }
         },
         "quant_aggressive": {
@@ -8059,6 +8063,15 @@
               "position": "DEF",
               "projectedXp": 3,
               "actualPoints": 17,
+              "played": true
+            },
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.9,
+              "actualPoints": 13,
               "played": true
             },
             {
@@ -8086,15 +8099,6 @@
               "position": "FWD",
               "projectedXp": 2.8,
               "actualPoints": 6,
-              "played": true
-            },
-            {
-              "id": 106,
-              "name": "Thiago",
-              "team": "BRE",
-              "position": "FWD",
-              "projectedXp": 2.8,
-              "actualPoints": 5,
               "played": true
             },
             {
@@ -8200,9 +8204,9 @@
             "isVcPromoted": false
           },
           "viceCaptain": {
-            "id": 106,
-            "name": "Thiago",
-            "actualPoints": 5
+            "id": 68,
+            "name": "Tavernier",
+            "actualPoints": 10
           },
           "transfers": {
             "in": [],
@@ -8210,26 +8214,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 39.5,
-            "median": 39,
+            "meanXp": 39.4,
+            "median": 38,
             "p10": 28,
-            "p90": 53,
+            "p90": 52,
             "confidenceInterval": [
               28,
-              53
+              52
             ],
             "haulProbability": 0,
-            "blankProbability": 57,
-            "variance": 111.2
+            "blankProbability": 59,
+            "variance": 96.9
           },
           "reconciliation": {
-            "actualScore": 85,
-            "netActualScore": 85,
+            "actualScore": 93,
+            "netActualScore": 93,
             "insideConfidenceInterval": false,
-            "predictionError": 45.5,
+            "predictionError": 53.6,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 53.4
+            "alphaVsTemplate": 61.4
           }
         },
         "quant_value": {
@@ -8402,7 +8406,7 @@
               50
             ],
             "haulProbability": 0,
-            "blankProbability": 65,
+            "blankProbability": 64,
             "variance": 92.3
           },
           "reconciliation": {
@@ -8576,23 +8580,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 41.1,
+            "meanXp": 41.5,
             "median": 41,
-            "p10": 29,
-            "p90": 54,
+            "p10": 30,
+            "p90": 55,
             "confidenceInterval": [
-              29,
-              54
+              30,
+              55
             ],
             "haulProbability": 0,
-            "blankProbability": 49,
-            "variance": 101.6
+            "blankProbability": 50,
+            "variance": 111.2
           },
           "reconciliation": {
             "actualScore": 53,
             "netActualScore": 53,
             "insideConfidenceInterval": true,
-            "predictionError": 11.9,
+            "predictionError": 11.5,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 21.4
@@ -8603,6 +8607,15 @@
           "scenario": "template",
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 2.9,
+              "actualPoints": 13,
+              "played": true
+            },
             {
               "id": 60,
               "name": "Hill",
@@ -8619,15 +8632,6 @@
               "position": "MID",
               "projectedXp": 3.2,
               "actualPoints": 10,
-              "played": true
-            },
-            {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
-              "position": "FWD",
-              "projectedXp": 2.8,
-              "actualPoints": 6,
               "played": true
             },
             {
@@ -8667,15 +8671,6 @@
               "played": true
             },
             {
-              "id": 362,
-              "name": "Jacquet",
-              "team": "LIV",
-              "position": "DEF",
-              "projectedXp": 2.6,
-              "actualPoints": 8,
-              "played": true
-            },
-            {
               "id": 366,
               "name": "Wirtz",
               "team": "LIV",
@@ -8702,6 +8697,15 @@
               "projectedXp": 4,
               "actualPoints": 8,
               "played": true
+            },
+            {
+              "id": 539,
+              "name": "O'Nien",
+              "team": "SUN",
+              "position": "DEF",
+              "projectedXp": 2.5,
+              "actualPoints": 9,
+              "played": true
             }
           ],
           "bench": [
@@ -8725,21 +8729,21 @@
               "subbedIn": false
             },
             {
+              "id": 445,
+              "name": "Thiaw",
+              "team": "NEW",
+              "position": "DEF",
+              "projectedXp": 2.6,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
               "id": 36,
               "name": "Maatsen",
               "team": "AVL",
               "position": "DEF",
               "projectedXp": 2.5,
               "actualPoints": 2,
-              "played": true
-            },
-            {
-              "id": 539,
-              "name": "O'Nien",
-              "team": "SUN",
-              "position": "DEF",
-              "projectedXp": 2.5,
-              "actualPoints": 9,
               "played": true
             }
           ],
@@ -8761,26 +8765,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 41,
+            "meanXp": 40.2,
             "median": 40,
-            "p10": 29,
-            "p90": 55,
+            "p10": 28,
+            "p90": 54,
             "confidenceInterval": [
-              29,
-              55
+              28,
+              54
             ],
             "haulProbability": 0,
-            "blankProbability": 51,
-            "variance": 119.6
+            "blankProbability": 54,
+            "variance": 116.2
           },
           "reconciliation": {
-            "actualScore": 72,
-            "netActualScore": 72,
+            "actualScore": 80,
+            "netActualScore": 80,
             "insideConfidenceInterval": false,
-            "predictionError": 31,
-            "haulAchieved": false,
+            "predictionError": 39.8,
+            "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 40.4
+            "alphaVsTemplate": 48.4
           }
         },
         "template_value": {
@@ -8890,12 +8894,12 @@
           ],
           "bench": [
             {
-              "id": 597,
-              "name": "Suzuki",
-              "team": "AVL",
+              "id": 567,
+              "name": "Horníček",
+              "team": "NEW",
               "position": "GKP",
               "projectedXp": 2.5,
-              "actualPoints": 4,
+              "actualPoints": 8,
               "played": true
             },
             {
@@ -8944,8 +8948,8 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 41.1,
-            "median": 40,
+            "meanXp": 41.4,
+            "median": 41,
             "p10": 29,
             "p90": 54,
             "confidenceInterval": [
@@ -8953,14 +8957,14 @@
               54
             ],
             "haulProbability": 0,
-            "blankProbability": 51,
-            "variance": 101.6
+            "blankProbability": 49,
+            "variance": 96.9
           },
           "reconciliation": {
             "actualScore": 45,
             "netActualScore": 45,
             "insideConfidenceInterval": true,
-            "predictionError": 3.9,
+            "predictionError": 3.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 13.4
@@ -9089,11 +9093,11 @@
               "played": true
             },
             {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
               "position": "FWD",
-              "projectedXp": 2.9,
+              "projectedXp": 3,
               "actualPoints": 9,
               "played": true
             },
@@ -9135,7 +9139,7 @@
           },
           "monteCarlo": {
             "meanXp": 43.1,
-            "median": 42,
+            "median": 43,
             "p10": 30,
             "p90": 57,
             "confidenceInterval": [
@@ -9317,7 +9321,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 40.3,
+            "meanXp": 40.4,
             "median": 39,
             "p10": 29,
             "p90": 53,
@@ -9326,14 +9330,14 @@
               53
             ],
             "haulProbability": 0,
-            "blankProbability": 54,
-            "variance": 98.4
+            "blankProbability": 55,
+            "variance": 96.9
           },
           "reconciliation": {
             "actualScore": 38,
             "netActualScore": 38,
             "insideConfidenceInterval": true,
-            "predictionError": -2.3,
+            "predictionError": -2.4,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -30.3
@@ -9367,7 +9371,7 @@
               "name": "N.Jackson",
               "team": "AVL",
               "position": "FWD",
-              "projectedXp": 2.4,
+              "projectedXp": 3,
               "actualPoints": 9,
               "played": true
             },
@@ -9439,7 +9443,7 @@
               "name": "Van Hecke",
               "team": "TOT",
               "position": "DEF",
-              "projectedXp": 1.4,
+              "projectedXp": 2.2,
               "actualPoints": 15,
               "played": true
             }
@@ -9500,23 +9504,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 38.1,
-            "median": 37,
-            "p10": 26,
-            "p90": 51,
+            "meanXp": 40.1,
+            "median": 39,
+            "p10": 28,
+            "p90": 53,
             "confidenceInterval": [
-              26,
-              51
+              28,
+              53
             ],
-            "haulProbability": 0,
-            "blankProbability": 63,
+            "haulProbability": 1,
+            "blankProbability": 54,
             "variance": 101.6
           },
           "reconciliation": {
             "actualScore": 74,
             "netActualScore": 74,
             "insideConfidenceInterval": false,
-            "predictionError": 35.9,
+            "predictionError": 33.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 5.7
@@ -9528,12 +9532,12 @@
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
             {
-              "id": 1,
-              "name": "Raya",
-              "team": "ARS",
-              "position": "GKP",
-              "projectedXp": 2.6,
-              "actualPoints": 5,
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 3,
+              "actualPoints": 9,
               "played": true
             },
             {
@@ -9552,15 +9556,6 @@
               "position": "DEF",
               "projectedXp": 2.8,
               "actualPoints": 8,
-              "played": true
-            },
-            {
-              "id": 115,
-              "name": "De Cuyper",
-              "team": "BHA",
-              "position": "DEF",
-              "projectedXp": 2.8,
-              "actualPoints": 9,
               "played": true
             },
             {
@@ -9588,6 +9583,15 @@
               "position": "FWD",
               "projectedXp": 2.8,
               "actualPoints": 9,
+              "played": true
+            },
+            {
+              "id": 572,
+              "name": "Tzolakis",
+              "team": "HUL",
+              "position": "GKP",
+              "projectedXp": 2.7,
+              "actualPoints": 1,
               "played": true
             },
             {
@@ -9629,12 +9633,12 @@
           ],
           "bench": [
             {
-              "id": 572,
-              "name": "Tzolakis",
-              "team": "HUL",
+              "id": 385,
+              "name": "Trafford",
+              "team": "LEE",
               "position": "GKP",
-              "projectedXp": 2.7,
-              "actualPoints": 1,
+              "projectedXp": 2.6,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -9647,12 +9651,12 @@
               "played": true
             },
             {
-              "id": 223,
-              "name": "Mateta",
-              "team": "CRY",
-              "position": "FWD",
-              "projectedXp": 3,
-              "actualPoints": -2,
+              "id": 115,
+              "name": "De Cuyper",
+              "team": "BHA",
+              "position": "DEF",
+              "projectedXp": 2.8,
+              "actualPoints": 9,
               "played": true
             },
             {
@@ -9683,26 +9687,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 41.2,
-            "median": 40,
+            "meanXp": 42.2,
+            "median": 41,
             "p10": 30,
-            "p90": 54,
+            "p90": 56,
             "confidenceInterval": [
               30,
-              54
+              56
             ],
             "haulProbability": 0,
-            "blankProbability": 50,
-            "variance": 100
+            "blankProbability": 47,
+            "variance": 116.2
           },
           "reconciliation": {
-            "actualScore": 55,
-            "netActualScore": 55,
-            "insideConfidenceInterval": false,
-            "predictionError": 13.8,
+            "actualScore": 51,
+            "netActualScore": 51,
+            "insideConfidenceInterval": true,
+            "predictionError": 8.8,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -13.3
+            "alphaVsTemplate": -17.3
           }
         },
         "template_aggressive": {
@@ -9738,15 +9742,6 @@
               "played": true
             },
             {
-              "id": 504,
-              "name": "Vuskovic",
-              "team": "BHA",
-              "position": "DEF",
-              "projectedXp": 2.8,
-              "actualPoints": 6,
-              "played": true
-            },
-            {
               "id": 154,
               "name": "Palmer",
               "team": "CHE",
@@ -9771,6 +9766,15 @@
               "position": "GKP",
               "projectedXp": 2.7,
               "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 362,
+              "name": "Jacquet",
+              "team": "LIV",
+              "position": "DEF",
+              "projectedXp": 2.7,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -9866,7 +9870,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 41.1,
+            "meanXp": 41.4,
             "median": 41,
             "p10": 29,
             "p90": 54,
@@ -9875,17 +9879,17 @@
               54
             ],
             "haulProbability": 0,
-            "blankProbability": 50,
-            "variance": 101.6
+            "blankProbability": 49,
+            "variance": 96.9
           },
           "reconciliation": {
-            "actualScore": 42,
-            "netActualScore": 42,
+            "actualScore": 38,
+            "netActualScore": 38,
             "insideConfidenceInterval": true,
-            "predictionError": 0.9,
+            "predictionError": -3.4,
             "haulAchieved": false,
-            "blankOccurred": false,
-            "alphaVsTemplate": -26.3
+            "blankOccurred": true,
+            "alphaVsTemplate": -30.3
           }
         },
         "template_value": {
@@ -9894,12 +9898,12 @@
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
             {
-              "id": 1,
-              "name": "Raya",
-              "team": "ARS",
-              "position": "GKP",
-              "projectedXp": 2.6,
-              "actualPoints": 5,
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 3,
+              "actualPoints": 9,
               "played": true
             },
             {
@@ -9930,15 +9934,6 @@
               "played": true
             },
             {
-              "id": 127,
-              "name": "Gomez",
-              "team": "BHA",
-              "position": "MID",
-              "projectedXp": 3.1,
-              "actualPoints": 3,
-              "played": true
-            },
-            {
               "id": 154,
               "name": "Palmer",
               "team": "CHE",
@@ -9954,6 +9949,15 @@
               "position": "FWD",
               "projectedXp": 2.8,
               "actualPoints": 9,
+              "played": true
+            },
+            {
+              "id": 572,
+              "name": "Tzolakis",
+              "team": "HUL",
+              "position": "GKP",
+              "projectedXp": 2.7,
+              "actualPoints": 1,
               "played": true
             },
             {
@@ -9995,21 +9999,21 @@
           ],
           "bench": [
             {
-              "id": 572,
-              "name": "Tzolakis",
-              "team": "HUL",
+              "id": 385,
+              "name": "Trafford",
+              "team": "LEE",
               "position": "GKP",
-              "projectedXp": 2.7,
-              "actualPoints": 1,
+              "projectedXp": 2.6,
+              "actualPoints": 2,
               "played": true
             },
             {
-              "id": 223,
-              "name": "Mateta",
-              "team": "CRY",
-              "position": "FWD",
-              "projectedXp": 3,
-              "actualPoints": -2,
+              "id": 127,
+              "name": "Gomez",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 3.1,
+              "actualPoints": 3,
               "played": true
             },
             {
@@ -10051,24 +10055,24 @@
           "monteCarlo": {
             "meanXp": 42.3,
             "median": 42,
-            "p10": 30,
-            "p90": 55,
+            "p10": 29,
+            "p90": 56,
             "confidenceInterval": [
-              30,
-              55
+              29,
+              56
             ],
-            "haulProbability": 0,
+            "haulProbability": 1,
             "blankProbability": 46,
-            "variance": 98.4
+            "variance": 114.6
           },
           "reconciliation": {
-            "actualScore": 49,
-            "netActualScore": 49,
+            "actualScore": 51,
+            "netActualScore": 51,
             "insideConfidenceInterval": true,
-            "predictionError": 6.7,
+            "predictionError": 8.7,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -19.3
+            "alphaVsTemplate": -17.3
           }
         }
       }
@@ -10120,12 +10124,12 @@
               "played": true
             },
             {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
               "position": "FWD",
-              "projectedXp": 3,
-              "actualPoints": 9,
+              "projectedXp": 3.1,
+              "actualPoints": 11,
               "played": true,
               "subbedIn": true
             },
@@ -10241,26 +10245,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 44,
-            "median": 43,
+            "meanXp": 44.6,
+            "median": 44,
             "p10": 32,
-            "p90": 59,
+            "p90": 58,
             "confidenceInterval": [
               32,
-              59
+              58
             ],
             "haulProbability": 1,
-            "blankProbability": 39,
-            "variance": 137.3
+            "blankProbability": 37,
+            "variance": 109.6
           },
           "reconciliation": {
-            "actualScore": 77,
-            "netActualScore": 77,
+            "actualScore": 79,
+            "netActualScore": 79,
             "insideConfidenceInterval": false,
-            "predictionError": 33,
+            "predictionError": 34.4,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 6.2
+            "alphaVsTemplate": 8.2
           }
         },
         "quant_aggressive": {
@@ -10435,7 +10439,7 @@
               54
             ],
             "haulProbability": 0,
-            "blankProbability": 49,
+            "blankProbability": 48,
             "variance": 98.4
           },
           "reconciliation": {
@@ -10485,7 +10489,7 @@
               "name": "N.Jackson",
               "team": "AVL",
               "position": "FWD",
-              "projectedXp": 2.5,
+              "projectedXp": 3.1,
               "actualPoints": 11,
               "played": true
             },
@@ -10609,23 +10613,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 40.3,
-            "median": 39,
+            "meanXp": 40.6,
+            "median": 40,
             "p10": 28,
-            "p90": 54,
+            "p90": 53,
             "confidenceInterval": [
               28,
-              54
+              53
             ],
             "haulProbability": 0,
-            "blankProbability": 56,
-            "variance": 114.6
+            "blankProbability": 52,
+            "variance": 93.8
           },
           "reconciliation": {
             "actualScore": 67,
             "netActualScore": 67,
             "insideConfidenceInterval": false,
-            "predictionError": 26.7,
+            "predictionError": 26.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -3.8
@@ -10637,12 +10641,12 @@
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
             {
-              "id": 1,
-              "name": "Raya",
-              "team": "ARS",
-              "position": "GKP",
-              "projectedXp": 2.7,
-              "actualPoints": 6,
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 3.1,
+              "actualPoints": 11,
               "played": true
             },
             {
@@ -10661,15 +10665,6 @@
               "position": "DEF",
               "projectedXp": 2.9,
               "actualPoints": 3,
-              "played": true
-            },
-            {
-              "id": 115,
-              "name": "De Cuyper",
-              "team": "BHA",
-              "position": "DEF",
-              "projectedXp": 2.9,
-              "actualPoints": 6,
               "played": true
             },
             {
@@ -10697,6 +10692,15 @@
               "position": "FWD",
               "projectedXp": 2.9,
               "actualPoints": 16,
+              "played": true
+            },
+            {
+              "id": 572,
+              "name": "Tzolakis",
+              "team": "HUL",
+              "position": "GKP",
+              "projectedXp": 2.8,
+              "actualPoints": 6,
               "played": true
             },
             {
@@ -10738,12 +10742,12 @@
           ],
           "bench": [
             {
-              "id": 572,
-              "name": "Tzolakis",
-              "team": "HUL",
+              "id": 385,
+              "name": "Trafford",
+              "team": "LEE",
               "position": "GKP",
-              "projectedXp": 2.8,
-              "actualPoints": 6,
+              "projectedXp": 2.7,
+              "actualPoints": 10,
               "played": true
             },
             {
@@ -10756,13 +10760,13 @@
               "played": true
             },
             {
-              "id": 223,
-              "name": "Mateta",
-              "team": "CRY",
-              "position": "FWD",
-              "projectedXp": 3.1,
-              "actualPoints": 0,
-              "played": false
+              "id": 115,
+              "name": "De Cuyper",
+              "team": "BHA",
+              "position": "DEF",
+              "projectedXp": 2.9,
+              "actualPoints": 6,
+              "played": true
             },
             {
               "id": 539,
@@ -10792,26 +10796,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 42.8,
+            "meanXp": 43.3,
             "median": 42,
-            "p10": 30,
-            "p90": 55,
+            "p10": 31,
+            "p90": 56,
             "confidenceInterval": [
-              30,
-              55
+              31,
+              56
             ],
             "haulProbability": 1,
             "blankProbability": 42,
-            "variance": 90.8
+            "variance": 98.4
           },
           "reconciliation": {
-            "actualScore": 69,
-            "netActualScore": 69,
+            "actualScore": 74,
+            "netActualScore": 74,
             "insideConfidenceInterval": false,
-            "predictionError": 26.2,
+            "predictionError": 30.7,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -1.8
+            "alphaVsTemplate": 3.2
           }
         },
         "template_aggressive": {
@@ -10844,15 +10848,6 @@
               "position": "MID",
               "projectedXp": 3.2,
               "actualPoints": 9,
-              "played": true
-            },
-            {
-              "id": 504,
-              "name": "Vuskovic",
-              "team": "BHA",
-              "position": "DEF",
-              "projectedXp": 2.9,
-              "actualPoints": 12,
               "played": true
             },
             {
@@ -10918,16 +10913,25 @@
               "projectedXp": 4.2,
               "actualPoints": 2,
               "played": true
+            },
+            {
+              "id": 539,
+              "name": "O'Nien",
+              "team": "SUN",
+              "position": "DEF",
+              "projectedXp": 2.7,
+              "actualPoints": 5,
+              "played": true
             }
           ],
           "bench": [
             {
-              "id": 385,
-              "name": "Trafford",
-              "team": "LEE",
+              "id": 567,
+              "name": "Horníček",
+              "team": "NEW",
               "position": "GKP",
               "projectedXp": 2.7,
-              "actualPoints": 10,
+              "actualPoints": 3,
               "played": true
             },
             {
@@ -10941,22 +10945,22 @@
               "subbedIn": false
             },
             {
-              "id": 539,
-              "name": "O'Nien",
-              "team": "SUN",
+              "id": 650,
+              "name": "Affengruber",
+              "team": "FUL",
               "position": "DEF",
               "projectedXp": 2.7,
-              "actualPoints": 5,
+              "actualPoints": 2,
               "played": true
             },
             {
-              "id": 173,
-              "name": "Thomas",
-              "team": "COV",
+              "id": 330,
+              "name": "Bogle",
+              "team": "LEE",
               "position": "DEF",
-              "projectedXp": 2.6,
-              "actualPoints": 0,
-              "played": false
+              "projectedXp": 2.7,
+              "actualPoints": 7,
+              "played": true
             }
           ],
           "captain": {
@@ -10977,26 +10981,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 42.8,
-            "median": 42,
+            "meanXp": 42.3,
+            "median": 41,
             "p10": 30,
-            "p90": 57,
+            "p90": 56,
             "confidenceInterval": [
               30,
-              57
+              56
             ],
-            "haulProbability": 0,
-            "blankProbability": 45,
-            "variance": 123.1
+            "haulProbability": 1,
+            "blankProbability": 47,
+            "variance": 114.6
           },
           "reconciliation": {
-            "actualScore": 69,
-            "netActualScore": 69,
+            "actualScore": 62,
+            "netActualScore": 62,
             "insideConfidenceInterval": false,
-            "predictionError": 26.2,
+            "predictionError": 19.7,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -1.8
+            "alphaVsTemplate": -8.8
           }
         },
         "template_value": {
@@ -11004,6 +11008,15 @@
           "scenario": "template",
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 3.1,
+              "actualPoints": 11,
+              "played": true
+            },
             {
               "id": 68,
               "name": "Tavernier",
@@ -11014,21 +11027,12 @@
               "played": true
             },
             {
-              "id": 79,
-              "name": "Evanilson",
+              "id": 566,
+              "name": "Silva",
               "team": "BOU",
-              "position": "FWD",
-              "projectedXp": 3,
-              "actualPoints": 9,
-              "played": true
-            },
-            {
-              "id": 115,
-              "name": "De Cuyper",
-              "team": "BHA",
               "position": "DEF",
               "projectedXp": 2.9,
-              "actualPoints": 6,
+              "actualPoints": 3,
               "played": true
             },
             {
@@ -11124,12 +11128,12 @@
               "played": true
             },
             {
-              "id": 60,
-              "name": "Hill",
-              "team": "BOU",
+              "id": 115,
+              "name": "De Cuyper",
+              "team": "BHA",
               "position": "DEF",
-              "projectedXp": 3.1,
-              "actualPoints": 4,
+              "projectedXp": 2.9,
+              "actualPoints": 6,
               "played": true
             },
             {
@@ -11160,7 +11164,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 43.2,
+            "meanXp": 43.5,
             "median": 43,
             "p10": 31,
             "p90": 57,
@@ -11168,18 +11172,18 @@
               31,
               57
             ],
-            "haulProbability": 0,
-            "blankProbability": 40,
-            "variance": 116.2
+            "haulProbability": 1,
+            "blankProbability": 43,
+            "variance": 111.2
           },
           "reconciliation": {
-            "actualScore": 75,
-            "netActualScore": 75,
+            "actualScore": 74,
+            "netActualScore": 74,
             "insideConfidenceInterval": false,
-            "predictionError": 31.8,
-            "haulAchieved": true,
+            "predictionError": 30.5,
+            "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 4.2
+            "alphaVsTemplate": 3.2
           }
         }
       }
@@ -11231,12 +11235,12 @@
               "played": true
             },
             {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
               "position": "FWD",
-              "projectedXp": 3.1,
-              "actualPoints": 6,
+              "projectedXp": 3.2,
+              "actualPoints": 2,
               "played": true,
               "subbedIn": true
             },
@@ -11354,10 +11358,10 @@
           "monteCarlo": {
             "meanXp": 45.4,
             "median": 45,
-            "p10": 33,
+            "p10": 32,
             "p90": 60,
             "confidenceInterval": [
-              33,
+              32,
               60
             ],
             "haulProbability": 1,
@@ -11365,13 +11369,13 @@
             "variance": 130.1
           },
           "reconciliation": {
-            "actualScore": 68,
-            "netActualScore": 68,
+            "actualScore": 64,
+            "netActualScore": 64,
             "insideConfidenceInterval": false,
-            "predictionError": 22.6,
+            "predictionError": 18.6,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 17.9
+            "alphaVsTemplate": 13.9
           }
         },
         "quant_aggressive": {
@@ -11389,11 +11393,11 @@
               "played": true
             },
             {
-              "id": 411,
-              "name": "Haaland",
-              "team": "MCI",
-              "position": "FWD",
-              "projectedXp": 4.4,
+              "id": 230,
+              "name": "Branthwaite",
+              "team": "EVE",
+              "position": "DEF",
+              "projectedXp": 2.8,
               "actualPoints": 2,
               "played": true,
               "subbedIn": true
@@ -11408,23 +11412,23 @@
               "played": true
             },
             {
-              "id": 36,
-              "name": "Maatsen",
-              "team": "AVL",
+              "id": 504,
+              "name": "Vuskovic",
+              "team": "BHA",
               "position": "DEF",
-              "projectedXp": 2.8,
+              "projectedXp": 3,
+              "actualPoints": 0,
+              "played": true
+            },
+            {
+              "id": 379,
+              "name": "Isak",
+              "team": "LIV",
+              "position": "FWD",
+              "projectedXp": 3.1,
               "actualPoints": 5,
               "played": true,
               "subbedIn": true
-            },
-            {
-              "id": 650,
-              "name": "Affengruber",
-              "team": "FUL",
-              "position": "DEF",
-              "projectedXp": 2.8,
-              "actualPoints": 4,
-              "played": true
             },
             {
               "id": 572,
@@ -11472,23 +11476,23 @@
               "played": true
             },
             {
-              "id": 539,
-              "name": "O'Nien",
-              "team": "SUN",
+              "id": 445,
+              "name": "Thiaw",
+              "team": "NEW",
               "position": "DEF",
               "projectedXp": 2.8,
-              "actualPoints": 6,
+              "actualPoints": 7,
               "played": true
             }
           ],
           "bench": [
             {
-              "id": 567,
-              "name": "Horníček",
-              "team": "NEW",
+              "id": 385,
+              "name": "Trafford",
+              "team": "LEE",
               "position": "GKP",
               "projectedXp": 2.8,
-              "actualPoints": 1,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -11502,6 +11506,15 @@
               "subbedIn": false
             },
             {
+              "id": 533,
+              "name": "Mukiele",
+              "team": "SUN",
+              "position": "DEF",
+              "projectedXp": 2.8,
+              "actualPoints": 8,
+              "played": true
+            },
+            {
               "id": 223,
               "name": "Mateta",
               "team": "CRY",
@@ -11510,15 +11523,6 @@
               "actualPoints": 0,
               "played": false,
               "subbedIn": false
-            },
-            {
-              "id": 173,
-              "name": "Thomas",
-              "team": "COV",
-              "position": "DEF",
-              "projectedXp": 2.7,
-              "actualPoints": 3,
-              "played": true
             }
           ],
           "captain": {
@@ -11539,7 +11543,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 43.4,
+            "meanXp": 43.2,
             "median": 42,
             "p10": 31,
             "p90": 57,
@@ -11548,17 +11552,17 @@
               57
             ],
             "haulProbability": 1,
-            "blankProbability": 41,
-            "variance": 112.9
+            "blankProbability": 43,
+            "variance": 116.2
           },
           "reconciliation": {
-            "actualScore": 81,
-            "netActualScore": 81,
+            "actualScore": 78,
+            "netActualScore": 78,
             "insideConfidenceInterval": false,
-            "predictionError": 37.6,
+            "predictionError": 34.8,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 30.9
+            "alphaVsTemplate": 27.9
           }
         },
         "quant_value": {
@@ -11580,7 +11584,7 @@
               "name": "N.Jackson",
               "team": "AVL",
               "position": "FWD",
-              "projectedXp": 2.5,
+              "projectedXp": 3.2,
               "actualPoints": 2,
               "played": true
             },
@@ -11662,7 +11666,7 @@
               "name": "Van Hecke",
               "team": "TOT",
               "position": "DEF",
-              "projectedXp": 1.5,
+              "projectedXp": 2.4,
               "actualPoints": 6,
               "played": true
             }
@@ -11724,23 +11728,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 42.1,
-            "median": 41,
-            "p10": 29,
-            "p90": 56,
+            "meanXp": 43.6,
+            "median": 42,
+            "p10": 31,
+            "p90": 58,
             "confidenceInterval": [
-              29,
-              56
+              31,
+              58
             ],
-            "haulProbability": 0,
-            "blankProbability": 47,
-            "variance": 117.9
+            "haulProbability": 1,
+            "blankProbability": 42,
+            "variance": 126.6
           },
           "reconciliation": {
             "actualScore": 42,
             "netActualScore": 42,
             "insideConfidenceInterval": true,
-            "predictionError": -0.1,
+            "predictionError": -1.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -8.1
@@ -11758,6 +11762,15 @@
               "position": "GKP",
               "projectedXp": 2.8,
               "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 3.2,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -11785,15 +11798,6 @@
               "position": "MID",
               "projectedXp": 3.8,
               "actualPoints": 4,
-              "played": true
-            },
-            {
-              "id": 127,
-              "name": "Gomez",
-              "team": "BHA",
-              "position": "MID",
-              "projectedXp": 3.3,
-              "actualPoints": 3,
               "played": true
             },
             {
@@ -11862,13 +11866,13 @@
               "played": true
             },
             {
-              "id": 223,
-              "name": "Mateta",
-              "team": "CRY",
-              "position": "FWD",
+              "id": 127,
+              "name": "Gomez",
+              "team": "BHA",
+              "position": "MID",
               "projectedXp": 3.3,
-              "actualPoints": 0,
-              "played": false
+              "actualPoints": 3,
+              "played": true
             },
             {
               "id": 60,
@@ -11907,26 +11911,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 44.6,
+            "meanXp": 44.4,
             "median": 44,
             "p10": 32,
-            "p90": 59,
+            "p90": 58,
             "confidenceInterval": [
               32,
-              59
+              58
             ],
-            "haulProbability": 1,
-            "blankProbability": 38,
-            "variance": 126.6
+            "haulProbability": 0,
+            "blankProbability": 39,
+            "variance": 112.9
           },
           "reconciliation": {
-            "actualScore": 33,
-            "netActualScore": 33,
+            "actualScore": 32,
+            "netActualScore": 32,
             "insideConfidenceInterval": true,
-            "predictionError": -11.6,
+            "predictionError": -12.4,
             "haulAchieved": false,
             "blankOccurred": true,
-            "alphaVsTemplate": -17.1
+            "alphaVsTemplate": -18.1
           }
         },
         "template_aggressive": {
@@ -11942,16 +11946,6 @@
               "projectedXp": 3.2,
               "actualPoints": 14,
               "played": true
-            },
-            {
-              "id": 124,
-              "name": "Groß",
-              "team": "BHA",
-              "position": "MID",
-              "projectedXp": 3.8,
-              "actualPoints": 4,
-              "played": true,
-              "subbedIn": true
             },
             {
               "id": 127,
@@ -12034,27 +12028,26 @@
               "projectedXp": 4.4,
               "actualPoints": 2,
               "played": true
+            },
+            {
+              "id": 481,
+              "name": "Anderson",
+              "team": "MCI",
+              "position": "MID",
+              "projectedXp": 3.1,
+              "actualPoints": 10,
+              "played": true
             }
           ],
           "bench": [
             {
-              "id": 385,
-              "name": "Trafford",
-              "team": "LEE",
+              "id": 567,
+              "name": "Horníček",
+              "team": "NEW",
               "position": "GKP",
               "projectedXp": 2.8,
-              "actualPoints": 2,
+              "actualPoints": 1,
               "played": true
-            },
-            {
-              "id": 106,
-              "name": "Thiago",
-              "team": "BRE",
-              "position": "FWD",
-              "projectedXp": 3.1,
-              "actualPoints": 0,
-              "played": false,
-              "subbedIn": false
             },
             {
               "id": 223,
@@ -12065,6 +12058,15 @@
               "actualPoints": 0,
               "played": false,
               "subbedIn": false
+            },
+            {
+              "id": 106,
+              "name": "Thiago",
+              "team": "BRE",
+              "position": "FWD",
+              "projectedXp": 3.1,
+              "actualPoints": 0,
+              "played": false
             },
             {
               "id": 362,
@@ -12094,26 +12096,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 44.4,
+            "meanXp": 44.1,
             "median": 44,
             "p10": 31,
-            "p90": 58,
+            "p90": 57,
             "confidenceInterval": [
               31,
-              58
+              57
             ],
-            "haulProbability": 0,
-            "blankProbability": 37,
-            "variance": 112.9
+            "haulProbability": 1,
+            "blankProbability": 39,
+            "variance": 101.6
           },
           "reconciliation": {
-            "actualScore": 71,
-            "netActualScore": 71,
+            "actualScore": 77,
+            "netActualScore": 77,
             "insideConfidenceInterval": false,
-            "predictionError": 26.6,
-            "haulAchieved": false,
+            "predictionError": 32.9,
+            "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 20.9
+            "alphaVsTemplate": 26.9
           }
         },
         "template_value": {
@@ -12122,12 +12124,12 @@
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
             {
-              "id": 60,
-              "name": "Hill",
-              "team": "BOU",
-              "position": "DEF",
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
               "projectedXp": 3.2,
-              "actualPoints": 14,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -12137,6 +12139,15 @@
               "position": "MID",
               "projectedXp": 3.5,
               "actualPoints": 8,
+              "played": true
+            },
+            {
+              "id": 115,
+              "name": "De Cuyper",
+              "team": "BHA",
+              "position": "DEF",
+              "projectedXp": 3,
+              "actualPoints": 1,
               "played": true
             },
             {
@@ -12158,13 +12169,14 @@
               "played": true
             },
             {
-              "id": 249,
-              "name": "Barry",
-              "team": "EVE",
-              "position": "FWD",
-              "projectedXp": 3,
-              "actualPoints": 2,
-              "played": true
+              "id": 127,
+              "name": "Gomez",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 3.3,
+              "actualPoints": 3,
+              "played": true,
+              "subbedIn": true
             },
             {
               "id": 572,
@@ -12210,15 +12222,6 @@
               "projectedXp": 3.1,
               "actualPoints": 1,
               "played": true
-            },
-            {
-              "id": 480,
-              "name": "Gibbs-White",
-              "team": "NFO",
-              "position": "MID",
-              "projectedXp": 3.7,
-              "actualPoints": 2,
-              "played": true
             }
           ],
           "bench": [
@@ -12238,15 +12241,16 @@
               "position": "FWD",
               "projectedXp": 3.3,
               "actualPoints": 0,
-              "played": false
+              "played": false,
+              "subbedIn": false
             },
             {
-              "id": 650,
-              "name": "Affengruber",
-              "team": "FUL",
+              "id": 60,
+              "name": "Hill",
+              "team": "BOU",
               "position": "DEF",
-              "projectedXp": 2.8,
-              "actualPoints": 4,
+              "projectedXp": 3.2,
+              "actualPoints": 14,
               "played": true
             },
             {
@@ -12277,26 +12281,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 45.6,
-            "median": 46,
-            "p10": 33,
-            "p90": 59,
+            "meanXp": 45.5,
+            "median": 45,
+            "p10": 32,
+            "p90": 60,
             "confidenceInterval": [
-              33,
-              59
+              32,
+              60
             ],
             "haulProbability": 1,
-            "blankProbability": 33,
-            "variance": 109.6
+            "blankProbability": 36,
+            "variance": 128.3
           },
           "reconciliation": {
-            "actualScore": 66,
-            "netActualScore": 66,
-            "insideConfidenceInterval": false,
-            "predictionError": 20.4,
+            "actualScore": 54,
+            "netActualScore": 54,
+            "insideConfidenceInterval": true,
+            "predictionError": 8.5,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 15.9
+            "alphaVsTemplate": 3.9
           }
         }
       }
@@ -12469,23 +12473,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 46.9,
+            "meanXp": 47.1,
             "median": 46,
-            "p10": 33,
-            "p90": 62,
+            "p10": 34,
+            "p90": 61,
             "confidenceInterval": [
-              33,
-              62
+              34,
+              61
             ],
             "haulProbability": 1,
-            "blankProbability": 31,
-            "variance": 139.2
+            "blankProbability": 27,
+            "variance": 117.9
           },
           "reconciliation": {
             "actualScore": 82,
             "netActualScore": 82,
             "insideConfidenceInterval": false,
-            "predictionError": 35.1,
+            "predictionError": 34.9,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 17.8
@@ -12656,23 +12660,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 44.6,
+            "meanXp": 44.5,
             "median": 44,
             "p10": 32,
-            "p90": 57,
+            "p90": 58,
             "confidenceInterval": [
               32,
-              57
+              58
             ],
-            "haulProbability": 0,
-            "blankProbability": 34,
-            "variance": 93.8
+            "haulProbability": 1,
+            "blankProbability": 37,
+            "variance": 111.2
           },
           "reconciliation": {
             "actualScore": 42,
             "netActualScore": 42,
             "insideConfidenceInterval": true,
-            "predictionError": -2.6,
+            "predictionError": -2.5,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -22.2
@@ -12688,7 +12692,7 @@
               "name": "N.Jackson",
               "team": "AVL",
               "position": "FWD",
-              "projectedXp": 2.6,
+              "projectedXp": 3.3,
               "actualPoints": 2,
               "played": true
             },
@@ -12778,7 +12782,7 @@
               "name": "Van Hecke",
               "team": "TOT",
               "position": "DEF",
-              "projectedXp": 1.6,
+              "projectedXp": 2.5,
               "actualPoints": 7,
               "played": true
             }
@@ -12839,23 +12843,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 42.8,
-            "median": 42,
-            "p10": 30,
-            "p90": 56,
+            "meanXp": 44.5,
+            "median": 44,
+            "p10": 32,
+            "p90": 58,
             "confidenceInterval": [
-              30,
-              56
+              32,
+              58
             ],
             "haulProbability": 1,
-            "blankProbability": 46,
-            "variance": 106.3
+            "blankProbability": 38,
+            "variance": 111.2
           },
           "reconciliation": {
             "actualScore": 66,
             "netActualScore": 66,
             "insideConfidenceInterval": false,
-            "predictionError": 23.2,
+            "predictionError": 21.5,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 1.8
@@ -12876,21 +12880,21 @@
               "played": true
             },
             {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 3.3,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
               "id": 68,
               "name": "Tavernier",
               "team": "BOU",
               "position": "MID",
               "projectedXp": 3.6,
               "actualPoints": 10,
-              "played": true
-            },
-            {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
-              "position": "FWD",
-              "projectedXp": 3.2,
-              "actualPoints": 7,
               "played": true
             },
             {
@@ -13022,26 +13026,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 45.4,
-            "median": 44,
+            "meanXp": 45.6,
+            "median": 45,
             "p10": 33,
-            "p90": 59,
+            "p90": 60,
             "confidenceInterval": [
               33,
-              59
+              60
             ],
             "haulProbability": 1,
-            "blankProbability": 34,
-            "variance": 112.9
+            "blankProbability": 32,
+            "variance": 126.6
           },
           "reconciliation": {
-            "actualScore": 76,
-            "netActualScore": 76,
+            "actualScore": 71,
+            "netActualScore": 71,
             "insideConfidenceInterval": false,
-            "predictionError": 30.6,
-            "haulAchieved": true,
+            "predictionError": 25.4,
+            "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 11.8
+            "alphaVsTemplate": 6.8
           }
         },
         "template_aggressive": {
@@ -13068,15 +13072,6 @@
               "played": true
             },
             {
-              "id": 504,
-              "name": "Vuskovic",
-              "team": "BHA",
-              "position": "DEF",
-              "projectedXp": 3.1,
-              "actualPoints": 1,
-              "played": true
-            },
-            {
               "id": 40,
               "name": "Rogers",
               "team": "CHE",
@@ -13086,12 +13081,12 @@
               "played": true
             },
             {
-              "id": 124,
-              "name": "Groß",
-              "team": "BHA",
-              "position": "MID",
-              "projectedXp": 3.9,
-              "actualPoints": 2,
+              "id": 539,
+              "name": "O'Nien",
+              "team": "SUN",
+              "position": "DEF",
+              "projectedXp": 2.9,
+              "actualPoints": 3,
               "played": true,
               "subbedIn": true
             },
@@ -13148,16 +13143,25 @@
               "projectedXp": 4.6,
               "actualPoints": 9,
               "played": true
+            },
+            {
+              "id": 481,
+              "name": "Anderson",
+              "team": "MCI",
+              "position": "MID",
+              "projectedXp": 3.2,
+              "actualPoints": 2,
+              "played": true
             }
           ],
           "bench": [
             {
-              "id": 385,
-              "name": "Trafford",
-              "team": "LEE",
+              "id": 567,
+              "name": "Horníček",
+              "team": "NEW",
               "position": "GKP",
               "projectedXp": 2.9,
-              "actualPoints": 7,
+              "actualPoints": 11,
               "played": true
             },
             {
@@ -13171,15 +13175,6 @@
               "subbedIn": false
             },
             {
-              "id": 539,
-              "name": "O'Nien",
-              "team": "SUN",
-              "position": "DEF",
-              "projectedXp": 2.9,
-              "actualPoints": 3,
-              "played": true
-            },
-            {
               "id": 106,
               "name": "Thiago",
               "team": "BRE",
@@ -13187,6 +13182,15 @@
               "projectedXp": 3.2,
               "actualPoints": 0,
               "played": false
+            },
+            {
+              "id": 504,
+              "name": "Vuskovic",
+              "team": "BHA",
+              "position": "DEF",
+              "projectedXp": 3.1,
+              "actualPoints": 1,
+              "played": true
             }
           ],
           "captain": {
@@ -13207,26 +13211,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 45.1,
-            "median": 45,
-            "p10": 32,
+            "meanXp": 45.4,
+            "median": 44,
+            "p10": 33,
             "p90": 60,
             "confidenceInterval": [
-              32,
+              33,
               60
             ],
-            "haulProbability": 0,
-            "blankProbability": 34,
-            "variance": 135.5
+            "haulProbability": 1,
+            "blankProbability": 33,
+            "variance": 130.1
           },
           "reconciliation": {
-            "actualScore": 59,
-            "netActualScore": 59,
-            "insideConfidenceInterval": true,
-            "predictionError": 13.9,
+            "actualScore": 61,
+            "netActualScore": 61,
+            "insideConfidenceInterval": false,
+            "predictionError": 15.6,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -5.2
+            "alphaVsTemplate": -3.2
           }
         },
         "template_value": {
@@ -13234,6 +13238,15 @@
           "scenario": "template",
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 3.3,
+              "actualPoints": 2,
+              "played": true
+            },
             {
               "id": 68,
               "name": "Tavernier",
@@ -13244,12 +13257,12 @@
               "played": true
             },
             {
-              "id": 566,
-              "name": "Silva",
-              "team": "BOU",
+              "id": 115,
+              "name": "De Cuyper",
+              "team": "BHA",
               "position": "DEF",
               "projectedXp": 3.1,
-              "actualPoints": 4,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -13271,13 +13284,14 @@
               "played": true
             },
             {
-              "id": 249,
-              "name": "Barry",
-              "team": "EVE",
-              "position": "FWD",
-              "projectedXp": 3.1,
+              "id": 127,
+              "name": "Gomez",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 3.4,
               "actualPoints": 2,
-              "played": true
+              "played": true,
+              "subbedIn": true
             },
             {
               "id": 572,
@@ -13295,15 +13309,6 @@
               "position": "DEF",
               "projectedXp": 3.2,
               "actualPoints": 8,
-              "played": true
-            },
-            {
-              "id": 366,
-              "name": "Wirtz",
-              "team": "LIV",
-              "position": "MID",
-              "projectedXp": 3.9,
-              "actualPoints": 7,
               "played": true
             },
             {
@@ -13351,14 +13356,15 @@
               "position": "FWD",
               "projectedXp": 3.4,
               "actualPoints": 0,
-              "played": false
+              "played": false,
+              "subbedIn": false
             },
             {
-              "id": 362,
-              "name": "Jacquet",
-              "team": "LIV",
+              "id": 60,
+              "name": "Hill",
+              "team": "BOU",
               "position": "DEF",
-              "projectedXp": 3,
+              "projectedXp": 3.3,
               "actualPoints": 4,
               "played": true
             },
@@ -13390,26 +13396,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 46.5,
+            "meanXp": 47,
             "median": 46,
-            "p10": 33,
-            "p90": 61,
+            "p10": 34,
+            "p90": 62,
             "confidenceInterval": [
-              33,
-              61
+              34,
+              62
             ],
-            "haulProbability": 1,
-            "blankProbability": 30,
-            "variance": 128.3
+            "haulProbability": 2,
+            "blankProbability": 29,
+            "variance": 137.3
           },
           "reconciliation": {
-            "actualScore": 77,
-            "netActualScore": 77,
+            "actualScore": 70,
+            "netActualScore": 70,
             "insideConfidenceInterval": false,
-            "predictionError": 30.5,
-            "haulAchieved": true,
+            "predictionError": 23,
+            "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 12.8
+            "alphaVsTemplate": 5.8
           }
         }
       }
@@ -13581,16 +13587,16 @@
           },
           "monteCarlo": {
             "meanXp": 49.2,
-            "median": 49,
+            "median": 48,
             "p10": 35,
-            "p90": 64,
+            "p90": 65,
             "confidenceInterval": [
               35,
-              64
+              65
             ],
             "haulProbability": 2,
-            "blankProbability": 22,
-            "variance": 133.7
+            "blankProbability": 23,
+            "variance": 152.4
           },
           "reconciliation": {
             "actualScore": 63,
@@ -13612,7 +13618,7 @@
               "name": "Maatsen",
               "team": "AVL",
               "position": "DEF",
-              "projectedXp": 3,
+              "projectedXp": 2.9,
               "actualPoints": 2,
               "played": true
             },
@@ -13765,23 +13771,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 43.9,
+            "meanXp": 44,
             "median": 43,
-            "p10": 32,
-            "p90": 56,
+            "p10": 31,
+            "p90": 57,
             "confidenceInterval": [
-              32,
-              56
+              31,
+              57
             ],
-            "haulProbability": 1,
+            "haulProbability": 0,
             "blankProbability": 39,
-            "variance": 89.4
+            "variance": 103.1
           },
           "reconciliation": {
             "actualScore": 39,
             "netActualScore": 39,
             "insideConfidenceInterval": true,
-            "predictionError": -4.9,
+            "predictionError": -5,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -15.6
@@ -13815,7 +13821,7 @@
               "name": "N.Jackson",
               "team": "AVL",
               "position": "FWD",
-              "projectedXp": 2.7,
+              "projectedXp": 3.5,
               "actualPoints": 2,
               "played": true
             },
@@ -13887,7 +13893,7 @@
               "name": "Van Hecke",
               "team": "TOT",
               "position": "DEF",
-              "projectedXp": 1.6,
+              "projectedXp": 2.6,
               "actualPoints": 0,
               "played": true
             }
@@ -13948,23 +13954,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 42.7,
-            "median": 42,
-            "p10": 30,
-            "p90": 56,
+            "meanXp": 45.1,
+            "median": 44,
+            "p10": 33,
+            "p90": 59,
             "confidenceInterval": [
-              30,
-              56
+              33,
+              59
             ],
             "haulProbability": 1,
-            "blankProbability": 43,
-            "variance": 108
+            "blankProbability": 34,
+            "variance": 117.9
           },
           "reconciliation": {
             "actualScore": 52,
             "netActualScore": 52,
             "insideConfidenceInterval": true,
-            "predictionError": 9.3,
+            "predictionError": 6.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -2.6
@@ -13976,12 +13982,30 @@
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
             {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 3.5,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
               "id": 68,
               "name": "Tavernier",
               "team": "BOU",
               "position": "MID",
               "projectedXp": 3.8,
               "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 79,
+              "name": "Evanilson",
+              "team": "BOU",
+              "position": "FWD",
+              "projectedXp": 3.4,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -14021,12 +14045,12 @@
               "played": true
             },
             {
-              "id": 249,
-              "name": "Barry",
-              "team": "EVE",
-              "position": "FWD",
-              "projectedXp": 3.3,
-              "actualPoints": 5,
+              "id": 362,
+              "name": "Jacquet",
+              "team": "LIV",
+              "position": "DEF",
+              "projectedXp": 3.1,
+              "actualPoints": 4,
               "played": true
             },
             {
@@ -14044,24 +14068,6 @@
               "team": "MCI",
               "position": "FWD",
               "projectedXp": 4.7,
-              "actualPoints": 8,
-              "played": true
-            },
-            {
-              "id": 449,
-              "name": "Hall",
-              "team": "NEW",
-              "position": "DEF",
-              "projectedXp": 3.4,
-              "actualPoints": 3,
-              "played": true
-            },
-            {
-              "id": 480,
-              "name": "Gibbs-White",
-              "team": "NFO",
-              "position": "MID",
-              "projectedXp": 4,
               "actualPoints": 8,
               "played": true
             },
@@ -14086,12 +14092,21 @@
               "played": true
             },
             {
-              "id": 223,
-              "name": "Mateta",
-              "team": "CRY",
-              "position": "FWD",
+              "id": 127,
+              "name": "Gomez",
+              "team": "BHA",
+              "position": "MID",
               "projectedXp": 3.5,
-              "actualPoints": 7,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 449,
+              "name": "Hall",
+              "team": "NEW",
+              "position": "DEF",
+              "projectedXp": 3.4,
+              "actualPoints": 3,
               "played": true
             },
             {
@@ -14101,15 +14116,6 @@
               "position": "DEF",
               "projectedXp": 3.3,
               "actualPoints": 1,
-              "played": true
-            },
-            {
-              "id": 539,
-              "name": "O'Nien",
-              "team": "SUN",
-              "position": "DEF",
-              "projectedXp": 3,
-              "actualPoints": 3,
               "played": true
             }
           ],
@@ -14131,26 +14137,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 48.1,
-            "median": 48,
-            "p10": 35,
+            "meanXp": 47.5,
+            "median": 47,
+            "p10": 34,
             "p90": 62,
             "confidenceInterval": [
-              35,
+              34,
               62
             ],
             "haulProbability": 1,
-            "blankProbability": 24,
-            "variance": 117.9
+            "blankProbability": 28,
+            "variance": 128.3
           },
           "reconciliation": {
-            "actualScore": 65,
-            "netActualScore": 65,
-            "insideConfidenceInterval": false,
-            "predictionError": 16.9,
+            "actualScore": 57,
+            "netActualScore": 57,
+            "insideConfidenceInterval": true,
+            "predictionError": 9.5,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 10.4
+            "alphaVsTemplate": 2.4
           }
         },
         "template_aggressive": {
@@ -14280,21 +14286,21 @@
               "subbedIn": false
             },
             {
-              "id": 36,
-              "name": "Maatsen",
-              "team": "AVL",
+              "id": 586,
+              "name": "Mendy",
+              "team": "HUL",
               "position": "DEF",
-              "projectedXp": 3,
-              "actualPoints": 2,
+              "projectedXp": 2.8,
+              "actualPoints": 6,
               "played": true
             },
             {
-              "id": 449,
-              "name": "Hall",
-              "team": "NEW",
+              "id": 334,
+              "name": "Muharemović",
+              "team": "LEE",
               "position": "DEF",
-              "projectedXp": 3.4,
-              "actualPoints": 3,
+              "projectedXp": 3.3,
+              "actualPoints": 1,
               "played": true
             }
           ],
@@ -14316,23 +14322,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 46.5,
+            "meanXp": 46.7,
             "median": 46,
-            "p10": 34,
-            "p90": 60,
+            "p10": 33,
+            "p90": 62,
             "confidenceInterval": [
-              34,
-              60
+              33,
+              62
             ],
             "haulProbability": 1,
             "blankProbability": 29,
-            "variance": 111.2
+            "variance": 142.9
           },
           "reconciliation": {
             "actualScore": 51,
             "netActualScore": 51,
             "insideConfidenceInterval": true,
-            "predictionError": 4.5,
+            "predictionError": 4.3,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -3.6
@@ -14499,7 +14505,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 48.5,
+            "meanXp": 48.3,
             "median": 48,
             "p10": 35,
             "p90": 62,
@@ -14507,15 +14513,15 @@
               35,
               62
             ],
-            "haulProbability": 1,
-            "blankProbability": 23,
-            "variance": 111.2
+            "haulProbability": 2,
+            "blankProbability": 25,
+            "variance": 114.6
           },
           "reconciliation": {
             "actualScore": 65,
             "netActualScore": 65,
             "insideConfidenceInterval": false,
-            "predictionError": 16.5,
+            "predictionError": 16.7,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 10.4
@@ -14689,23 +14695,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 51.1,
-            "median": 51,
-            "p10": 37,
+            "meanXp": 50.6,
+            "median": 50,
+            "p10": 36,
             "p90": 66,
             "confidenceInterval": [
-              37,
+              36,
               66
             ],
             "haulProbability": 3,
             "blankProbability": 19,
-            "variance": 135.5
+            "variance": 144.8
           },
           "reconciliation": {
             "actualScore": 56,
             "netActualScore": 56,
             "insideConfidenceInterval": true,
-            "predictionError": 4.9,
+            "predictionError": 5.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -3.2
@@ -14716,6 +14722,15 @@
           "scenario": "quant",
           "scenarioLabel": "Quant Optimal",
           "startingXI": [
+            {
+              "id": 36,
+              "name": "Maatsen",
+              "team": "AVL",
+              "position": "DEF",
+              "projectedXp": 3,
+              "actualPoints": 0,
+              "played": true
+            },
             {
               "id": 106,
               "name": "Thiago",
@@ -14744,15 +14759,6 @@
               "played": true
             },
             {
-              "id": 230,
-              "name": "Branthwaite",
-              "team": "EVE",
-              "position": "DEF",
-              "projectedXp": 3.2,
-              "actualPoints": 6,
-              "played": true
-            },
-            {
               "id": 650,
               "name": "Affengruber",
               "team": "FUL",
@@ -14771,15 +14777,6 @@
               "played": true
             },
             {
-              "id": 155,
-              "name": "Enzo",
-              "team": "MCI",
-              "position": "MID",
-              "projectedXp": 3.4,
-              "actualPoints": 3,
-              "played": true
-            },
-            {
               "id": 481,
               "name": "Anderson",
               "team": "MCI",
@@ -14795,6 +14792,15 @@
               "position": "MID",
               "projectedXp": 4.5,
               "actualPoints": 16,
+              "played": true
+            },
+            {
+              "id": 427,
+              "name": "Mbeumo",
+              "team": "MUN",
+              "position": "MID",
+              "projectedXp": 3.7,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -14881,17 +14887,17 @@
               59
             ],
             "haulProbability": 1,
-            "blankProbability": 33,
+            "blankProbability": 34,
             "variance": 114.6
           },
           "reconciliation": {
-            "actualScore": 89,
-            "netActualScore": 89,
+            "actualScore": 82,
+            "netActualScore": 82,
             "insideConfidenceInterval": false,
-            "predictionError": 43.7,
+            "predictionError": 36.7,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 29.8
+            "alphaVsTemplate": 22.8
           }
         },
         "quant_value": {
@@ -14913,7 +14919,7 @@
               "name": "N.Jackson",
               "team": "AVL",
               "position": "FWD",
-              "projectedXp": 2.8,
+              "projectedXp": 3.6,
               "actualPoints": 1,
               "played": true
             },
@@ -15055,23 +15061,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 46.1,
-            "median": 46,
-            "p10": 32,
-            "p90": 59,
+            "meanXp": 47.9,
+            "median": 47,
+            "p10": 34,
+            "p90": 63,
             "confidenceInterval": [
-              32,
-              59
+              34,
+              63
             ],
-            "haulProbability": 0,
-            "blankProbability": 32,
-            "variance": 101.6
+            "haulProbability": 1,
+            "blankProbability": 27,
+            "variance": 139.2
           },
           "reconciliation": {
             "actualScore": 64,
             "netActualScore": 64,
             "insideConfidenceInterval": false,
-            "predictionError": 17.9,
+            "predictionError": 16.1,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 4.8
@@ -15082,6 +15088,15 @@
           "scenario": "template",
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 3.6,
+              "actualPoints": 1,
+              "played": true
+            },
             {
               "id": 68,
               "name": "Tavernier",
@@ -15164,15 +15179,6 @@
               "played": true
             },
             {
-              "id": 480,
-              "name": "Gibbs-White",
-              "team": "NFO",
-              "position": "MID",
-              "projectedXp": 4.2,
-              "actualPoints": 3,
-              "played": true
-            },
-            {
               "id": 496,
               "name": "Kinsky",
               "team": "TOT",
@@ -15193,6 +15199,15 @@
               "played": true
             },
             {
+              "id": 127,
+              "name": "Gomez",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 3.7,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
               "id": 449,
               "name": "Hall",
               "team": "NEW",
@@ -15202,21 +15217,12 @@
               "played": true
             },
             {
-              "id": 249,
-              "name": "Barry",
-              "team": "EVE",
-              "position": "FWD",
-              "projectedXp": 3.4,
-              "actualPoints": 8,
-              "played": true
-            },
-            {
-              "id": 539,
-              "name": "O'Nien",
-              "team": "SUN",
+              "id": 334,
+              "name": "Muharemović",
+              "team": "LEE",
               "position": "DEF",
-              "projectedXp": 3.1,
-              "actualPoints": 8,
+              "projectedXp": 3.4,
+              "actualPoints": 4,
               "played": true
             }
           ],
@@ -15238,26 +15244,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 48.7,
+            "meanXp": 48.5,
             "median": 48,
-            "p10": 36,
-            "p90": 64,
+            "p10": 35,
+            "p90": 63,
             "confidenceInterval": [
-              36,
-              64
+              35,
+              63
             ],
             "haulProbability": 2,
-            "blankProbability": 24,
-            "variance": 142.9
+            "blankProbability": 25,
+            "variance": 128.3
           },
           "reconciliation": {
-            "actualScore": 38,
-            "netActualScore": 38,
+            "actualScore": 36,
+            "netActualScore": 36,
             "insideConfidenceInterval": true,
-            "predictionError": -10.7,
+            "predictionError": -12.5,
             "haulAchieved": false,
             "blankOccurred": true,
-            "alphaVsTemplate": -21.2
+            "alphaVsTemplate": -23.2
           }
         },
         "template_aggressive": {
@@ -15385,21 +15391,21 @@
               "played": true
             },
             {
-              "id": 36,
-              "name": "Maatsen",
-              "team": "AVL",
+              "id": 586,
+              "name": "Mendy",
+              "team": "HUL",
               "position": "DEF",
-              "projectedXp": 3.1,
-              "actualPoints": 0,
+              "projectedXp": 3,
+              "actualPoints": 8,
               "played": true
             },
             {
-              "id": 449,
-              "name": "Hall",
-              "team": "NEW",
+              "id": 334,
+              "name": "Muharemović",
+              "team": "LEE",
               "position": "DEF",
-              "projectedXp": 3.5,
-              "actualPoints": 2,
+              "projectedXp": 3.4,
+              "actualPoints": 4,
               "played": true
             }
           ],
@@ -15421,23 +15427,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 47.6,
+            "meanXp": 48.3,
             "median": 47,
             "p10": 35,
-            "p90": 61,
+            "p90": 62,
             "confidenceInterval": [
               35,
-              61
+              62
             ],
-            "haulProbability": 1,
-            "blankProbability": 25,
-            "variance": 109.6
+            "haulProbability": 2,
+            "blankProbability": 24,
+            "variance": 114.6
           },
           "reconciliation": {
             "actualScore": 78,
             "netActualScore": 78,
             "insideConfidenceInterval": false,
-            "predictionError": 30.4,
+            "predictionError": 29.7,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 18.8
@@ -15448,6 +15454,15 @@
           "scenario": "template",
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 3.6,
+              "actualPoints": 1,
+              "played": true
+            },
             {
               "id": 68,
               "name": "Tavernier",
@@ -15494,30 +15509,12 @@
               "played": true
             },
             {
-              "id": 127,
-              "name": "Gomez",
-              "team": "BHA",
-              "position": "MID",
-              "projectedXp": 3.7,
-              "actualPoints": 3,
-              "played": true
-            },
-            {
               "id": 40,
               "name": "Rogers",
               "team": "CHE",
               "position": "MID",
               "projectedXp": 3.4,
               "actualPoints": 3,
-              "played": true
-            },
-            {
-              "id": 572,
-              "name": "Tzolakis",
-              "team": "HUL",
-              "position": "GKP",
-              "projectedXp": 3.2,
-              "actualPoints": 11,
               "played": true
             },
             {
@@ -15546,25 +15543,34 @@
               "projectedXp": 4.9,
               "actualPoints": 6,
               "played": true
+            },
+            {
+              "id": 496,
+              "name": "Kinsky",
+              "team": "TOT",
+              "position": "GKP",
+              "projectedXp": 2.9,
+              "actualPoints": 3,
+              "played": true
             }
           ],
           "bench": [
             {
-              "id": 385,
-              "name": "Trafford",
-              "team": "LEE",
+              "id": 572,
+              "name": "Tzolakis",
+              "team": "HUL",
               "position": "GKP",
-              "projectedXp": 3.1,
-              "actualPoints": 2,
+              "projectedXp": 3.2,
+              "actualPoints": 11,
               "played": true
             },
             {
-              "id": 223,
-              "name": "Mateta",
-              "team": "CRY",
-              "position": "FWD",
-              "projectedXp": 3.6,
-              "actualPoints": 13,
+              "id": 127,
+              "name": "Gomez",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 3.7,
+              "actualPoints": 3,
               "played": true
             },
             {
@@ -15604,26 +15610,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 49.9,
-            "median": 49,
+            "meanXp": 48.6,
+            "median": 48,
             "p10": 35,
-            "p90": 65,
+            "p90": 62,
             "confidenceInterval": [
               35,
-              65
+              62
             ],
-            "haulProbability": 3,
-            "blankProbability": 20,
-            "variance": 139.2
+            "haulProbability": 1,
+            "blankProbability": 23,
+            "variance": 109.6
           },
           "reconciliation": {
-            "actualScore": 46,
-            "netActualScore": 46,
+            "actualScore": 36,
+            "netActualScore": 36,
             "insideConfidenceInterval": true,
-            "predictionError": -3.9,
+            "predictionError": -12.6,
             "haulAchieved": false,
-            "blankOccurred": false,
-            "alphaVsTemplate": -13.2
+            "blankOccurred": true,
+            "alphaVsTemplate": -23.2
           }
         }
       }
@@ -15794,23 +15800,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 53.6,
-            "median": 53,
-            "p10": 40,
-            "p90": 69,
+            "meanXp": 52.6,
+            "median": 52,
+            "p10": 39,
+            "p90": 68,
             "confidenceInterval": [
-              40,
-              69
+              39,
+              68
             ],
-            "haulProbability": 4,
-            "blankProbability": 12,
+            "haulProbability": 3,
+            "blankProbability": 14,
             "variance": 144.8
           },
           "reconciliation": {
             "actualScore": 88,
             "netActualScore": 88,
             "insideConfidenceInterval": false,
-            "predictionError": 34.4,
+            "predictionError": 35.4,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 28.5
@@ -15822,21 +15828,21 @@
           "scenarioLabel": "Quant Optimal",
           "startingXI": [
             {
+              "id": 13,
+              "name": "Rice",
+              "team": "ARS",
+              "position": "MID",
+              "projectedXp": 3.6,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
               "id": 60,
               "name": "Hill",
               "team": "BOU",
               "position": "DEF",
               "projectedXp": 3.8,
               "actualPoints": 8,
-              "played": true
-            },
-            {
-              "id": 68,
-              "name": "Tavernier",
-              "team": "BOU",
-              "position": "MID",
-              "projectedXp": 4.1,
-              "actualPoints": 2,
               "played": true
             },
             {
@@ -15867,21 +15873,21 @@
               "played": true
             },
             {
+              "id": 230,
+              "name": "Branthwaite",
+              "team": "EVE",
+              "position": "DEF",
+              "projectedXp": 3.3,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
               "id": 572,
               "name": "Tzolakis",
               "team": "HUL",
               "position": "GKP",
               "projectedXp": 3.4,
               "actualPoints": 10,
-              "played": true
-            },
-            {
-              "id": 586,
-              "name": "Mendy",
-              "team": "HUL",
-              "position": "DEF",
-              "projectedXp": 3.1,
-              "actualPoints": 8,
               "played": true
             },
             {
@@ -15923,9 +15929,9 @@
           ],
           "bench": [
             {
-              "id": 567,
-              "name": "Horníček",
-              "team": "NEW",
+              "id": 597,
+              "name": "Suzuki",
+              "team": "AVL",
               "position": "GKP",
               "projectedXp": 3.2,
               "actualPoints": 6,
@@ -15941,12 +15947,12 @@
               "played": true
             },
             {
-              "id": 426,
-              "name": "B.Fernandes",
-              "team": "MUN",
+              "id": 68,
+              "name": "Tavernier",
+              "team": "BOU",
               "position": "MID",
-              "projectedXp": 4.7,
-              "actualPoints": 3,
+              "projectedXp": 4.1,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -15967,8 +15973,8 @@
             "isVcPromoted": false
           },
           "viceCaptain": {
-            "id": 68,
-            "name": "Tavernier",
+            "id": 79,
+            "name": "Evanilson",
             "actualPoints": 2
           },
           "transfers": {
@@ -15977,26 +15983,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 46.2,
+            "meanXp": 45.6,
             "median": 45,
             "p10": 33,
-            "p90": 60,
+            "p90": 58,
             "confidenceInterval": [
               33,
-              60
+              58
             ],
             "haulProbability": 1,
-            "blankProbability": 31,
-            "variance": 116.2
+            "blankProbability": 33,
+            "variance": 93.8
           },
           "reconciliation": {
-            "actualScore": 88,
-            "netActualScore": 88,
+            "actualScore": 83,
+            "netActualScore": 83,
             "insideConfidenceInterval": false,
-            "predictionError": 41.8,
+            "predictionError": 37.4,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 28.5
+            "alphaVsTemplate": 23.5
           }
         },
         "quant_value": {
@@ -16018,7 +16024,7 @@
               "name": "N.Jackson",
               "team": "AVL",
               "position": "FWD",
-              "projectedXp": 3,
+              "projectedXp": 3.8,
               "actualPoints": 20,
               "played": true
             },
@@ -16106,12 +16112,12 @@
           ],
           "bench": [
             {
-              "id": 250,
-              "name": "Leno",
-              "team": "FUL",
+              "id": 385,
+              "name": "Trafford",
+              "team": "LEE",
               "position": "GKP",
-              "projectedXp": 2.9,
-              "actualPoints": 1,
+              "projectedXp": 3.2,
+              "actualPoints": 11,
               "played": true
             },
             {
@@ -16124,21 +16130,21 @@
               "played": true
             },
             {
-              "id": 368,
-              "name": "Szoboszlai",
-              "team": "LIV",
-              "position": "MID",
-              "projectedXp": 4,
-              "actualPoints": 3,
-              "played": true
-            },
-            {
               "id": 481,
               "name": "Anderson",
               "team": "MCI",
               "position": "MID",
               "projectedXp": 3.6,
               "actualPoints": 8,
+              "played": true
+            },
+            {
+              "id": 45,
+              "name": "McGinn",
+              "team": "AVL",
+              "position": "MID",
+              "projectedXp": 3.3,
+              "actualPoints": 6,
               "played": true
             }
           ],
@@ -16160,23 +16166,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 45.3,
-            "median": 45,
+            "meanXp": 46,
+            "median": 46,
             "p10": 33,
-            "p90": 59,
+            "p90": 60,
             "confidenceInterval": [
               33,
-              59
+              60
             ],
             "haulProbability": 1,
-            "blankProbability": 34,
-            "variance": 114.6
+            "blankProbability": 30,
+            "variance": 119.6
           },
           "reconciliation": {
             "actualScore": 81,
             "netActualScore": 81,
             "insideConfidenceInterval": false,
-            "predictionError": 35.7,
+            "predictionError": 35,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 21.5
@@ -16187,6 +16193,24 @@
           "scenario": "template",
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
+            {
+              "id": 1,
+              "name": "Raya",
+              "team": "ARS",
+              "position": "GKP",
+              "projectedXp": 3.3,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 3.8,
+              "actualPoints": 20,
+              "played": true
+            },
             {
               "id": 60,
               "name": "Hill",
@@ -16233,29 +16257,11 @@
               "played": true
             },
             {
-              "id": 572,
-              "name": "Tzolakis",
-              "team": "HUL",
-              "position": "GKP",
-              "projectedXp": 3.4,
-              "actualPoints": 10,
-              "played": true
-            },
-            {
               "id": 334,
               "name": "Muharemović",
               "team": "LEE",
               "position": "DEF",
               "projectedXp": 3.6,
-              "actualPoints": 8,
-              "played": true
-            },
-            {
-              "id": 362,
-              "name": "Jacquet",
-              "team": "LIV",
-              "position": "DEF",
-              "projectedXp": 3.3,
               "actualPoints": 8,
               "played": true
             },
@@ -16289,21 +16295,12 @@
           ],
           "bench": [
             {
-              "id": 385,
-              "name": "Trafford",
-              "team": "LEE",
+              "id": 572,
+              "name": "Tzolakis",
+              "team": "HUL",
               "position": "GKP",
-              "projectedXp": 3.2,
-              "actualPoints": 11,
-              "played": true
-            },
-            {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
-              "position": "FWD",
-              "projectedXp": 3.6,
-              "actualPoints": 2,
+              "projectedXp": 3.4,
+              "actualPoints": 10,
               "played": true
             },
             {
@@ -16322,6 +16319,15 @@
               "position": "FWD",
               "projectedXp": 3.5,
               "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 539,
+              "name": "O'Nien",
+              "team": "SUN",
+              "position": "DEF",
+              "projectedXp": 3.3,
+              "actualPoints": 8,
               "played": true
             }
           ],
@@ -16343,26 +16349,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 50.9,
-            "median": 50,
-            "p10": 36,
-            "p90": 67,
+            "meanXp": 52.2,
+            "median": 51,
+            "p10": 38,
+            "p90": 68,
             "confidenceInterval": [
-              36,
-              67
+              38,
+              68
             ],
-            "haulProbability": 3,
-            "blankProbability": 19,
-            "variance": 158.2
+            "haulProbability": 2,
+            "blankProbability": 14,
+            "variance": 152.4
           },
           "reconciliation": {
-            "actualScore": 76,
-            "netActualScore": 76,
+            "actualScore": 80,
+            "netActualScore": 80,
             "insideConfidenceInterval": false,
-            "predictionError": 25.1,
+            "predictionError": 27.8,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 16.5
+            "alphaVsTemplate": 20.5
           }
         },
         "template_aggressive": {
@@ -16529,14 +16535,14 @@
             "meanXp": 49.8,
             "median": 49,
             "p10": 36,
-            "p90": 64,
+            "p90": 65,
             "confidenceInterval": [
               36,
-              64
+              65
             ],
             "haulProbability": 2,
-            "blankProbability": 22,
-            "variance": 123.1
+            "blankProbability": 20,
+            "variance": 141
           },
           "reconciliation": {
             "actualScore": 83,
@@ -16553,6 +16559,15 @@
           "scenario": "template",
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
+            {
+              "id": 166,
+              "name": "N.Jackson",
+              "team": "AVL",
+              "position": "FWD",
+              "projectedXp": 3.8,
+              "actualPoints": 20,
+              "played": true
+            },
             {
               "id": 60,
               "name": "Hill",
@@ -16617,15 +16632,6 @@
               "played": true
             },
             {
-              "id": 362,
-              "name": "Jacquet",
-              "team": "LIV",
-              "position": "DEF",
-              "projectedXp": 3.3,
-              "actualPoints": 8,
-              "played": true
-            },
-            {
               "id": 366,
               "name": "Wirtz",
               "team": "LIV",
@@ -16664,12 +16670,12 @@
               "played": true
             },
             {
-              "id": 79,
-              "name": "Evanilson",
-              "team": "BOU",
+              "id": 223,
+              "name": "Mateta",
+              "team": "CRY",
               "position": "FWD",
-              "projectedXp": 3.6,
-              "actualPoints": 2,
+              "projectedXp": 3.8,
+              "actualPoints": 13,
               "played": true
             },
             {
@@ -16682,12 +16688,12 @@
               "played": true
             },
             {
-              "id": 249,
-              "name": "Barry",
-              "team": "EVE",
-              "position": "FWD",
-              "projectedXp": 3.5,
-              "actualPoints": 2,
+              "id": 539,
+              "name": "O'Nien",
+              "team": "SUN",
+              "position": "DEF",
+              "projectedXp": 3.3,
+              "actualPoints": 8,
               "played": true
             }
           ],
@@ -16709,26 +16715,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 51.3,
-            "median": 51,
-            "p10": 37,
-            "p90": 66,
+            "meanXp": 52.8,
+            "median": 52,
+            "p10": 39,
+            "p90": 68,
             "confidenceInterval": [
-              37,
-              66
+              39,
+              68
             ],
-            "haulProbability": 3,
-            "blankProbability": 17,
-            "variance": 131.9
+            "haulProbability": 4,
+            "blankProbability": 15,
+            "variance": 141
           },
           "reconciliation": {
-            "actualScore": 76,
-            "netActualScore": 76,
+            "actualScore": 88,
+            "netActualScore": 88,
             "insideConfidenceInterval": false,
-            "predictionError": 24.7,
+            "predictionError": 35.2,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 16.5
+            "alphaVsTemplate": 28.5
           }
         }
       }
