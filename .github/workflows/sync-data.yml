@@ -42,22 +42,34 @@ jobs:
           fi
           rm -rf fpl-admin-temp
 
+      - name: Check for Data Changes
+        id: changes
+        run: |
+          if [ -z "$(git status --porcelain data/ public/data/)" ]; then
+            echo "has_changes=false" >> $GITHUB_OUTPUT
+          else
+            echo "has_changes=true" >> $GITHUB_OUTPUT
+          fi
+
       - name: Setup Node.js
+        if: steps.changes.outputs.has_changes == 'true'
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: '22'
           cache: 'npm'
 
       - name: Install Dependencies
+        if: steps.changes.outputs.has_changes == 'true'
         run: npm ci
 
       - name: Run Monte Carlo Walk-Forward Archive
+        if: steps.changes.outputs.has_changes == 'true'
         run: npm run archive:mc
 
       - name: Commit and Push Updated Data
+        if: steps.changes.outputs.has_changes == 'true'
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add data/ public/data/
           git diff --staged --quiet || (git commit -m "Auto-sync: Pulled latest FPL data from QuisTech/fpl-admin" && git push)
-
