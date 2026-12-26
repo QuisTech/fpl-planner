@@ -72,11 +72,4 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add data/ public/data/
-          if ! git diff --staged --quiet; then
-            if git diff --staged --name-only | grep -q '^public/data/backtest_results_'; then
-              git commit -m "Auto-sync: Pulled weekly backtest & FPL data from QuisTech/fpl-admin"
-            else
-              git commit -m "Auto-sync: Pulled latest FPL data from QuisTech/fpl-admin [skip ci]"
-            fi
-            git push
-          fi
+          git diff --staged --quiet || (git commit -m "Auto-sync: Pulled latest FPL data from QuisTech/fpl-admin [skip ci]" && git push)
