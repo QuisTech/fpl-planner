@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T07:07:20.541Z",
+  "generatedAt": "2026-12-28T19:18:33.637Z",
   "fuel": "eye-test",
   "startGw": 1,
-  "endGw": 16,
+  "endGw": 17,
   "hasLivePoints": true,
   "scenarios": [
     "quant",
@@ -14,37 +14,37 @@
     "value"
   ],
   "calibrationSummary": {
-    "totalEvaluated": 96,
-    "ciHitCount": 49,
-    "ciCoverageRate": 51,
-    "avgAbsoluteError": 25.1,
+    "totalEvaluated": 102,
+    "ciHitCount": 50,
+    "ciCoverageRate": 49,
+    "avgAbsoluteError": 24.8,
     "haulHitCount": 24,
-    "haulPredictedCount": 95
+    "haulPredictedCount": 101
   },
   "cumulativeTotals": {
     "quant_safe": {
-      "totalPoints": 941,
-      "netAlpha": -172.6
+      "totalPoints": 1002,
+      "netAlpha": -178
     },
     "quant_aggressive": {
-      "totalPoints": 846,
-      "netAlpha": -267.6
+      "totalPoints": 890,
+      "netAlpha": -290
     },
     "quant_value": {
-      "totalPoints": 1198,
-      "netAlpha": 84.4
+      "totalPoints": 1262,
+      "netAlpha": 82
     },
     "template_safe": {
-      "totalPoints": 1021,
-      "netAlpha": -92.6
+      "totalPoints": 1107,
+      "netAlpha": -73
     },
     "template_aggressive": {
-      "totalPoints": 944,
-      "netAlpha": -169.6
+      "totalPoints": 1004,
+      "netAlpha": -176
     },
     "template_value": {
-      "totalPoints": 1022,
-      "netAlpha": -91.6
+      "totalPoints": 1091,
+      "netAlpha": -89
     }
   },
   "gameweeks": [
@@ -216,23 +216,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 100.3,
-            "median": 100,
-            "p10": 75,
-            "p90": 126,
+            "meanXp": 100.9,
+            "median": 101,
+            "p10": 76,
+            "p90": 125,
             "confidenceInterval": [
-              75,
-              126
+              76,
+              125
             ],
-            "haulProbability": 90,
+            "haulProbability": 92,
             "blankProbability": 0,
-            "variance": 403.1
+            "variance": 354.5
           },
           "reconciliation": {
             "actualScore": 68,
             "netActualScore": 68,
             "insideConfidenceInterval": false,
-            "predictionError": -32.3,
+            "predictionError": -32.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -7.4
@@ -403,23 +403,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 100,
-            "median": 100,
-            "p10": 75,
-            "p90": 126,
+            "meanXp": 99.6,
+            "median": 99,
+            "p10": 76,
+            "p90": 125,
             "confidenceInterval": [
-              75,
-              126
+              76,
+              125
             ],
-            "haulProbability": 90,
+            "haulProbability": 91,
             "blankProbability": 0,
-            "variance": 412.6
+            "variance": 393.8
           },
           "reconciliation": {
             "actualScore": 52,
             "netActualScore": 52,
             "insideConfidenceInterval": false,
-            "predictionError": -48,
+            "predictionError": -47.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -23.4
@@ -541,21 +541,21 @@
               "played": true
             },
             {
-              "id": 249,
-              "name": "Barry",
-              "team": "EVE",
+              "id": 167,
+              "name": "Delap",
+              "team": "NFO",
               "position": "FWD",
-              "projectedXp": 6.6,
-              "actualPoints": 8,
-              "played": true
+              "projectedXp": 6.5,
+              "actualPoints": 0,
+              "played": false
             },
             {
-              "id": 483,
-              "name": "Ndoye",
-              "team": "NFO",
+              "id": 481,
+              "name": "Anderson",
+              "team": "MCI",
               "position": "MID",
-              "projectedXp": 6.3,
-              "actualPoints": 3,
+              "projectedXp": 5.7,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -586,23 +586,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 84.8,
+            "meanXp": 84.2,
             "median": 84,
-            "p10": 64,
-            "p90": 107,
+            "p10": 62,
+            "p90": 106,
             "confidenceInterval": [
-              64,
-              107
+              62,
+              106
             ],
-            "haulProbability": 72,
+            "haulProbability": 71,
             "blankProbability": 0,
-            "variance": 300.8
+            "variance": 290.1
           },
           "reconciliation": {
             "actualScore": 99,
             "netActualScore": 99,
             "insideConfidenceInterval": true,
-            "predictionError": 14.2,
+            "predictionError": 14.8,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 23.6
@@ -632,12 +632,12 @@
               "played": true
             },
             {
-              "id": 17,
-              "name": "Merino",
+              "id": 15,
+              "name": "Ødegaard",
               "team": "ARS",
               "position": "MID",
-              "projectedXp": 8.2,
-              "actualPoints": 1,
+              "projectedXp": 8.7,
+              "actualPoints": 11,
               "played": true
             },
             {
@@ -686,8 +686,8 @@
               "played": true
             },
             {
-              "id": 423,
-              "name": "Shaw",
+              "id": 418,
+              "name": "Maguire",
               "team": "MUN",
               "position": "DEF",
               "projectedXp": 3,
@@ -704,13 +704,14 @@
               "played": true
             },
             {
-              "id": 480,
-              "name": "Gibbs-White",
-              "team": "NFO",
-              "position": "MID",
-              "projectedXp": 7.1,
-              "actualPoints": 2,
-              "played": true
+              "id": 279,
+              "name": "Ajayi",
+              "team": "HUL",
+              "position": "DEF",
+              "projectedXp": 8.3,
+              "actualPoints": 14,
+              "played": true,
+              "subbedIn": true
             }
           ],
           "bench": [
@@ -724,31 +725,32 @@
               "played": true
             },
             {
-              "id": 279,
-              "name": "Ajayi",
-              "team": "HUL",
-              "position": "DEF",
-              "projectedXp": 8.3,
-              "actualPoints": 14,
-              "played": true
-            },
-            {
               "id": 167,
               "name": "Delap",
               "team": "NFO",
               "position": "FWD",
               "projectedXp": 6.5,
               "actualPoints": 0,
-              "played": false
+              "played": false,
+              "subbedIn": false
             },
             {
-              "id": 155,
-              "name": "Enzo",
+              "id": 483,
+              "name": "Ndoye",
+              "team": "NFO",
+              "position": "MID",
+              "projectedXp": 6.3,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 400,
+              "name": "Doku",
               "team": "MCI",
               "position": "MID",
-              "projectedXp": 6.1,
-              "actualPoints": 1,
-              "played": true
+              "projectedXp": 6.3,
+              "actualPoints": 0,
+              "played": false
             }
           ],
           "captain": {
@@ -769,26 +771,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 94.5,
-            "median": 93,
+            "meanXp": 94.3,
+            "median": 94,
             "p10": 71,
-            "p90": 120,
+            "p90": 119,
             "confidenceInterval": [
               71,
-              120
+              119
             ],
-            "haulProbability": 86,
+            "haulProbability": 85,
             "blankProbability": 0,
-            "variance": 396.9
+            "variance": 372.4
           },
           "reconciliation": {
-            "actualScore": 51,
-            "netActualScore": 51,
-            "insideConfidenceInterval": false,
-            "predictionError": -43.5,
+            "actualScore": 73,
+            "netActualScore": 73,
+            "insideConfidenceInterval": true,
+            "predictionError": -21.3,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -24.4
+            "alphaVsTemplate": -2.4
           }
         },
         "template_aggressive": {
@@ -860,8 +862,8 @@
               "played": true
             },
             {
-              "id": 423,
-              "name": "Shaw",
+              "id": 418,
+              "name": "Maguire",
               "team": "MUN",
               "position": "DEF",
               "projectedXp": 3,
@@ -954,23 +956,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 94.6,
-            "median": 95,
-            "p10": 71,
-            "p90": 119,
+            "meanXp": 95.6,
+            "median": 94,
+            "p10": 70,
+            "p90": 122,
             "confidenceInterval": [
-              71,
-              119
+              70,
+              122
             ],
-            "haulProbability": 87,
+            "haulProbability": 84,
             "blankProbability": 0,
-            "variance": 363.4
+            "variance": 425.4
           },
           "reconciliation": {
             "actualScore": 52,
             "netActualScore": 52,
             "insideConfidenceInterval": false,
-            "predictionError": -42.6,
+            "predictionError": -43.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -23.4
@@ -1000,12 +1002,12 @@
               "played": true
             },
             {
-              "id": 17,
-              "name": "Merino",
+              "id": 15,
+              "name": "Ødegaard",
               "team": "ARS",
               "position": "MID",
-              "projectedXp": 8.2,
-              "actualPoints": 1,
+              "projectedXp": 8.7,
+              "actualPoints": 11,
               "played": true
             },
             {
@@ -1045,8 +1047,8 @@
               "played": true
             },
             {
-              "id": 423,
-              "name": "Shaw",
+              "id": 418,
+              "name": "Maguire",
               "team": "MUN",
               "position": "DEF",
               "projectedXp": 3,
@@ -1073,12 +1075,12 @@
               "subbedIn": true
             },
             {
-              "id": 480,
-              "name": "Gibbs-White",
+              "id": 483,
+              "name": "Ndoye",
               "team": "NFO",
               "position": "MID",
-              "projectedXp": 7.1,
-              "actualPoints": 2,
+              "projectedXp": 6.3,
+              "actualPoints": 3,
               "played": true
             }
           ],
@@ -1103,13 +1105,13 @@
               "subbedIn": false
             },
             {
-              "id": 155,
-              "name": "Enzo",
+              "id": 400,
+              "name": "Doku",
               "team": "MCI",
               "position": "MID",
-              "projectedXp": 6.1,
-              "actualPoints": 1,
-              "played": true
+              "projectedXp": 6.3,
+              "actualPoints": 0,
+              "played": false
             },
             {
               "id": 237,
@@ -1139,26 +1141,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 95.8,
+            "meanXp": 95.4,
             "median": 95,
-            "p10": 71,
+            "p10": 70,
             "p90": 120,
             "confidenceInterval": [
-              71,
+              70,
               120
             ],
-            "haulProbability": 87,
+            "haulProbability": 86,
             "blankProbability": 0,
-            "variance": 357.4
+            "variance": 369.4
           },
           "reconciliation": {
-            "actualScore": 56,
-            "netActualScore": 56,
+            "actualScore": 67,
+            "netActualScore": 67,
             "insideConfidenceInterval": false,
-            "predictionError": -39.8,
+            "predictionError": -28.4,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -19.4
+            "alphaVsTemplate": -8.4
           }
         }
       }
@@ -1333,23 +1335,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 102.6,
-            "median": 102,
-            "p10": 76,
+            "meanXp": 101.1,
+            "median": 100,
+            "p10": 75,
             "p90": 129,
             "confidenceInterval": [
-              76,
+              75,
               129
             ],
             "haulProbability": 91,
             "blankProbability": 0,
-            "variance": 425.4
+            "variance": 475.1
           },
           "reconciliation": {
             "actualScore": 94,
             "netActualScore": 94,
             "insideConfidenceInterval": true,
-            "predictionError": -8.6,
+            "predictionError": -7.1,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -28.8
@@ -1520,23 +1522,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 98.6,
+            "meanXp": 99.7,
             "median": 99,
-            "p10": 73,
-            "p90": 123,
+            "p10": 74,
+            "p90": 128,
             "confidenceInterval": [
-              73,
-              123
+              74,
+              128
             ],
             "haulProbability": 89,
             "blankProbability": 0,
-            "variance": 363.4
+            "variance": 488.8
           },
           "reconciliation": {
             "actualScore": 77,
             "netActualScore": 77,
             "insideConfidenceInterval": true,
-            "predictionError": -21.6,
+            "predictionError": -22.7,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -45.8
@@ -1703,23 +1705,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 91.7,
+            "meanXp": 91.6,
             "median": 92,
             "p10": 68,
-            "p90": 117,
+            "p90": 115,
             "confidenceInterval": [
               68,
-              117
+              115
             ],
-            "haulProbability": 81,
+            "haulProbability": 83,
             "blankProbability": 0,
-            "variance": 390.7
+            "variance": 334.2
           },
           "reconciliation": {
             "actualScore": 119,
             "netActualScore": 119,
             "insideConfidenceInterval": false,
-            "predictionError": 27.3,
+            "predictionError": 27.4,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -3.8
@@ -1887,16 +1889,16 @@
           },
           "monteCarlo": {
             "meanXp": 98.1,
-            "median": 98,
-            "p10": 74,
-            "p90": 123,
+            "median": 97,
+            "p10": 73,
+            "p90": 122,
             "confidenceInterval": [
-              74,
-              123
+              73,
+              122
             ],
-            "haulProbability": 90,
+            "haulProbability": 89,
             "blankProbability": 0,
-            "variance": 378.4
+            "variance": 348.6
           },
           "reconciliation": {
             "actualScore": 115,
@@ -2073,23 +2075,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 97.1,
+            "meanXp": 97.5,
             "median": 97,
             "p10": 71,
-            "p90": 123,
+            "p90": 124,
             "confidenceInterval": [
               71,
-              123
+              124
             ],
             "haulProbability": 87,
             "blankProbability": 0,
-            "variance": 409.4
+            "variance": 428.6
           },
           "reconciliation": {
             "actualScore": 95,
             "netActualScore": 95,
             "insideConfidenceInterval": true,
-            "predictionError": -2.1,
+            "predictionError": -2.5,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -27.8
@@ -2256,23 +2258,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 98.3,
+            "meanXp": 98.9,
             "median": 98,
-            "p10": 73,
+            "p10": 74,
             "p90": 125,
             "confidenceInterval": [
-              73,
+              74,
               125
             ],
-            "haulProbability": 88,
+            "haulProbability": 89,
             "blankProbability": 0,
-            "variance": 435.1
+            "variance": 415.8
           },
           "reconciliation": {
             "actualScore": 115,
             "netActualScore": 115,
             "insideConfidenceInterval": true,
-            "predictionError": 16.7,
+            "predictionError": 16.1,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -7.8
@@ -2448,23 +2450,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 101.5,
-            "median": 101,
-            "p10": 76,
-            "p90": 128,
+            "meanXp": 99,
+            "median": 98,
+            "p10": 72,
+            "p90": 126,
             "confidenceInterval": [
-              76,
-              128
+              72,
+              126
             ],
-            "haulProbability": 91,
+            "haulProbability": 88,
             "blankProbability": 0,
-            "variance": 428.6
+            "variance": 444.9
           },
           "reconciliation": {
             "actualScore": 42,
             "netActualScore": 42,
             "insideConfidenceInterval": false,
-            "predictionError": -59.5,
+            "predictionError": -57,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -18.4
@@ -2638,23 +2640,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 89.4,
+            "meanXp": 90,
             "median": 89,
-            "p10": 67,
+            "p10": 68,
             "p90": 111,
             "confidenceInterval": [
-              67,
+              68,
               111
             ],
-            "haulProbability": 81,
+            "haulProbability": 83,
             "blankProbability": 0,
-            "variance": 284.8
+            "variance": 269.2
           },
           "reconciliation": {
             "actualScore": 24,
             "netActualScore": 24,
             "insideConfidenceInterval": false,
-            "predictionError": -65.4,
+            "predictionError": -66,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -36.4
@@ -2823,23 +2825,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 89.3,
+            "meanXp": 90,
             "median": 89,
-            "p10": 65,
+            "p10": 67,
             "p90": 114,
             "confidenceInterval": [
-              65,
+              67,
               114
             ],
-            "haulProbability": 76,
+            "haulProbability": 78,
             "blankProbability": 0,
-            "variance": 372.4
+            "variance": 351.6
           },
           "reconciliation": {
             "actualScore": 66,
             "netActualScore": 66,
-            "insideConfidenceInterval": true,
-            "predictionError": -23.3,
+            "insideConfidenceInterval": false,
+            "predictionError": -24,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 5.6
@@ -3008,23 +3010,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 97.9,
+            "meanXp": 98.4,
             "median": 97,
-            "p10": 71,
+            "p10": 72,
             "p90": 126,
             "confidenceInterval": [
-              71,
+              72,
               126
             ],
-            "haulProbability": 87,
+            "haulProbability": 88,
             "blankProbability": 0,
-            "variance": 481.9
+            "variance": 464.9
           },
           "reconciliation": {
             "actualScore": 41,
             "netActualScore": 41,
             "insideConfidenceInterval": false,
-            "predictionError": -56.9,
+            "predictionError": -57.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -19.4
@@ -3195,23 +3197,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 98.8,
-            "median": 99,
+            "meanXp": 98.3,
+            "median": 98,
             "p10": 73,
-            "p90": 124,
+            "p90": 125,
             "confidenceInterval": [
               73,
-              124
+              125
             ],
             "haulProbability": 88,
             "blankProbability": 0,
-            "variance": 387.6
+            "variance": 435.1
           },
           "reconciliation": {
             "actualScore": 35,
             "netActualScore": 35,
             "insideConfidenceInterval": false,
-            "predictionError": -63.8,
+            "predictionError": -63.3,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -25.4
@@ -3382,15 +3384,15 @@
           "monteCarlo": {
             "meanXp": 98.4,
             "median": 98,
-            "p10": 72,
-            "p90": 124,
+            "p10": 73,
+            "p90": 126,
             "confidenceInterval": [
-              72,
-              124
+              73,
+              126
             ],
-            "haulProbability": 87,
+            "haulProbability": 89,
             "blankProbability": 0,
-            "variance": 400
+            "variance": 464.9
           },
           "reconciliation": {
             "actualScore": 41,
@@ -3574,23 +3576,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 89.4,
+            "meanXp": 88.6,
             "median": 89,
             "p10": 66,
-            "p90": 113,
+            "p90": 112,
             "confidenceInterval": [
               66,
-              113
+              112
             ],
             "haulProbability": 79,
             "blankProbability": 0,
-            "variance": 339.9
+            "variance": 334.2
           },
           "reconciliation": {
             "actualScore": 34,
             "netActualScore": 34,
             "insideConfidenceInterval": false,
-            "predictionError": -55.4,
+            "predictionError": -54.6,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -65.2
@@ -3761,23 +3763,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 85.2,
-            "median": 85,
-            "p10": 65,
-            "p90": 106,
+            "meanXp": 84.9,
+            "median": 84,
+            "p10": 64,
+            "p90": 107,
             "confidenceInterval": [
-              65,
-              106
+              64,
+              107
             ],
             "haulProbability": 74,
             "blankProbability": 0,
-            "variance": 264.1
+            "variance": 298.1
           },
           "reconciliation": {
             "actualScore": 15,
             "netActualScore": 15,
             "insideConfidenceInterval": false,
-            "predictionError": -70.2,
+            "predictionError": -69.9,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -84.2
@@ -3944,7 +3946,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 84.4,
+            "meanXp": 84.9,
             "median": 84,
             "p10": 62,
             "p90": 108,
@@ -3952,15 +3954,15 @@
               62,
               108
             ],
-            "haulProbability": 71,
+            "haulProbability": 72,
             "blankProbability": 0,
-            "variance": 339.9
+            "variance": 325.7
           },
           "reconciliation": {
             "actualScore": 105,
             "netActualScore": 105,
             "insideConfidenceInterval": true,
-            "predictionError": 20.6,
+            "predictionError": 20.1,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 5.8
@@ -4129,23 +4131,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 87.9,
-            "median": 88,
-            "p10": 66,
-            "p90": 110,
+            "meanXp": 86.1,
+            "median": 86,
+            "p10": 64,
+            "p90": 109,
             "confidenceInterval": [
-              66,
-              110
+              64,
+              109
             ],
-            "haulProbability": 78,
+            "haulProbability": 74,
             "blankProbability": 0,
-            "variance": 298.1
+            "variance": 320.1
           },
           "reconciliation": {
             "actualScore": 58,
             "netActualScore": 58,
             "insideConfidenceInterval": false,
-            "predictionError": -29.9,
+            "predictionError": -28.1,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -41.2
@@ -4312,23 +4314,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 88.2,
+            "meanXp": 88.4,
             "median": 87,
-            "p10": 67,
+            "p10": 65,
             "p90": 112,
             "confidenceInterval": [
-              67,
+              65,
               112
             ],
-            "haulProbability": 76,
+            "haulProbability": 78,
             "blankProbability": 0,
-            "variance": 345.7
+            "variance": 339.9
           },
           "reconciliation": {
             "actualScore": 43,
             "netActualScore": 43,
             "insideConfidenceInterval": false,
-            "predictionError": -45.2,
+            "predictionError": -45.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -56.2
@@ -4499,15 +4501,15 @@
           "monteCarlo": {
             "meanXp": 87,
             "median": 87,
-            "p10": 65,
-            "p90": 111,
+            "p10": 64,
+            "p90": 110,
             "confidenceInterval": [
-              65,
-              111
+              64,
+              110
             ],
             "haulProbability": 76,
             "blankProbability": 0,
-            "variance": 351.6
+            "variance": 322.9
           },
           "reconciliation": {
             "actualScore": 58,
@@ -4691,23 +4693,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 95.2,
-            "median": 95,
-            "p10": 71,
-            "p90": 121,
+            "meanXp": 93.2,
+            "median": 93,
+            "p10": 68,
+            "p90": 118,
             "confidenceInterval": [
-              71,
-              121
+              68,
+              118
             ],
-            "haulProbability": 87,
+            "haulProbability": 82,
             "blankProbability": 0,
-            "variance": 406.3
+            "variance": 375.4
           },
           "reconciliation": {
             "actualScore": 39,
             "netActualScore": 39,
             "insideConfidenceInterval": false,
-            "predictionError": -56.2,
+            "predictionError": -54.2,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -25.8
@@ -4878,23 +4880,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 92.5,
-            "median": 92,
-            "p10": 69,
-            "p90": 118,
+            "meanXp": 91.8,
+            "median": 91,
+            "p10": 68,
+            "p90": 117,
             "confidenceInterval": [
-              69,
-              118
+              68,
+              117
             ],
-            "haulProbability": 82,
+            "haulProbability": 83,
             "blankProbability": 0,
-            "variance": 396.9
+            "variance": 387.6
           },
           "reconciliation": {
             "actualScore": 39,
             "netActualScore": 39,
             "insideConfidenceInterval": false,
-            "predictionError": -53.5,
+            "predictionError": -52.8,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -25.8
@@ -5063,23 +5065,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 73.9,
-            "median": 74,
+            "meanXp": 73.3,
+            "median": 72,
             "p10": 52,
-            "p90": 96,
+            "p90": 97,
             "confidenceInterval": [
               52,
-              96
+              97
             ],
-            "haulProbability": 48,
-            "blankProbability": 1,
-            "variance": 298.1
+            "haulProbability": 45,
+            "blankProbability": 2,
+            "variance": 342.8
           },
           "reconciliation": {
             "actualScore": 56,
             "netActualScore": 56,
             "insideConfidenceInterval": true,
-            "predictionError": -17.9,
+            "predictionError": -17.3,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -8.8
@@ -5250,23 +5252,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 83.5,
-            "median": 83,
-            "p10": 59,
-            "p90": 108,
+            "meanXp": 85.4,
+            "median": 85,
+            "p10": 62,
+            "p90": 110,
             "confidenceInterval": [
-              59,
-              108
+              62,
+              110
             ],
-            "haulProbability": 67,
-            "blankProbability": 1,
-            "variance": 366.4
+            "haulProbability": 71,
+            "blankProbability": 0,
+            "variance": 369.4
           },
           "reconciliation": {
             "actualScore": 32,
             "netActualScore": 32,
             "insideConfidenceInterval": false,
-            "predictionError": -51.5,
+            "predictionError": -53.4,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -32.8
@@ -5437,23 +5439,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 83.2,
+            "meanXp": 83.9,
             "median": 83,
-            "p10": 59,
-            "p90": 109,
+            "p10": 62,
+            "p90": 108,
             "confidenceInterval": [
-              59,
-              109
+              62,
+              108
             ],
-            "haulProbability": 68,
+            "haulProbability": 69,
             "blankProbability": 1,
-            "variance": 406.3
+            "variance": 354.5
           },
           "reconciliation": {
             "actualScore": 39,
             "netActualScore": 39,
             "insideConfidenceInterval": false,
-            "predictionError": -44.2,
+            "predictionError": -44.9,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -25.8
@@ -5624,23 +5626,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 84.7,
-            "median": 84,
-            "p10": 60,
-            "p90": 110,
+            "meanXp": 85.5,
+            "median": 86,
+            "p10": 62,
+            "p90": 109,
             "confidenceInterval": [
-              60,
-              110
+              62,
+              109
             ],
-            "haulProbability": 68,
-            "blankProbability": 1,
-            "variance": 390.7
+            "haulProbability": 72,
+            "blankProbability": 0,
+            "variance": 337.1
           },
           "reconciliation": {
             "actualScore": 32,
             "netActualScore": 32,
             "insideConfidenceInterval": false,
-            "predictionError": -52.7,
+            "predictionError": -53.5,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -32.8
@@ -5820,23 +5822,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 84,
+            "meanXp": 82.9,
             "median": 83,
-            "p10": 63,
-            "p90": 107,
+            "p10": 61,
+            "p90": 105,
             "confidenceInterval": [
-              63,
-              107
+              61,
+              105
             ],
-            "haulProbability": 69,
+            "haulProbability": 68,
             "blankProbability": 0,
-            "variance": 322.9
+            "variance": 298.1
           },
           "reconciliation": {
             "actualScore": 38,
             "netActualScore": 38,
             "insideConfidenceInterval": false,
-            "predictionError": -46,
+            "predictionError": -44.9,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -44.2
@@ -6009,23 +6011,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 78.2,
-            "median": 78,
-            "p10": 59,
-            "p90": 99,
+            "meanXp": 76.8,
+            "median": 76,
+            "p10": 58,
+            "p90": 98,
             "confidenceInterval": [
-              59,
-              99
+              58,
+              98
             ],
-            "haulProbability": 57,
+            "haulProbability": 55,
             "blankProbability": 1,
-            "variance": 264.1
+            "variance": 274.3
           },
           "reconciliation": {
             "actualScore": 33,
             "netActualScore": 33,
             "insideConfidenceInterval": false,
-            "predictionError": -45.2,
+            "predictionError": -43.8,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -49.2
@@ -6194,23 +6196,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 80.3,
-            "median": 80,
-            "p10": 59,
+            "meanXp": 80.9,
+            "median": 81,
+            "p10": 60,
             "p90": 102,
             "confidenceInterval": [
-              59,
+              60,
               102
             ],
-            "haulProbability": 63,
+            "haulProbability": 64,
             "blankProbability": 1,
-            "variance": 287.4
+            "variance": 271.7
           },
           "reconciliation": {
             "actualScore": 82,
             "netActualScore": 82,
             "insideConfidenceInterval": true,
-            "predictionError": 1.7,
+            "predictionError": 1.1,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -0.2
@@ -6381,23 +6383,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 83,
+            "meanXp": 82.8,
             "median": 83,
-            "p10": 61,
-            "p90": 105,
+            "p10": 62,
+            "p90": 103,
             "confidenceInterval": [
-              61,
-              105
+              62,
+              103
             ],
-            "haulProbability": 70,
+            "haulProbability": 68,
             "blankProbability": 0,
-            "variance": 295.4
+            "variance": 249
           },
           "reconciliation": {
             "actualScore": 64,
             "netActualScore": 64,
             "insideConfidenceInterval": true,
-            "predictionError": -19,
+            "predictionError": -18.8,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -18.2
@@ -6570,7 +6572,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 80.6,
+            "meanXp": 79.9,
             "median": 80,
             "p10": 60,
             "p90": 101,
@@ -6578,15 +6580,15 @@
               60,
               101
             ],
-            "haulProbability": 65,
-            "blankProbability": 0,
-            "variance": 254
+            "haulProbability": 62,
+            "blankProbability": 1,
+            "variance": 271.7
           },
           "reconciliation": {
             "actualScore": 53,
             "netActualScore": 53,
             "insideConfidenceInterval": false,
-            "predictionError": -27.6,
+            "predictionError": -26.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -29.2
@@ -6757,23 +6759,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.6,
-            "median": 81,
-            "p10": 60,
+            "meanXp": 82.7,
+            "median": 83,
+            "p10": 62,
             "p90": 104,
             "confidenceInterval": [
-              60,
+              62,
               104
             ],
-            "haulProbability": 65,
+            "haulProbability": 69,
             "blankProbability": 0,
-            "variance": 306.3
+            "variance": 276.9
           },
           "reconciliation": {
             "actualScore": 64,
             "netActualScore": 64,
             "insideConfidenceInterval": true,
-            "predictionError": -17.6,
+            "predictionError": -18.7,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -18.2
@@ -6949,23 +6951,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 95.1,
-            "median": 96,
+            "meanXp": 95.2,
+            "median": 95,
             "p10": 70,
             "p90": 121,
             "confidenceInterval": [
               70,
               121
             ],
-            "haulProbability": 85,
+            "haulProbability": 86,
             "blankProbability": 0,
-            "variance": 409.4
+            "variance": 406.3
           },
           "reconciliation": {
             "actualScore": 81,
             "netActualScore": 81,
             "insideConfidenceInterval": true,
-            "predictionError": -14.1,
+            "predictionError": -14.2,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 8
@@ -7134,23 +7136,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 94.9,
-            "median": 94,
-            "p10": 70,
-            "p90": 120,
+            "meanXp": 95.5,
+            "median": 95,
+            "p10": 71,
+            "p90": 121,
             "confidenceInterval": [
-              70,
-              120
+              71,
+              121
             ],
             "haulProbability": 85,
             "blankProbability": 0,
-            "variance": 384.5
+            "variance": 396.9
           },
           "reconciliation": {
             "actualScore": 82,
             "netActualScore": 82,
             "insideConfidenceInterval": true,
-            "predictionError": -12.9,
+            "predictionError": -13.5,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 9
@@ -7317,23 +7319,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 84.5,
-            "median": 84,
-            "p10": 62,
-            "p90": 108,
+            "meanXp": 85.3,
+            "median": 85,
+            "p10": 63,
+            "p90": 110,
             "confidenceInterval": [
-              62,
-              108
+              63,
+              110
             ],
-            "haulProbability": 69,
+            "haulProbability": 70,
             "blankProbability": 1,
-            "variance": 337.1
+            "variance": 372.4
           },
           "reconciliation": {
             "actualScore": 82,
             "netActualScore": 82,
             "insideConfidenceInterval": true,
-            "predictionError": -2.5,
+            "predictionError": -3.3,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 9
@@ -7500,23 +7502,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 95.8,
-            "median": 95,
-            "p10": 70,
-            "p90": 122,
+            "meanXp": 95.3,
+            "median": 94,
+            "p10": 71,
+            "p90": 121,
             "confidenceInterval": [
-              70,
-              122
+              71,
+              121
             ],
-            "haulProbability": 85,
+            "haulProbability": 87,
             "blankProbability": 0,
-            "variance": 419
+            "variance": 403.1
           },
           "reconciliation": {
             "actualScore": 89,
             "netActualScore": 89,
             "insideConfidenceInterval": true,
-            "predictionError": -6.8,
+            "predictionError": -6.3,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 16
@@ -7683,23 +7685,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 94.4,
-            "median": 93,
-            "p10": 69,
-            "p90": 121,
+            "meanXp": 95.6,
+            "median": 95,
+            "p10": 72,
+            "p90": 118,
             "confidenceInterval": [
-              69,
-              121
+              72,
+              118
             ],
-            "haulProbability": 84,
+            "haulProbability": 87,
             "blankProbability": 0,
-            "variance": 431.9
+            "variance": 306.3
           },
           "reconciliation": {
             "actualScore": 85,
             "netActualScore": 85,
             "insideConfidenceInterval": true,
-            "predictionError": -9.4,
+            "predictionError": -10.6,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 12
@@ -7866,23 +7868,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 94.9,
+            "meanXp": 95.7,
             "median": 95,
-            "p10": 69,
-            "p90": 120,
+            "p10": 71,
+            "p90": 119,
             "confidenceInterval": [
-              69,
-              120
+              71,
+              119
             ],
-            "haulProbability": 84,
+            "haulProbability": 87,
             "blankProbability": 0,
-            "variance": 384.5
+            "variance": 331.4
           },
           "reconciliation": {
             "actualScore": 89,
             "netActualScore": 89,
             "insideConfidenceInterval": true,
-            "predictionError": -5.9,
+            "predictionError": -6.7,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 16
@@ -8060,23 +8062,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 85.4,
+            "meanXp": 86.1,
             "median": 85,
-            "p10": 62,
-            "p90": 108,
+            "p10": 64,
+            "p90": 107,
             "confidenceInterval": [
-              62,
-              108
+              64,
+              107
             ],
-            "haulProbability": 72,
+            "haulProbability": 76,
             "blankProbability": 0,
-            "variance": 311.7
+            "variance": 266.6
           },
           "reconciliation": {
             "actualScore": 65,
             "netActualScore": 65,
             "insideConfidenceInterval": true,
-            "predictionError": -20.4,
+            "predictionError": -21.1,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 33.4
@@ -8248,23 +8250,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 77.5,
-            "median": 76,
-            "p10": 58,
-            "p90": 99,
+            "meanXp": 77.8,
+            "median": 78,
+            "p10": 59,
+            "p90": 97,
             "confidenceInterval": [
-              58,
-              99
+              59,
+              97
             ],
-            "haulProbability": 56,
-            "blankProbability": 1,
-            "variance": 282.1
+            "haulProbability": 57,
+            "blankProbability": 0,
+            "variance": 225
           },
           "reconciliation": {
             "actualScore": 67,
             "netActualScore": 67,
             "insideConfidenceInterval": true,
-            "predictionError": -10.5,
+            "predictionError": -10.8,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 35.4
@@ -8431,23 +8433,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 67.2,
-            "median": 67,
-            "p10": 48,
-            "p90": 87,
+            "meanXp": 66.6,
+            "median": 66,
+            "p10": 47,
+            "p90": 86,
             "confidenceInterval": [
-              48,
-              87
+              47,
+              86
             ],
-            "haulProbability": 30,
+            "haulProbability": 29,
             "blankProbability": 3,
-            "variance": 239.3
+            "variance": 229.7
           },
           "reconciliation": {
             "actualScore": 60,
             "netActualScore": 60,
             "insideConfidenceInterval": true,
-            "predictionError": -7.2,
+            "predictionError": -6.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 28.4
@@ -8618,23 +8620,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 82.5,
+            "meanXp": 82.4,
             "median": 82,
-            "p10": 63,
-            "p90": 103,
+            "p10": 60,
+            "p90": 105,
             "confidenceInterval": [
-              63,
-              103
+              60,
+              105
             ],
-            "haulProbability": 69,
+            "haulProbability": 67,
             "blankProbability": 0,
-            "variance": 256.5
+            "variance": 311.7
           },
           "reconciliation": {
             "actualScore": 45,
             "netActualScore": 45,
             "insideConfidenceInterval": false,
-            "predictionError": -37.5,
+            "predictionError": -37.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 13.4
@@ -8803,23 +8805,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.4,
-            "median": 82,
-            "p10": 60,
+            "meanXp": 80.5,
+            "median": 80,
+            "p10": 59,
             "p90": 102,
             "confidenceInterval": [
-              60,
+              59,
               102
             ],
-            "haulProbability": 66,
-            "blankProbability": 1,
-            "variance": 259
+            "haulProbability": 62,
+            "blankProbability": 0,
+            "variance": 282.1
           },
           "reconciliation": {
             "actualScore": 53,
             "netActualScore": 53,
             "insideConfidenceInterval": false,
-            "predictionError": -28.4,
+            "predictionError": -27.5,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 21.4
@@ -8992,15 +8994,15 @@
           "monteCarlo": {
             "meanXp": 84.2,
             "median": 83,
-            "p10": 63,
-            "p90": 108,
+            "p10": 62,
+            "p90": 107,
             "confidenceInterval": [
-              63,
-              108
+              62,
+              107
             ],
-            "haulProbability": 71,
+            "haulProbability": 70,
             "blankProbability": 0,
-            "variance": 345.7
+            "variance": 317.3
           },
           "reconciliation": {
             "actualScore": 50,
@@ -9180,23 +9182,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 85.4,
-            "median": 85,
+            "meanXp": 85.8,
+            "median": 86,
             "p10": 64,
-            "p90": 106,
+            "p90": 107,
             "confidenceInterval": [
               64,
-              106
+              107
             ],
             "haulProbability": 74,
             "blankProbability": 0,
-            "variance": 259
+            "variance": 274.3
           },
           "reconciliation": {
             "actualScore": 44,
             "netActualScore": 44,
             "insideConfidenceInterval": false,
-            "predictionError": -41.4,
+            "predictionError": -41.8,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -24.3
@@ -9363,23 +9365,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.8,
-            "median": 82,
-            "p10": 62,
+            "meanXp": 81.7,
+            "median": 81,
+            "p10": 61,
             "p90": 103,
             "confidenceInterval": [
-              62,
+              61,
               103
             ],
-            "haulProbability": 67,
+            "haulProbability": 66,
             "blankProbability": 0,
-            "variance": 274.3
+            "variance": 276.9
           },
           "reconciliation": {
             "actualScore": 38,
             "netActualScore": 38,
             "insideConfidenceInterval": false,
-            "predictionError": -43.8,
+            "predictionError": -43.7,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -30.3
@@ -9546,23 +9548,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 74.1,
-            "median": 74,
-            "p10": 56,
-            "p90": 92,
+            "meanXp": 73.5,
+            "median": 73,
+            "p10": 55,
+            "p90": 94,
             "confidenceInterval": [
-              56,
-              92
+              55,
+              94
             ],
-            "haulProbability": 49,
+            "haulProbability": 46,
             "blankProbability": 1,
-            "variance": 195.6
+            "variance": 256.5
           },
           "reconciliation": {
             "actualScore": 70,
             "netActualScore": 70,
             "insideConfidenceInterval": true,
-            "predictionError": -4.1,
+            "predictionError": -3.5,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 1.7
@@ -9729,23 +9731,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81,
-            "median": 81,
+            "meanXp": 80.1,
+            "median": 80,
             "p10": 61,
-            "p90": 102,
+            "p90": 100,
             "confidenceInterval": [
               61,
-              102
+              100
             ],
-            "haulProbability": 65,
+            "haulProbability": 63,
             "blankProbability": 0,
-            "variance": 269.2
+            "variance": 241.7
           },
           "reconciliation": {
             "actualScore": 61,
             "netActualScore": 61,
             "insideConfidenceInterval": true,
-            "predictionError": -20,
+            "predictionError": -19.1,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -7.3
@@ -9912,23 +9914,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 80.8,
-            "median": 80,
+            "meanXp": 81.6,
+            "median": 82,
             "p10": 61,
             "p90": 102,
             "confidenceInterval": [
               61,
               102
             ],
-            "haulProbability": 62,
+            "haulProbability": 67,
             "blankProbability": 0,
-            "variance": 274.3
+            "variance": 254
           },
           "reconciliation": {
             "actualScore": 49,
             "netActualScore": 49,
             "insideConfidenceInterval": false,
-            "predictionError": -31.8,
+            "predictionError": -32.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -19.3
@@ -10095,23 +10097,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 79.6,
-            "median": 79,
-            "p10": 60,
-            "p90": 100,
+            "meanXp": 80.3,
+            "median": 80,
+            "p10": 61,
+            "p90": 101,
             "confidenceInterval": [
-              60,
-              100
+              61,
+              101
             ],
-            "haulProbability": 61,
-            "blankProbability": 1,
-            "variance": 254
+            "haulProbability": 64,
+            "blankProbability": 0,
+            "variance": 261.5
           },
           "reconciliation": {
             "actualScore": 61,
             "netActualScore": 61,
             "insideConfidenceInterval": true,
-            "predictionError": -18.6,
+            "predictionError": -19.3,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -7.3
@@ -10285,23 +10287,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 83.4,
+            "meanXp": 83.1,
             "median": 83,
-            "p10": 62,
-            "p90": 105,
+            "p10": 63,
+            "p90": 104,
             "confidenceInterval": [
-              62,
-              105
+              63,
+              104
             ],
-            "haulProbability": 70,
+            "haulProbability": 69,
             "blankProbability": 0,
-            "variance": 284.8
+            "variance": 266.6
           },
           "reconciliation": {
             "actualScore": 46,
             "netActualScore": 46,
             "insideConfidenceInterval": false,
-            "predictionError": -37.4,
+            "predictionError": -37.1,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -19.4
@@ -10470,23 +10472,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 76.9,
+            "meanXp": 76.8,
             "median": 76,
             "p10": 58,
-            "p90": 98,
+            "p90": 97,
             "confidenceInterval": [
               58,
-              98
+              97
             ],
             "haulProbability": 54,
             "blankProbability": 0,
-            "variance": 271.7
+            "variance": 249
           },
           "reconciliation": {
             "actualScore": 78,
             "netActualScore": 78,
             "insideConfidenceInterval": true,
-            "predictionError": 1.1,
+            "predictionError": 1.2,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 12.6
@@ -10653,23 +10655,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 64.1,
+            "meanXp": 64.3,
             "median": 64,
             "p10": 46,
-            "p90": 84,
+            "p90": 83,
             "confidenceInterval": [
               46,
-              84
+              83
             ],
-            "haulProbability": 23,
-            "blankProbability": 4,
-            "variance": 241.7
+            "haulProbability": 24,
+            "blankProbability": 3,
+            "variance": 213.4
           },
           "reconciliation": {
             "actualScore": 64,
             "netActualScore": 64,
             "insideConfidenceInterval": true,
-            "predictionError": -0.1,
+            "predictionError": -0.3,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -1.4
@@ -10836,23 +10838,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 80,
+            "meanXp": 80.4,
             "median": 80,
-            "p10": 59,
-            "p90": 100,
+            "p10": 60,
+            "p90": 101,
             "confidenceInterval": [
-              59,
-              100
+              60,
+              101
             ],
-            "haulProbability": 64,
-            "blankProbability": 1,
-            "variance": 244.1
+            "haulProbability": 62,
+            "blankProbability": 0,
+            "variance": 259
           },
           "reconciliation": {
             "actualScore": 74,
             "netActualScore": 74,
             "insideConfidenceInterval": true,
-            "predictionError": -6,
+            "predictionError": -6.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 8.6
@@ -11021,23 +11023,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 76.8,
-            "median": 77,
-            "p10": 58,
-            "p90": 97,
+            "meanXp": 77.4,
+            "median": 78,
+            "p10": 57,
+            "p90": 96,
             "confidenceInterval": [
-              58,
-              97
+              57,
+              96
             ],
-            "haulProbability": 55,
-            "blankProbability": 1,
-            "variance": 249
+            "haulProbability": 57,
+            "blankProbability": 0,
+            "variance": 211.2
           },
           "reconciliation": {
             "actualScore": 68,
             "netActualScore": 68,
             "insideConfidenceInterval": true,
-            "predictionError": -8.8,
+            "predictionError": -9.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 2.6
@@ -11204,23 +11206,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 79.9,
-            "median": 79,
-            "p10": 59,
+            "meanXp": 81.4,
+            "median": 80,
+            "p10": 61,
             "p90": 103,
             "confidenceInterval": [
-              59,
+              61,
               103
             ],
-            "haulProbability": 62,
-            "blankProbability": 1,
-            "variance": 325.7
+            "haulProbability": 65,
+            "blankProbability": 0,
+            "variance": 284.8
           },
           "reconciliation": {
             "actualScore": 74,
             "netActualScore": 74,
             "insideConfidenceInterval": true,
-            "predictionError": -5.9,
+            "predictionError": -7.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 8.6
@@ -11394,23 +11396,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 87.4,
-            "median": 88,
-            "p10": 65,
-            "p90": 109,
+            "meanXp": 87.5,
+            "median": 87,
+            "p10": 66,
+            "p90": 111,
             "confidenceInterval": [
-              65,
-              109
+              66,
+              111
             ],
             "haulProbability": 77,
             "blankProbability": 0,
-            "variance": 284.8
+            "variance": 337.1
           },
           "reconciliation": {
             "actualScore": 48,
             "netActualScore": 48,
             "insideConfidenceInterval": false,
-            "predictionError": -39.4,
+            "predictionError": -39.5,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 0.1
@@ -11579,23 +11581,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81,
-            "median": 80,
+            "meanXp": 80.6,
+            "median": 81,
             "p10": 61,
-            "p90": 102,
+            "p90": 100,
             "confidenceInterval": [
               61,
-              102
+              100
             ],
-            "haulProbability": 64,
+            "haulProbability": 65,
             "blankProbability": 0,
-            "variance": 269.2
+            "variance": 229.7
           },
           "reconciliation": {
             "actualScore": 61,
             "netActualScore": 61,
             "insideConfidenceInterval": true,
-            "predictionError": -20,
+            "predictionError": -19.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 13.1
@@ -11762,23 +11764,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 76.5,
-            "median": 75,
-            "p10": 56,
-            "p90": 98,
+            "meanXp": 76,
+            "median": 76,
+            "p10": 55,
+            "p90": 97,
             "confidenceInterval": [
-              56,
-              98
+              55,
+              97
             ],
             "haulProbability": 52,
-            "blankProbability": 0,
-            "variance": 282.1
+            "blankProbability": 1,
+            "variance": 269.2
           },
           "reconciliation": {
             "actualScore": 43,
             "netActualScore": 43,
             "insideConfidenceInterval": false,
-            "predictionError": -33.5,
+            "predictionError": -33,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -4.9
@@ -11945,23 +11947,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 83.8,
+            "meanXp": 83.9,
             "median": 83,
             "p10": 62,
-            "p90": 107,
+            "p90": 106,
             "confidenceInterval": [
               62,
-              107
+              106
             ],
-            "haulProbability": 69,
+            "haulProbability": 71,
             "blankProbability": 0,
-            "variance": 328.5
+            "variance": 298.1
           },
           "reconciliation": {
             "actualScore": 59,
             "netActualScore": 59,
             "insideConfidenceInterval": false,
-            "predictionError": -24.8,
+            "predictionError": -24.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 11.1
@@ -12128,7 +12130,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 84.1,
+            "meanXp": 83.6,
             "median": 83,
             "p10": 62,
             "p90": 107,
@@ -12136,15 +12138,15 @@
               62,
               107
             ],
-            "haulProbability": 68,
+            "haulProbability": 69,
             "blankProbability": 0,
-            "variance": 320.1
+            "variance": 334.2
           },
           "reconciliation": {
             "actualScore": 58,
             "netActualScore": 58,
             "insideConfidenceInterval": false,
-            "predictionError": -26.1,
+            "predictionError": -25.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 10.1
@@ -12311,23 +12313,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 84.6,
-            "median": 84,
-            "p10": 62,
+            "meanXp": 85.2,
+            "median": 85,
+            "p10": 63,
             "p90": 107,
             "confidenceInterval": [
-              62,
+              63,
               107
             ],
             "haulProbability": 72,
             "blankProbability": 0,
-            "variance": 306.3
+            "variance": 290.1
           },
           "reconciliation": {
             "actualScore": 59,
             "netActualScore": 59,
             "insideConfidenceInterval": false,
-            "predictionError": -25.6,
+            "predictionError": -26.2,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 11.1
@@ -12504,16 +12506,16 @@
           },
           "monteCarlo": {
             "meanXp": 83,
-            "median": 83,
-            "p10": 61,
-            "p90": 105,
+            "median": 82,
+            "p10": 62,
+            "p90": 106,
             "confidenceInterval": [
-              61,
-              105
+              62,
+              106
             ],
-            "haulProbability": 69,
-            "blankProbability": 0,
-            "variance": 295.4
+            "haulProbability": 70,
+            "blankProbability": 1,
+            "variance": 322.9
           },
           "reconciliation": {
             "actualScore": 51,
@@ -12688,23 +12690,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 78,
+            "meanXp": 76.8,
             "median": 77,
-            "p10": 58,
+            "p10": 57,
             "p90": 98,
             "confidenceInterval": [
-              58,
+              57,
               98
             ],
-            "haulProbability": 58,
-            "blankProbability": 1,
-            "variance": 244.1
+            "haulProbability": 54,
+            "blankProbability": 0,
+            "variance": 274.3
           },
           "reconciliation": {
             "actualScore": 42,
             "netActualScore": 42,
             "insideConfidenceInterval": false,
-            "predictionError": -36,
+            "predictionError": -34.8,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -17.6
@@ -12871,23 +12873,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 65.5,
+            "meanXp": 65.7,
             "median": 65,
             "p10": 49,
-            "p90": 83,
+            "p90": 84,
             "confidenceInterval": [
               49,
-              83
+              84
             ],
             "haulProbability": 25,
             "blankProbability": 2,
-            "variance": 186.9
+            "variance": 204.4
           },
           "reconciliation": {
             "actualScore": 66,
             "netActualScore": 66,
             "insideConfidenceInterval": true,
-            "predictionError": 0.5,
+            "predictionError": 0.3,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 6.4
@@ -13054,23 +13056,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 73.8,
-            "median": 74,
+            "meanXp": 73.4,
+            "median": 73,
             "p10": 56,
             "p90": 92,
             "confidenceInterval": [
               56,
               92
             ],
-            "haulProbability": 47,
-            "blankProbability": 0,
-            "variance": 202.2
+            "haulProbability": 44,
+            "blankProbability": 1,
+            "variance": 211.2
           },
           "reconciliation": {
             "actualScore": 57,
             "netActualScore": 57,
             "insideConfidenceInterval": true,
-            "predictionError": -16.8,
+            "predictionError": -16.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -2.6
@@ -13241,23 +13243,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 74.4,
-            "median": 74,
+            "meanXp": 75.2,
+            "median": 75,
             "p10": 56,
-            "p90": 95,
+            "p90": 94,
             "confidenceInterval": [
               56,
-              95
+              94
             ],
-            "haulProbability": 48,
-            "blankProbability": 1,
-            "variance": 259
+            "haulProbability": 52,
+            "blankProbability": 0,
+            "variance": 215.7
           },
           "reconciliation": {
             "actualScore": 32,
             "netActualScore": 32,
             "insideConfidenceInterval": false,
-            "predictionError": -42.4,
+            "predictionError": -43.2,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -27.6
@@ -13424,23 +13426,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 71.9,
-            "median": 71,
-            "p10": 54,
-            "p90": 92,
+            "meanXp": 73.3,
+            "median": 73,
+            "p10": 56,
+            "p90": 91,
             "confidenceInterval": [
-              54,
-              92
+              56,
+              91
             ],
-            "haulProbability": 41,
-            "blankProbability": 1,
-            "variance": 246.6
+            "haulProbability": 46,
+            "blankProbability": 0,
+            "variance": 191.2
           },
           "reconciliation": {
             "actualScore": 47,
             "netActualScore": 47,
             "insideConfidenceInterval": false,
-            "predictionError": -24.9,
+            "predictionError": -26.3,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -12.6
@@ -13616,23 +13618,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.6,
+            "meanXp": 81.1,
             "median": 81,
-            "p10": 62,
-            "p90": 103,
+            "p10": 59,
+            "p90": 101,
             "confidenceInterval": [
-              62,
-              103
+              59,
+              101
             ],
-            "haulProbability": 67,
+            "haulProbability": 65,
             "blankProbability": 0,
-            "variance": 279.5
+            "variance": 241.7
           },
           "reconciliation": {
             "actualScore": 85,
             "netActualScore": 85,
             "insideConfidenceInterval": true,
-            "predictionError": 3.4,
+            "predictionError": 3.9,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 30.4
@@ -13803,7 +13805,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 70.5,
+            "meanXp": 70.6,
             "median": 70,
             "p10": 52,
             "p90": 90,
@@ -13811,15 +13813,15 @@
               52,
               90
             ],
-            "haulProbability": 38,
-            "blankProbability": 2,
-            "variance": 232.1
+            "haulProbability": 37,
+            "blankProbability": 1,
+            "variance": 229.7
           },
           "reconciliation": {
             "actualScore": 53,
             "netActualScore": 53,
             "insideConfidenceInterval": true,
-            "predictionError": -17.5,
+            "predictionError": -17.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -1.6
@@ -13986,23 +13988,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 70.7,
-            "median": 70,
+            "meanXp": 71.3,
+            "median": 71,
             "p10": 52,
             "p90": 90,
             "confidenceInterval": [
               52,
               90
             ],
-            "haulProbability": 39,
-            "blankProbability": 2,
-            "variance": 227.3
+            "haulProbability": 41,
+            "blankProbability": 1,
+            "variance": 213.4
           },
           "reconciliation": {
             "actualScore": 50,
             "netActualScore": 50,
             "insideConfidenceInterval": false,
-            "predictionError": -20.7,
+            "predictionError": -21.3,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -4.6
@@ -14171,23 +14173,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 82.5,
+            "meanXp": 82.4,
             "median": 82,
-            "p10": 62,
+            "p10": 61,
             "p90": 105,
             "confidenceInterval": [
-              62,
+              61,
               105
             ],
-            "haulProbability": 66,
+            "haulProbability": 68,
             "blankProbability": 0,
-            "variance": 309
+            "variance": 311.7
           },
           "reconciliation": {
             "actualScore": 64,
             "netActualScore": 64,
             "insideConfidenceInterval": true,
-            "predictionError": -18.5,
+            "predictionError": -18.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 9.4
@@ -14358,23 +14360,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 78,
-            "median": 77,
+            "meanXp": 78.8,
+            "median": 78,
             "p10": 59,
             "p90": 99,
             "confidenceInterval": [
               59,
               99
             ],
-            "haulProbability": 55,
-            "blankProbability": 1,
-            "variance": 269.2
+            "haulProbability": 58,
+            "blankProbability": 0,
+            "variance": 249
           },
           "reconciliation": {
             "actualScore": 52,
             "netActualScore": 52,
             "insideConfidenceInterval": false,
-            "predictionError": -26,
+            "predictionError": -26.8,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -2.6
@@ -14543,23 +14545,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 82,
-            "median": 82,
+            "meanXp": 81.5,
+            "median": 80,
             "p10": 61,
-            "p90": 104,
+            "p90": 103,
             "confidenceInterval": [
               61,
-              104
+              103
             ],
-            "haulProbability": 65,
-            "blankProbability": 0,
-            "variance": 295.4
+            "haulProbability": 64,
+            "blankProbability": 1,
+            "variance": 282.1
           },
           "reconciliation": {
             "actualScore": 64,
             "netActualScore": 64,
             "insideConfidenceInterval": true,
-            "predictionError": -18,
+            "predictionError": -17.5,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 9.4
@@ -14737,7 +14739,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 80,
+            "meanXp": 79.9,
             "median": 79,
             "p10": 59,
             "p90": 102,
@@ -14745,15 +14747,15 @@
               59,
               102
             ],
-            "haulProbability": 63,
-            "blankProbability": 1,
-            "variance": 295.4
+            "haulProbability": 61,
+            "blankProbability": 0,
+            "variance": 298.1
           },
           "reconciliation": {
             "actualScore": 70,
             "netActualScore": 70,
             "insideConfidenceInterval": true,
-            "predictionError": -10,
+            "predictionError": -9.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 9.5
@@ -14924,23 +14926,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 79.8,
-            "median": 80,
+            "meanXp": 79.7,
+            "median": 79,
             "p10": 59,
-            "p90": 100,
+            "p90": 101,
             "confidenceInterval": [
               59,
-              100
+              101
             ],
-            "haulProbability": 63,
+            "haulProbability": 62,
             "blankProbability": 0,
-            "variance": 249
+            "variance": 276.9
           },
           "reconciliation": {
             "actualScore": 81,
             "netActualScore": 81,
             "insideConfidenceInterval": true,
-            "predictionError": 1.2,
+            "predictionError": 1.3,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 20.5
@@ -15107,7 +15109,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 63.2,
+            "meanXp": 63.6,
             "median": 63,
             "p10": 46,
             "p90": 81,
@@ -15115,15 +15117,15 @@
               46,
               81
             ],
-            "haulProbability": 20,
-            "blankProbability": 4,
-            "variance": 193.4
+            "haulProbability": 21,
+            "blankProbability": 3,
+            "variance": 184.8
           },
           "reconciliation": {
             "actualScore": 62,
             "netActualScore": 62,
             "insideConfidenceInterval": true,
-            "predictionError": -1.2,
+            "predictionError": -1.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 1.5
@@ -15292,23 +15294,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 73.1,
-            "median": 73,
-            "p10": 54,
+            "meanXp": 72.9,
+            "median": 72,
+            "p10": 55,
             "p90": 92,
             "confidenceInterval": [
-              54,
+              55,
               92
             ],
-            "haulProbability": 45,
+            "haulProbability": 43,
             "blankProbability": 1,
-            "variance": 218
+            "variance": 222.7
           },
           "reconciliation": {
             "actualScore": 51,
             "netActualScore": 51,
             "insideConfidenceInterval": false,
-            "predictionError": -22.1,
+            "predictionError": -21.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -9.5
@@ -15477,23 +15479,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 77.3,
+            "meanXp": 77.1,
             "median": 76,
             "p10": 57,
-            "p90": 99,
+            "p90": 98,
             "confidenceInterval": [
               57,
-              99
+              98
             ],
-            "haulProbability": 55,
-            "blankProbability": 1,
-            "variance": 287.4
+            "haulProbability": 54,
+            "blankProbability": 0,
+            "variance": 266.6
           },
           "reconciliation": {
             "actualScore": 84,
             "netActualScore": 84,
             "insideConfidenceInterval": true,
-            "predictionError": 6.7,
+            "predictionError": 6.9,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 23.5
@@ -15662,7 +15664,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 72.4,
+            "meanXp": 71.9,
             "median": 71,
             "p10": 54,
             "p90": 91,
@@ -15670,15 +15672,15 @@
               54,
               91
             ],
-            "haulProbability": 42,
+            "haulProbability": 41,
             "blankProbability": 1,
-            "variance": 211.2
+            "variance": 222.7
           },
           "reconciliation": {
             "actualScore": 52,
             "netActualScore": 52,
             "insideConfidenceInterval": false,
-            "predictionError": -20.4,
+            "predictionError": -19.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -8.5
@@ -15852,23 +15854,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.3,
+            "meanXp": 82.1,
             "median": 81,
-            "p10": 61,
+            "p10": 63,
             "p90": 103,
             "confidenceInterval": [
-              61,
+              63,
               103
             ],
-            "haulProbability": 65,
-            "blankProbability": 1,
-            "variance": 287.4
+            "haulProbability": 68,
+            "blankProbability": 0,
+            "variance": 266.6
           },
           "reconciliation": {
             "actualScore": 55,
             "netActualScore": 55,
             "insideConfidenceInterval": false,
-            "predictionError": -26.3,
+            "predictionError": -27.1,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -4.5
@@ -16035,23 +16037,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 79.7,
-            "median": 79,
-            "p10": 58,
+            "meanXp": 80.8,
+            "median": 81,
+            "p10": 61,
             "p90": 101,
             "confidenceInterval": [
-              58,
+              61,
               101
             ],
-            "haulProbability": 61,
-            "blankProbability": 1,
-            "variance": 276.9
+            "haulProbability": 65,
+            "blankProbability": 0,
+            "variance": 249
           },
           "reconciliation": {
             "actualScore": 59,
             "netActualScore": 59,
-            "insideConfidenceInterval": true,
-            "predictionError": -20.7,
+            "insideConfidenceInterval": false,
+            "predictionError": -21.8,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -0.5
@@ -16218,23 +16220,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 57.3,
+            "meanXp": 57.9,
             "median": 57,
-            "p10": 40,
+            "p10": 41,
             "p90": 76,
             "confidenceInterval": [
-              40,
+              41,
               76
             ],
-            "haulProbability": 11,
-            "blankProbability": 12,
-            "variance": 213.4
+            "haulProbability": 12,
+            "blankProbability": 10,
+            "variance": 200
           },
           "reconciliation": {
             "actualScore": 72,
             "netActualScore": 72,
             "insideConfidenceInterval": true,
-            "predictionError": 14.7,
+            "predictionError": 14.1,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 12.5
@@ -16403,23 +16405,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 79.4,
+            "meanXp": 79.7,
             "median": 79,
             "p10": 60,
-            "p90": 99,
+            "p90": 101,
             "confidenceInterval": [
               60,
-              99
+              101
             ],
             "haulProbability": 61,
             "blankProbability": 0,
-            "variance": 234.5
+            "variance": 276.9
           },
           "reconciliation": {
             "actualScore": 66,
             "netActualScore": 66,
             "insideConfidenceInterval": true,
-            "predictionError": -13.4,
+            "predictionError": -13.7,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 6.5
@@ -16588,23 +16590,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.3,
-            "median": 81,
-            "p10": 61,
-            "p90": 103,
+            "meanXp": 80.7,
+            "median": 80,
+            "p10": 60,
+            "p90": 102,
             "confidenceInterval": [
-              61,
-              103
+              60,
+              102
             ],
-            "haulProbability": 65,
+            "haulProbability": 63,
             "blankProbability": 0,
-            "variance": 287.4
+            "variance": 276.9
           },
           "reconciliation": {
             "actualScore": 64,
             "netActualScore": 64,
             "insideConfidenceInterval": true,
-            "predictionError": -17.3,
+            "predictionError": -16.7,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 4.5
@@ -16773,23 +16775,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 79,
+            "meanXp": 79.4,
             "median": 79,
             "p10": 59,
-            "p90": 99,
+            "p90": 101,
             "confidenceInterval": [
               59,
-              99
+              101
             ],
-            "haulProbability": 61,
+            "haulProbability": 59,
             "blankProbability": 1,
-            "variance": 244.1
+            "variance": 284.8
           },
           "reconciliation": {
             "actualScore": 66,
             "netActualScore": 66,
             "insideConfidenceInterval": true,
-            "predictionError": -13,
+            "predictionError": -13.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 6.5
@@ -16963,7 +16965,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 86,
+            "meanXp": 87,
             "median": 86,
             "p10": 66,
             "p90": 108,
@@ -16971,15 +16973,15 @@
               66,
               108
             ],
-            "haulProbability": 74,
+            "haulProbability": 78,
             "blankProbability": 0,
-            "variance": 295.4
+            "variance": 269.2
           },
           "reconciliation": {
             "actualScore": 81,
             "netActualScore": 81,
             "insideConfidenceInterval": true,
-            "predictionError": -5,
+            "predictionError": -6,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -7.4
@@ -17146,23 +17148,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 78.5,
-            "median": 78,
-            "p10": 58,
-            "p90": 99,
+            "meanXp": 77.9,
+            "median": 77,
+            "p10": 59,
+            "p90": 98,
             "confidenceInterval": [
-              58,
-              99
+              59,
+              98
             ],
-            "haulProbability": 60,
+            "haulProbability": 56,
             "blankProbability": 1,
-            "variance": 256.5
+            "variance": 246.6
           },
           "reconciliation": {
             "actualScore": 45,
             "netActualScore": 45,
             "insideConfidenceInterval": false,
-            "predictionError": -33.5,
+            "predictionError": -32.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -43.4
@@ -17329,23 +17331,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 68.3,
-            "median": 68,
-            "p10": 49,
+            "meanXp": 69,
+            "median": 69,
+            "p10": 50,
             "p90": 88,
             "confidenceInterval": [
-              49,
+              50,
               88
             ],
-            "haulProbability": 33,
+            "haulProbability": 36,
             "blankProbability": 2,
-            "variance": 236.9
+            "variance": 220.3
           },
           "reconciliation": {
             "actualScore": 102,
             "netActualScore": 102,
             "insideConfidenceInterval": false,
-            "predictionError": 33.7,
+            "predictionError": 33,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 13.6
@@ -17512,23 +17514,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 86.3,
-            "median": 86,
-            "p10": 65,
-            "p90": 108,
+            "meanXp": 85.4,
+            "median": 85,
+            "p10": 64,
+            "p90": 106,
             "confidenceInterval": [
-              65,
-              108
+              64,
+              106
             ],
-            "haulProbability": 76,
+            "haulProbability": 75,
             "blankProbability": 0,
-            "variance": 287.4
+            "variance": 259
           },
           "reconciliation": {
             "actualScore": 94,
             "netActualScore": 94,
             "insideConfidenceInterval": true,
-            "predictionError": 7.7,
+            "predictionError": 8.6,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 5.6
@@ -17695,23 +17697,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 83.3,
-            "median": 83,
-            "p10": 63,
-            "p90": 105,
+            "meanXp": 84.5,
+            "median": 84,
+            "p10": 64,
+            "p90": 107,
             "confidenceInterval": [
-              63,
-              105
+              64,
+              107
             ],
-            "haulProbability": 70,
+            "haulProbability": 73,
             "blankProbability": 0,
-            "variance": 287.4
+            "variance": 309
           },
           "reconciliation": {
             "actualScore": 82,
             "netActualScore": 82,
             "insideConfidenceInterval": true,
-            "predictionError": -1.3,
+            "predictionError": -2.5,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -6.4
@@ -17878,26 +17880,1141 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 86.2,
-            "median": 86,
-            "p10": 65,
-            "p90": 108,
+            "meanXp": 85.3,
+            "median": 85,
+            "p10": 64,
+            "p90": 106,
             "confidenceInterval": [
-              65,
-              108
+              64,
+              106
             ],
-            "haulProbability": 75,
+            "haulProbability": 74,
             "blankProbability": 0,
-            "variance": 290.1
+            "variance": 261.5
           },
           "reconciliation": {
             "actualScore": 94,
             "netActualScore": 94,
             "insideConfidenceInterval": true,
-            "predictionError": 7.8,
+            "predictionError": 8.7,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 5.6
+          }
+        }
+      }
+    },
+    {
+      "gameweek": 17,
+      "templateScore": 66.4,
+      "averageScore": 60,
+      "results": {
+        "quant_safe": {
+          "mode": "safe",
+          "scenario": "quant",
+          "scenarioLabel": "Quant Optimal",
+          "startingXI": [
+            {
+              "id": 15,
+              "name": "Ødegaard",
+              "team": "ARS",
+              "position": "MID",
+              "projectedXp": 6.1,
+              "actualPoints": 6,
+              "played": true
+            },
+            {
+              "id": 106,
+              "name": "Thiago",
+              "team": "BRE",
+              "position": "FWD",
+              "projectedXp": 6.1,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 115,
+              "name": "De Cuyper",
+              "team": "BHA",
+              "position": "DEF",
+              "projectedXp": 8.4,
+              "actualPoints": 10,
+              "played": true
+            },
+            {
+              "id": 124,
+              "name": "Groß",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 6.9,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 566,
+              "name": "Silva",
+              "team": "BOU",
+              "position": "DEF",
+              "projectedXp": 5.9,
+              "actualPoints": 2,
+              "played": true,
+              "subbedIn": true
+            },
+            {
+              "id": 110,
+              "name": "Rushworth",
+              "team": "COV",
+              "position": "GKP",
+              "projectedXp": 6,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 330,
+              "name": "Bogle",
+              "team": "LEE",
+              "position": "DEF",
+              "projectedXp": 6.2,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 411,
+              "name": "Haaland",
+              "team": "MCI",
+              "position": "FWD",
+              "projectedXp": 7.4,
+              "actualPoints": 12,
+              "played": true
+            },
+            {
+              "id": 427,
+              "name": "Mbeumo",
+              "team": "MUN",
+              "position": "MID",
+              "projectedXp": 7.6,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 480,
+              "name": "Gibbs-White",
+              "team": "NFO",
+              "position": "MID",
+              "projectedXp": 6,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 534,
+              "name": "Hume",
+              "team": "SUN",
+              "position": "DEF",
+              "projectedXp": 5.9,
+              "actualPoints": 5,
+              "played": true
+            }
+          ],
+          "bench": [
+            {
+              "id": 28,
+              "name": "Martinez",
+              "team": "CHE",
+              "position": "GKP",
+              "projectedXp": 5.9,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 149,
+              "name": "Colwill",
+              "team": "CHE",
+              "position": "DEF",
+              "projectedXp": 6.4,
+              "actualPoints": 0,
+              "played": false,
+              "subbedIn": false
+            },
+            {
+              "id": 68,
+              "name": "Tavernier",
+              "team": "BOU",
+              "position": "MID",
+              "projectedXp": 5.6,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 5.4,
+              "actualPoints": 2,
+              "played": true
+            }
+          ],
+          "captain": {
+            "id": 411,
+            "name": "Haaland",
+            "actualPoints": 12,
+            "multiplier": 2,
+            "isVcPromoted": false
+          },
+          "viceCaptain": {
+            "id": 427,
+            "name": "Mbeumo",
+            "actualPoints": 3
+          },
+          "transfers": {
+            "in": [],
+            "out": [],
+            "hitCost": 0
+          },
+          "monteCarlo": {
+            "meanXp": 84.1,
+            "median": 83,
+            "p10": 63,
+            "p90": 105,
+            "confidenceInterval": [
+              63,
+              105
+            ],
+            "haulProbability": 71,
+            "blankProbability": 0,
+            "variance": 266.6
+          },
+          "reconciliation": {
+            "actualScore": 61,
+            "netActualScore": 61,
+            "insideConfidenceInterval": false,
+            "predictionError": -23.1,
+            "haulAchieved": false,
+            "blankOccurred": false,
+            "alphaVsTemplate": -5.4
+          }
+        },
+        "quant_aggressive": {
+          "mode": "aggressive",
+          "scenario": "quant",
+          "scenarioLabel": "Quant Optimal",
+          "startingXI": [
+            {
+              "id": 45,
+              "name": "McGinn",
+              "team": "AVL",
+              "position": "MID",
+              "projectedXp": 5,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 106,
+              "name": "Thiago",
+              "team": "BRE",
+              "position": "FWD",
+              "projectedXp": 6.1,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 124,
+              "name": "Groß",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 6.9,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 411,
+              "name": "Haaland",
+              "team": "MCI",
+              "position": "FWD",
+              "projectedXp": 7.4,
+              "actualPoints": 12,
+              "played": true,
+              "subbedIn": true
+            },
+            {
+              "id": 156,
+              "name": "Neto",
+              "team": "CHE",
+              "position": "MID",
+              "projectedXp": 5.6,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 110,
+              "name": "Rushworth",
+              "team": "COV",
+              "position": "GKP",
+              "projectedXp": 6,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 330,
+              "name": "Bogle",
+              "team": "LEE",
+              "position": "DEF",
+              "projectedXp": 6.2,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 379,
+              "name": "Isak",
+              "team": "LIV",
+              "position": "FWD",
+              "projectedXp": 4.8,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 391,
+              "name": "Gvardiol",
+              "team": "MCI",
+              "position": "DEF",
+              "projectedXp": 6.3,
+              "actualPoints": 5,
+              "played": true
+            },
+            {
+              "id": 427,
+              "name": "Mbeumo",
+              "team": "MUN",
+              "position": "MID",
+              "projectedXp": 7.6,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 534,
+              "name": "Hume",
+              "team": "SUN",
+              "position": "DEF",
+              "projectedXp": 5.9,
+              "actualPoints": 5,
+              "played": true
+            }
+          ],
+          "bench": [
+            {
+              "id": 28,
+              "name": "Martinez",
+              "team": "CHE",
+              "position": "GKP",
+              "projectedXp": 5.9,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 149,
+              "name": "Colwill",
+              "team": "CHE",
+              "position": "DEF",
+              "projectedXp": 6.4,
+              "actualPoints": 0,
+              "played": false,
+              "subbedIn": false
+            },
+            {
+              "id": 115,
+              "name": "De Cuyper",
+              "team": "BHA",
+              "position": "DEF",
+              "projectedXp": 8.4,
+              "actualPoints": 10,
+              "played": true
+            },
+            {
+              "id": 68,
+              "name": "Tavernier",
+              "team": "BOU",
+              "position": "MID",
+              "projectedXp": 5.6,
+              "actualPoints": 2,
+              "played": true
+            }
+          ],
+          "captain": {
+            "id": 427,
+            "name": "Mbeumo",
+            "actualPoints": 3,
+            "multiplier": 2,
+            "isVcPromoted": false
+          },
+          "viceCaptain": {
+            "id": 124,
+            "name": "Groß",
+            "actualPoints": 3
+          },
+          "transfers": {
+            "in": [],
+            "out": [],
+            "hitCost": 0
+          },
+          "monteCarlo": {
+            "meanXp": 76.7,
+            "median": 77,
+            "p10": 56,
+            "p90": 97,
+            "confidenceInterval": [
+              56,
+              97
+            ],
+            "haulProbability": 56,
+            "blankProbability": 0,
+            "variance": 251.5
+          },
+          "reconciliation": {
+            "actualScore": 44,
+            "netActualScore": 44,
+            "insideConfidenceInterval": false,
+            "predictionError": -32.7,
+            "haulAchieved": false,
+            "blankOccurred": false,
+            "alphaVsTemplate": -22.4
+          }
+        },
+        "quant_value": {
+          "mode": "value",
+          "scenario": "quant",
+          "scenarioLabel": "Quant Optimal",
+          "startingXI": [
+            {
+              "id": 4,
+              "name": "Gabriel",
+              "team": "ARS",
+              "position": "DEF",
+              "projectedXp": 6.4,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 106,
+              "name": "Thiago",
+              "team": "BRE",
+              "position": "FWD",
+              "projectedXp": 6.1,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 115,
+              "name": "De Cuyper",
+              "team": "BHA",
+              "position": "DEF",
+              "projectedXp": 8.4,
+              "actualPoints": 10,
+              "played": true
+            },
+            {
+              "id": 124,
+              "name": "Groß",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 6.9,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 40,
+              "name": "Rogers",
+              "team": "CHE",
+              "position": "MID",
+              "projectedXp": 5.5,
+              "actualPoints": 5,
+              "played": true
+            },
+            {
+              "id": 300,
+              "name": "Walton",
+              "team": "IPS",
+              "position": "GKP",
+              "projectedXp": 6,
+              "actualPoints": 7,
+              "played": true
+            },
+            {
+              "id": 305,
+              "name": "Davis",
+              "team": "IPS",
+              "position": "DEF",
+              "projectedXp": 5.9,
+              "actualPoints": 5,
+              "played": true
+            },
+            {
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 5.4,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 366,
+              "name": "Wirtz",
+              "team": "LIV",
+              "position": "MID",
+              "projectedXp": 5,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 411,
+              "name": "Haaland",
+              "team": "MCI",
+              "position": "FWD",
+              "projectedXp": 7.4,
+              "actualPoints": 12,
+              "played": true
+            },
+            {
+              "id": 427,
+              "name": "Mbeumo",
+              "team": "MUN",
+              "position": "MID",
+              "projectedXp": 7.6,
+              "actualPoints": 3,
+              "played": true
+            }
+          ],
+          "bench": [
+            {
+              "id": 110,
+              "name": "Rushworth",
+              "team": "COV",
+              "position": "GKP",
+              "projectedXp": 6,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 175,
+              "name": "van Ewijk",
+              "team": "COV",
+              "position": "DEF",
+              "projectedXp": 5.2,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 277,
+              "name": "Egan",
+              "team": "HUL",
+              "position": "DEF",
+              "projectedXp": 4.5,
+              "actualPoints": 8,
+              "played": true
+            },
+            {
+              "id": 286,
+              "name": "Belloumi",
+              "team": "HUL",
+              "position": "MID",
+              "projectedXp": 3.8,
+              "actualPoints": 2,
+              "played": true
+            }
+          ],
+          "captain": {
+            "id": 411,
+            "name": "Haaland",
+            "actualPoints": 12,
+            "multiplier": 2,
+            "isVcPromoted": false
+          },
+          "viceCaptain": {
+            "id": 427,
+            "name": "Mbeumo",
+            "actualPoints": 3
+          },
+          "transfers": {
+            "in": [],
+            "out": [],
+            "hitCost": 0
+          },
+          "monteCarlo": {
+            "meanXp": 81.9,
+            "median": 81,
+            "p10": 62,
+            "p90": 103,
+            "confidenceInterval": [
+              62,
+              103
+            ],
+            "haulProbability": 65,
+            "blankProbability": 0,
+            "variance": 271.7
+          },
+          "reconciliation": {
+            "actualScore": 64,
+            "netActualScore": 64,
+            "insideConfidenceInterval": true,
+            "predictionError": -17.9,
+            "haulAchieved": false,
+            "blankOccurred": false,
+            "alphaVsTemplate": -2.4
+          }
+        },
+        "template_safe": {
+          "mode": "safe",
+          "scenario": "template",
+          "scenarioLabel": "Risky Template Shield",
+          "startingXI": [
+            {
+              "id": 15,
+              "name": "Ødegaard",
+              "team": "ARS",
+              "position": "MID",
+              "projectedXp": 6.1,
+              "actualPoints": 6,
+              "played": true
+            },
+            {
+              "id": 68,
+              "name": "Tavernier",
+              "team": "BOU",
+              "position": "MID",
+              "projectedXp": 5.6,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 566,
+              "name": "Silva",
+              "team": "BOU",
+              "position": "DEF",
+              "projectedXp": 5.9,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 109,
+              "name": "Verbruggen",
+              "team": "BHA",
+              "position": "GKP",
+              "projectedXp": 5.9,
+              "actualPoints": 7,
+              "played": true
+            },
+            {
+              "id": 115,
+              "name": "De Cuyper",
+              "team": "BHA",
+              "position": "DEF",
+              "projectedXp": 8.4,
+              "actualPoints": 10,
+              "played": true
+            },
+            {
+              "id": 124,
+              "name": "Groß",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 6.9,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 330,
+              "name": "Bogle",
+              "team": "LEE",
+              "position": "DEF",
+              "projectedXp": 6.2,
+              "actualPoints": 3,
+              "played": true,
+              "subbedIn": true
+            },
+            {
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 5.4,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 411,
+              "name": "Haaland",
+              "team": "MCI",
+              "position": "FWD",
+              "projectedXp": 7.4,
+              "actualPoints": 12,
+              "played": true
+            },
+            {
+              "id": 427,
+              "name": "Mbeumo",
+              "team": "MUN",
+              "position": "MID",
+              "projectedXp": 7.6,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 480,
+              "name": "Gibbs-White",
+              "team": "NFO",
+              "position": "MID",
+              "projectedXp": 6,
+              "actualPoints": 2,
+              "played": true
+            }
+          ],
+          "bench": [
+            {
+              "id": 110,
+              "name": "Rushworth",
+              "team": "COV",
+              "position": "GKP",
+              "projectedXp": 6,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 149,
+              "name": "Colwill",
+              "team": "CHE",
+              "position": "DEF",
+              "projectedXp": 6.4,
+              "actualPoints": 0,
+              "played": false,
+              "subbedIn": false
+            },
+            {
+              "id": 106,
+              "name": "Thiago",
+              "team": "BRE",
+              "position": "FWD",
+              "projectedXp": 6.1,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 534,
+              "name": "Hume",
+              "team": "SUN",
+              "position": "DEF",
+              "projectedXp": 5.9,
+              "actualPoints": 5,
+              "played": true
+            }
+          ],
+          "captain": {
+            "id": 411,
+            "name": "Haaland",
+            "actualPoints": 12,
+            "multiplier": 2,
+            "isVcPromoted": false
+          },
+          "viceCaptain": {
+            "id": 427,
+            "name": "Mbeumo",
+            "actualPoints": 3
+          },
+          "transfers": {
+            "in": [],
+            "out": [],
+            "hitCost": 0
+          },
+          "monteCarlo": {
+            "meanXp": 82.7,
+            "median": 82,
+            "p10": 62,
+            "p90": 105,
+            "confidenceInterval": [
+              62,
+              105
+            ],
+            "haulProbability": 67,
+            "blankProbability": 0,
+            "variance": 303.5
+          },
+          "reconciliation": {
+            "actualScore": 64,
+            "netActualScore": 64,
+            "insideConfidenceInterval": true,
+            "predictionError": -18.7,
+            "haulAchieved": false,
+            "blankOccurred": false,
+            "alphaVsTemplate": -2.4
+          }
+        },
+        "template_aggressive": {
+          "mode": "aggressive",
+          "scenario": "template",
+          "scenarioLabel": "Risky Template Shield",
+          "startingXI": [
+            {
+              "id": 106,
+              "name": "Thiago",
+              "team": "BRE",
+              "position": "FWD",
+              "projectedXp": 6.1,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 115,
+              "name": "De Cuyper",
+              "team": "BHA",
+              "position": "DEF",
+              "projectedXp": 8.4,
+              "actualPoints": 10,
+              "played": true
+            },
+            {
+              "id": 124,
+              "name": "Groß",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 6.9,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 534,
+              "name": "Hume",
+              "team": "SUN",
+              "position": "DEF",
+              "projectedXp": 5.9,
+              "actualPoints": 5,
+              "played": true,
+              "subbedIn": true
+            },
+            {
+              "id": 156,
+              "name": "Neto",
+              "team": "CHE",
+              "position": "MID",
+              "projectedXp": 5.6,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 110,
+              "name": "Rushworth",
+              "team": "COV",
+              "position": "GKP",
+              "projectedXp": 6,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 330,
+              "name": "Bogle",
+              "team": "LEE",
+              "position": "DEF",
+              "projectedXp": 6.2,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 391,
+              "name": "Gvardiol",
+              "team": "MCI",
+              "position": "DEF",
+              "projectedXp": 6.3,
+              "actualPoints": 5,
+              "played": true
+            },
+            {
+              "id": 411,
+              "name": "Haaland",
+              "team": "MCI",
+              "position": "FWD",
+              "projectedXp": 7.4,
+              "actualPoints": 12,
+              "played": true
+            },
+            {
+              "id": 427,
+              "name": "Mbeumo",
+              "team": "MUN",
+              "position": "MID",
+              "projectedXp": 7.6,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 480,
+              "name": "Gibbs-White",
+              "team": "NFO",
+              "position": "MID",
+              "projectedXp": 6,
+              "actualPoints": 2,
+              "played": true
+            }
+          ],
+          "bench": [
+            {
+              "id": 28,
+              "name": "Martinez",
+              "team": "CHE",
+              "position": "GKP",
+              "projectedXp": 5.9,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 149,
+              "name": "Colwill",
+              "team": "CHE",
+              "position": "DEF",
+              "projectedXp": 6.4,
+              "actualPoints": 0,
+              "played": false,
+              "subbedIn": false
+            },
+            {
+              "id": 68,
+              "name": "Tavernier",
+              "team": "BOU",
+              "position": "MID",
+              "projectedXp": 5.6,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 5.4,
+              "actualPoints": 2,
+              "played": true
+            }
+          ],
+          "captain": {
+            "id": 411,
+            "name": "Haaland",
+            "actualPoints": 12,
+            "multiplier": 2,
+            "isVcPromoted": false
+          },
+          "viceCaptain": {
+            "id": 427,
+            "name": "Mbeumo",
+            "actualPoints": 3
+          },
+          "transfers": {
+            "in": [],
+            "out": [],
+            "hitCost": 0
+          },
+          "monteCarlo": {
+            "meanXp": 83,
+            "median": 83,
+            "p10": 62,
+            "p90": 104,
+            "confidenceInterval": [
+              62,
+              104
+            ],
+            "haulProbability": 71,
+            "blankProbability": 0,
+            "variance": 269.2
+          },
+          "reconciliation": {
+            "actualScore": 60,
+            "netActualScore": 60,
+            "insideConfidenceInterval": false,
+            "predictionError": -23,
+            "haulAchieved": false,
+            "blankOccurred": false,
+            "alphaVsTemplate": -6.4
+          }
+        },
+        "template_value": {
+          "mode": "value",
+          "scenario": "template",
+          "scenarioLabel": "Risky Template Shield",
+          "startingXI": [
+            {
+              "id": 15,
+              "name": "Ødegaard",
+              "team": "ARS",
+              "position": "MID",
+              "projectedXp": 6.1,
+              "actualPoints": 6,
+              "played": true
+            },
+            {
+              "id": 68,
+              "name": "Tavernier",
+              "team": "BOU",
+              "position": "MID",
+              "projectedXp": 5.6,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 566,
+              "name": "Silva",
+              "team": "BOU",
+              "position": "DEF",
+              "projectedXp": 5.9,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 115,
+              "name": "De Cuyper",
+              "team": "BHA",
+              "position": "DEF",
+              "projectedXp": 8.4,
+              "actualPoints": 10,
+              "played": true
+            },
+            {
+              "id": 124,
+              "name": "Groß",
+              "team": "BHA",
+              "position": "MID",
+              "projectedXp": 6.9,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 330,
+              "name": "Bogle",
+              "team": "LEE",
+              "position": "DEF",
+              "projectedXp": 6.2,
+              "actualPoints": 3,
+              "played": true,
+              "subbedIn": true
+            },
+            {
+              "id": 110,
+              "name": "Rushworth",
+              "team": "COV",
+              "position": "GKP",
+              "projectedXp": 6,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 5.4,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 411,
+              "name": "Haaland",
+              "team": "MCI",
+              "position": "FWD",
+              "projectedXp": 7.4,
+              "actualPoints": 12,
+              "played": true
+            },
+            {
+              "id": 427,
+              "name": "Mbeumo",
+              "team": "MUN",
+              "position": "MID",
+              "projectedXp": 7.6,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 480,
+              "name": "Gibbs-White",
+              "team": "NFO",
+              "position": "MID",
+              "projectedXp": 6,
+              "actualPoints": 2,
+              "played": true
+            }
+          ],
+          "bench": [
+            {
+              "id": 28,
+              "name": "Martinez",
+              "team": "CHE",
+              "position": "GKP",
+              "projectedXp": 5.9,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 149,
+              "name": "Colwill",
+              "team": "CHE",
+              "position": "DEF",
+              "projectedXp": 6.4,
+              "actualPoints": 0,
+              "played": false,
+              "subbedIn": false
+            },
+            {
+              "id": 106,
+              "name": "Thiago",
+              "team": "BRE",
+              "position": "FWD",
+              "projectedXp": 6.1,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 534,
+              "name": "Hume",
+              "team": "SUN",
+              "position": "DEF",
+              "projectedXp": 5.9,
+              "actualPoints": 5,
+              "played": true
+            }
+          ],
+          "captain": {
+            "id": 411,
+            "name": "Haaland",
+            "actualPoints": 12,
+            "multiplier": 2,
+            "isVcPromoted": false
+          },
+          "viceCaptain": {
+            "id": 427,
+            "name": "Mbeumo",
+            "actualPoints": 3
+          },
+          "transfers": {
+            "in": [],
+            "out": [],
+            "hitCost": 0
+          },
+          "monteCarlo": {
+            "meanXp": 83,
+            "median": 83,
+            "p10": 62,
+            "p90": 104,
+            "confidenceInterval": [
+              62,
+              104
+            ],
+            "haulProbability": 70,
+            "blankProbability": 0,
+            "variance": 269.2
+          },
+          "reconciliation": {
+            "actualScore": 58,
+            "netActualScore": 58,
+            "insideConfidenceInterval": false,
+            "predictionError": -25,
+            "haulAchieved": false,
+            "blankOccurred": false,
+            "alphaVsTemplate": -8.4
           }
         }
       }
