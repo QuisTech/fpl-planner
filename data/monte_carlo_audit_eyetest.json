@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:51:23.197Z",
+  "generatedAt": "2027-01-01T23:56:44.251Z",
   "fuel": "eye-test",
   "startGw": 1,
   "endGw": 18,
@@ -15,36 +15,36 @@
   ],
   "calibrationSummary": {
     "totalEvaluated": 108,
-    "ciHitCount": 52,
-    "ciCoverageRate": 48.1,
-    "avgAbsoluteError": 24.2,
-    "haulHitCount": 27,
+    "ciHitCount": 49,
+    "ciCoverageRate": 45.4,
+    "avgAbsoluteError": 24.9,
+    "haulHitCount": 25,
     "haulPredictedCount": 106
   },
   "cumulativeTotals": {
     "quant_safe": {
-      "totalPoints": 1062,
-      "netAlpha": -188.1
+      "totalPoints": 1061,
+      "netAlpha": -207.9
     },
     "quant_aggressive": {
-      "totalPoints": 991,
-      "netAlpha": -259.1
+      "totalPoints": 994,
+      "netAlpha": -274.9
     },
     "quant_value": {
-      "totalPoints": 1352,
-      "netAlpha": 101.9
+      "totalPoints": 1358,
+      "netAlpha": 89.1
     },
     "template_safe": {
-      "totalPoints": 1168,
-      "netAlpha": -82.1
+      "totalPoints": 1125,
+      "netAlpha": -143.9
     },
     "template_aggressive": {
-      "totalPoints": 1044,
-      "netAlpha": -206.1
+      "totalPoints": 1053,
+      "netAlpha": -215.9
     },
     "template_value": {
-      "totalPoints": 1151,
-      "netAlpha": -99.1
+      "totalPoints": 1094,
+      "netAlpha": -174.9
     }
   },
   "gameweeks": [
@@ -59,6 +59,15 @@
           "scenarioLabel": "Quant Optimal",
           "startingXI": [
             {
+              "id": 4,
+              "name": "Gabriel",
+              "team": "ARS",
+              "position": "DEF",
+              "projectedXp": 9.3,
+              "actualPoints": 5,
+              "played": true
+            },
+            {
               "id": 9,
               "name": "Hincapie",
               "team": "ARS",
@@ -68,21 +77,21 @@
               "played": true
             },
             {
-              "id": 10,
-              "name": "White",
-              "team": "ARS",
-              "position": "DEF",
-              "projectedXp": 9.2,
-              "actualPoints": 11,
-              "played": true
-            },
-            {
               "id": 15,
               "name": "Ødegaard",
               "team": "ARS",
               "position": "MID",
               "projectedXp": 8.7,
               "actualPoints": 11,
+              "played": true
+            },
+            {
+              "id": 226,
+              "name": "Pickford",
+              "team": "EVE",
+              "position": "GKP",
+              "projectedXp": 5.9,
+              "actualPoints": 7,
               "played": true
             },
             {
@@ -104,21 +113,12 @@
               "played": true
             },
             {
-              "id": 572,
-              "name": "Tzolakis",
+              "id": 286,
+              "name": "Belloumi",
               "team": "HUL",
-              "position": "GKP",
-              "projectedXp": 5.9,
-              "actualPoints": 10,
-              "played": true
-            },
-            {
-              "id": 366,
-              "name": "Wirtz",
-              "team": "LIV",
               "position": "MID",
-              "projectedXp": 6.6,
-              "actualPoints": 2,
+              "projectedXp": 7.4,
+              "actualPoints": 3,
               "played": true
             },
             {
@@ -170,15 +170,6 @@
               "played": true
             },
             {
-              "id": 400,
-              "name": "Doku",
-              "team": "MCI",
-              "position": "MID",
-              "projectedXp": 6.3,
-              "actualPoints": 0,
-              "played": false
-            },
-            {
               "id": 167,
               "name": "Delap",
               "team": "NFO",
@@ -187,6 +178,15 @@
               "actualPoints": 0,
               "played": false,
               "subbedIn": false
+            },
+            {
+              "id": 155,
+              "name": "Enzo",
+              "team": "MCI",
+              "position": "MID",
+              "projectedXp": 6.1,
+              "actualPoints": 1,
+              "played": true
             },
             {
               "id": 387,
@@ -216,26 +216,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 100.4,
+            "meanXp": 101.3,
             "median": 100,
-            "p10": 75,
-            "p90": 125,
+            "p10": 76,
+            "p90": 127,
             "confidenceInterval": [
-              75,
-              125
+              76,
+              127
             ],
-            "haulProbability": 90,
+            "haulProbability": 91,
             "blankProbability": 0,
-            "variance": 369.4
+            "variance": 403.1
           },
           "reconciliation": {
-            "actualScore": 59,
-            "netActualScore": 59,
+            "actualScore": 51,
+            "netActualScore": 51,
             "insideConfidenceInterval": false,
-            "predictionError": -41.4,
+            "predictionError": -50.3,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -16.4
+            "alphaVsTemplate": -24.4
           }
         },
         "quant_aggressive": {
@@ -244,22 +244,21 @@
           "scenarioLabel": "Quant Optimal",
           "startingXI": [
             {
-              "id": 379,
-              "name": "Isak",
-              "team": "LIV",
-              "position": "FWD",
-              "projectedXp": 7.5,
-              "actualPoints": 2,
-              "played": true,
-              "subbedIn": true
-            },
-            {
               "id": 9,
               "name": "Hincapie",
               "team": "ARS",
               "position": "DEF",
               "projectedXp": 9.4,
               "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 15,
+              "name": "Ødegaard",
+              "team": "ARS",
+              "position": "MID",
+              "projectedXp": 8.7,
+              "actualPoints": 11,
               "played": true
             },
             {
@@ -317,11 +316,11 @@
               "played": true
             },
             {
-              "id": 387,
-              "name": "O'Reilly",
-              "team": "MCI",
-              "position": "DEF",
-              "projectedXp": 4.9,
+              "id": 379,
+              "name": "Isak",
+              "team": "LIV",
+              "position": "FWD",
+              "projectedXp": 7.5,
               "actualPoints": 2,
               "played": true,
               "subbedIn": true
@@ -356,25 +355,6 @@
               "played": true
             },
             {
-              "id": 6,
-              "name": "Saliba",
-              "team": "ARS",
-              "position": "DEF",
-              "projectedXp": 9,
-              "actualPoints": 0,
-              "played": false,
-              "subbedIn": false
-            },
-            {
-              "id": 647,
-              "name": "Osorio",
-              "team": "CRY",
-              "position": "MID",
-              "projectedXp": 5.7,
-              "actualPoints": 0,
-              "played": false
-            },
-            {
               "id": 400,
               "name": "Doku",
               "team": "MCI",
@@ -383,6 +363,24 @@
               "actualPoints": 0,
               "played": false,
               "subbedIn": false
+            },
+            {
+              "id": 256,
+              "name": "Tete",
+              "team": "FUL",
+              "position": "DEF",
+              "projectedXp": 5.6,
+              "actualPoints": 0,
+              "played": false
+            },
+            {
+              "id": 387,
+              "name": "O'Reilly",
+              "team": "MCI",
+              "position": "DEF",
+              "projectedXp": 4.9,
+              "actualPoints": 2,
+              "played": true
             }
           ],
           "captain": {
@@ -403,26 +401,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 100.2,
-            "median": 99,
-            "p10": 75,
+            "meanXp": 101.3,
+            "median": 102,
+            "p10": 77,
             "p90": 126,
             "confidenceInterval": [
-              75,
+              77,
               126
             ],
-            "haulProbability": 90,
+            "haulProbability": 92,
             "blankProbability": 0,
-            "variance": 406.3
+            "variance": 372.4
           },
           "reconciliation": {
-            "actualScore": 49,
-            "netActualScore": 49,
+            "actualScore": 58,
+            "netActualScore": 58,
             "insideConfidenceInterval": false,
-            "predictionError": -51.2,
+            "predictionError": -43.3,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -26.4
+            "alphaVsTemplate": -17.4
           }
         },
         "quant_value": {
@@ -453,7 +451,7 @@
               "name": "White",
               "team": "ARS",
               "position": "DEF",
-              "projectedXp": 9.2,
+              "projectedXp": 2.3,
               "actualPoints": 11,
               "played": true
             },
@@ -586,23 +584,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 86.4,
-            "median": 86,
-            "p10": 64,
-            "p90": 109,
+            "meanXp": 79.5,
+            "median": 79,
+            "p10": 59,
+            "p90": 101,
             "confidenceInterval": [
-              64,
-              109
+              59,
+              101
             ],
-            "haulProbability": 76,
-            "blankProbability": 0,
-            "variance": 311.7
+            "haulProbability": 61,
+            "blankProbability": 1,
+            "variance": 282.1
           },
           "reconciliation": {
             "actualScore": 97,
             "netActualScore": 97,
             "insideConfidenceInterval": true,
-            "predictionError": 10.6,
+            "predictionError": 17.5,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 21.6
@@ -623,21 +621,21 @@
               "played": true
             },
             {
-              "id": 10,
-              "name": "White",
-              "team": "ARS",
-              "position": "DEF",
-              "projectedXp": 9.2,
-              "actualPoints": 11,
-              "played": true
-            },
-            {
               "id": 15,
               "name": "Ødegaard",
               "team": "ARS",
               "position": "MID",
               "projectedXp": 8.7,
               "actualPoints": 11,
+              "played": true
+            },
+            {
+              "id": 557,
+              "name": "Tzolis",
+              "team": "ARS",
+              "position": "MID",
+              "projectedXp": 8.2,
+              "actualPoints": 6,
               "played": true
             },
             {
@@ -650,6 +648,15 @@
               "played": true
             },
             {
+              "id": 282,
+              "name": "Giles",
+              "team": "HUL",
+              "position": "DEF",
+              "projectedXp": 8.3,
+              "actualPoints": 6,
+              "played": true
+            },
+            {
               "id": 572,
               "name": "Tzolakis",
               "team": "HUL",
@@ -659,21 +666,21 @@
               "played": true
             },
             {
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 7,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
               "id": 379,
               "name": "Isak",
               "team": "LIV",
               "position": "FWD",
               "projectedXp": 7.5,
               "actualPoints": 2,
-              "played": true
-            },
-            {
-              "id": 237,
-              "name": "Ndiaye",
-              "team": "MCI",
-              "position": "MID",
-              "projectedXp": 5.8,
-              "actualPoints": 9,
               "played": true
             },
             {
@@ -702,16 +709,6 @@
               "projectedXp": 6.7,
               "actualPoints": 2,
               "played": true
-            },
-            {
-              "id": 282,
-              "name": "Giles",
-              "team": "HUL",
-              "position": "DEF",
-              "projectedXp": 8.3,
-              "actualPoints": 6,
-              "played": true,
-              "subbedIn": true
             }
           ],
           "bench": [
@@ -725,31 +722,30 @@
               "played": true
             },
             {
-              "id": 167,
-              "name": "Delap",
-              "team": "NFO",
-              "position": "FWD",
-              "projectedXp": 6.4,
-              "actualPoints": 0,
-              "played": false,
-              "subbedIn": false
-            },
-            {
-              "id": 400,
-              "name": "Doku",
-              "team": "MCI",
-              "position": "MID",
-              "projectedXp": 6.3,
-              "actualPoints": 0,
-              "played": false
-            },
-            {
               "id": 369,
               "name": "Ngumoha",
               "team": "LIV",
               "position": "MID",
               "projectedXp": 6.1,
               "actualPoints": 2,
+              "played": true
+            },
+            {
+              "id": 237,
+              "name": "Ndiaye",
+              "team": "MCI",
+              "position": "MID",
+              "projectedXp": 5.8,
+              "actualPoints": 9,
+              "played": true
+            },
+            {
+              "id": 391,
+              "name": "Gvardiol",
+              "team": "MCI",
+              "position": "DEF",
+              "projectedXp": 4.7,
+              "actualPoints": 9,
               "played": true
             }
           ],
@@ -771,26 +767,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 93.9,
-            "median": 93,
-            "p10": 69,
-            "p90": 118,
+            "meanXp": 97.3,
+            "median": 97,
+            "p10": 73,
+            "p90": 122,
             "confidenceInterval": [
-              69,
-              118
+              73,
+              122
             ],
-            "haulProbability": 84,
+            "haulProbability": 89,
             "blankProbability": 0,
-            "variance": 354.5
+            "variance": 372.4
           },
           "reconciliation": {
-            "actualScore": 65,
-            "netActualScore": 65,
+            "actualScore": 52,
+            "netActualScore": 52,
             "insideConfidenceInterval": false,
-            "predictionError": -28.9,
+            "predictionError": -45.3,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -10.4
+            "alphaVsTemplate": -23.4
           }
         },
         "template_aggressive": {
@@ -954,23 +950,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 96.1,
-            "median": 97,
-            "p10": 70,
-            "p90": 122,
+            "meanXp": 95.6,
+            "median": 95,
+            "p10": 71,
+            "p90": 120,
             "confidenceInterval": [
-              70,
-              122
+              71,
+              120
             ],
-            "haulProbability": 86,
+            "haulProbability": 87,
             "blankProbability": 0,
-            "variance": 409.4
+            "variance": 363.4
           },
           "reconciliation": {
             "actualScore": 42,
             "netActualScore": 42,
             "insideConfidenceInterval": false,
-            "predictionError": -54.1,
+            "predictionError": -53.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -33.4
@@ -991,15 +987,6 @@
               "played": true
             },
             {
-              "id": 10,
-              "name": "White",
-              "team": "ARS",
-              "position": "DEF",
-              "projectedXp": 9.2,
-              "actualPoints": 11,
-              "played": true
-            },
-            {
               "id": 15,
               "name": "Ødegaard",
               "team": "ARS",
@@ -1009,12 +996,30 @@
               "played": true
             },
             {
+              "id": 16,
+              "name": "Madueke",
+              "team": "ARS",
+              "position": "MID",
+              "projectedXp": 8.4,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
               "id": 277,
               "name": "Egan",
               "team": "HUL",
               "position": "DEF",
               "projectedXp": 8.3,
               "actualPoints": 8,
+              "played": true
+            },
+            {
+              "id": 282,
+              "name": "Giles",
+              "team": "HUL",
+              "position": "DEF",
+              "projectedXp": 8.3,
+              "actualPoints": 6,
               "played": true
             },
             {
@@ -1033,15 +1038,6 @@
               "position": "FWD",
               "projectedXp": 7.5,
               "actualPoints": 2,
-              "played": true
-            },
-            {
-              "id": 237,
-              "name": "Ndiaye",
-              "team": "MCI",
-              "position": "MID",
-              "projectedXp": 5.8,
-              "actualPoints": 9,
               "played": true
             },
             {
@@ -1072,12 +1068,12 @@
               "played": true
             },
             {
-              "id": 282,
-              "name": "Giles",
-              "team": "HUL",
-              "position": "DEF",
-              "projectedXp": 8.3,
-              "actualPoints": 6,
+              "id": 369,
+              "name": "Ngumoha",
+              "team": "LIV",
+              "position": "MID",
+              "projectedXp": 6.1,
+              "actualPoints": 2,
               "played": true,
               "subbedIn": true
             }
@@ -1103,21 +1099,21 @@
               "subbedIn": false
             },
             {
-              "id": 400,
-              "name": "Doku",
+              "id": 155,
+              "name": "Enzo",
               "team": "MCI",
               "position": "MID",
-              "projectedXp": 6.3,
-              "actualPoints": 0,
-              "played": false
+              "projectedXp": 6.1,
+              "actualPoints": 1,
+              "played": true
             },
             {
-              "id": 369,
-              "name": "Ngumoha",
-              "team": "LIV",
-              "position": "MID",
-              "projectedXp": 6.1,
-              "actualPoints": 2,
+              "id": 391,
+              "name": "Gvardiol",
+              "team": "MCI",
+              "position": "DEF",
+              "projectedXp": 4.7,
+              "actualPoints": 9,
               "played": true
             }
           ],
@@ -1139,26 +1135,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 95.3,
-            "median": 95,
-            "p10": 71,
-            "p90": 120,
+            "meanXp": 96.4,
+            "median": 96,
+            "p10": 72,
+            "p90": 123,
             "confidenceInterval": [
-              71,
-              120
+              72,
+              123
             ],
-            "haulProbability": 85,
+            "haulProbability": 87,
             "blankProbability": 0,
-            "variance": 372.4
+            "variance": 431.9
           },
           "reconciliation": {
-            "actualScore": 65,
-            "netActualScore": 65,
+            "actualScore": 48,
+            "netActualScore": 48,
             "insideConfidenceInterval": false,
-            "predictionError": -30.3,
+            "predictionError": -48.4,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -10.4
+            "alphaVsTemplate": -27.4
           }
         }
       }
@@ -1333,23 +1329,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 101.9,
-            "median": 101,
+            "meanXp": 102.2,
+            "median": 102,
             "p10": 77,
             "p90": 127,
             "confidenceInterval": [
               77,
               127
             ],
-            "haulProbability": 91,
+            "haulProbability": 92,
             "blankProbability": 0,
-            "variance": 384.5
+            "variance": 375.4
           },
           "reconciliation": {
             "actualScore": 86,
             "netActualScore": 86,
             "insideConfidenceInterval": true,
-            "predictionError": -15.9,
+            "predictionError": -16.2,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -36.8
@@ -1520,23 +1516,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 100,
-            "median": 99,
-            "p10": 73,
-            "p90": 127,
+            "meanXp": 97.9,
+            "median": 97,
+            "p10": 72,
+            "p90": 126,
             "confidenceInterval": [
-              73,
-              127
+              72,
+              126
             ],
-            "haulProbability": 89,
+            "haulProbability": 87,
             "blankProbability": 0,
-            "variance": 444.9
+            "variance": 481.9
           },
           "reconciliation": {
             "actualScore": 69,
             "netActualScore": 69,
             "insideConfidenceInterval": false,
-            "predictionError": -31,
+            "predictionError": -28.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -53.8
@@ -1705,23 +1701,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 92.5,
-            "median": 92,
+            "meanXp": 93,
+            "median": 93,
             "p10": 69,
-            "p90": 118,
+            "p90": 116,
             "confidenceInterval": [
               69,
-              118
+              116
             ],
-            "haulProbability": 83,
+            "haulProbability": 84,
             "blankProbability": 0,
-            "variance": 396.9
+            "variance": 322.9
           },
           "reconciliation": {
             "actualScore": 117,
             "netActualScore": 117,
-            "insideConfidenceInterval": true,
-            "predictionError": 24.5,
+            "insideConfidenceInterval": false,
+            "predictionError": 24,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -5.8
@@ -1890,23 +1886,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 99.7,
-            "median": 99,
-            "p10": 75,
+            "meanXp": 98.6,
+            "median": 98,
+            "p10": 73,
             "p90": 125,
             "confidenceInterval": [
-              75,
+              73,
               125
             ],
-            "haulProbability": 90,
+            "haulProbability": 88,
             "blankProbability": 0,
-            "variance": 390.7
+            "variance": 425.4
           },
           "reconciliation": {
             "actualScore": 111,
             "netActualScore": 111,
             "insideConfidenceInterval": true,
-            "predictionError": 11.3,
+            "predictionError": 12.4,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -11.8
@@ -2077,23 +2073,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 99.1,
-            "median": 99,
-            "p10": 74,
+            "meanXp": 98.2,
+            "median": 98,
+            "p10": 73,
             "p90": 124,
             "confidenceInterval": [
-              74,
+              73,
               124
             ],
-            "haulProbability": 90,
+            "haulProbability": 88,
             "blankProbability": 0,
-            "variance": 378.4
+            "variance": 406.3
           },
           "reconciliation": {
             "actualScore": 108,
             "netActualScore": 108,
             "insideConfidenceInterval": true,
-            "predictionError": 8.9,
+            "predictionError": 9.8,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -14.8
@@ -2262,23 +2258,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 98.1,
-            "median": 97,
-            "p10": 74,
-            "p90": 124,
+            "meanXp": 96.9,
+            "median": 96,
+            "p10": 73,
+            "p90": 121,
             "confidenceInterval": [
-              74,
-              124
+              73,
+              121
             ],
             "haulProbability": 89,
             "blankProbability": 0,
-            "variance": 409.4
+            "variance": 354.5
           },
           "reconciliation": {
             "actualScore": 112,
             "netActualScore": 112,
             "insideConfidenceInterval": true,
-            "predictionError": 13.9,
+            "predictionError": 15.1,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -10.8
@@ -2324,12 +2320,12 @@
               "played": true
             },
             {
-              "id": 233,
-              "name": "Mykolenko",
+              "id": 649,
+              "name": "Maitland-Niles",
               "team": "EVE",
               "position": "DEF",
-              "projectedXp": 7.1,
-              "actualPoints": 1,
+              "projectedXp": 7,
+              "actualPoints": 7,
               "played": true
             },
             {
@@ -2454,26 +2450,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 98.6,
-            "median": 98,
-            "p10": 71,
-            "p90": 126,
+            "meanXp": 98.9,
+            "median": 99,
+            "p10": 73,
+            "p90": 124,
             "confidenceInterval": [
-              71,
-              126
+              73,
+              124
             ],
-            "haulProbability": 87,
+            "haulProbability": 88,
             "blankProbability": 0,
-            "variance": 458.2
+            "variance": 384.5
           },
           "reconciliation": {
-            "actualScore": 46,
-            "netActualScore": 46,
+            "actualScore": 52,
+            "netActualScore": 52,
             "insideConfidenceInterval": false,
-            "predictionError": -52.6,
+            "predictionError": -46.9,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -14.4
+            "alphaVsTemplate": -8.4
           }
         },
         "quant_aggressive": {
@@ -2537,32 +2533,14 @@
               "played": true
             },
             {
-              "id": 279,
-              "name": "Ajayi",
-              "team": "HUL",
-              "position": "DEF",
-              "projectedXp": 6.9,
-              "actualPoints": 5,
-              "played": true,
-              "subbedIn": true
-            },
-            {
               "id": 282,
               "name": "Giles",
               "team": "HUL",
               "position": "DEF",
               "projectedXp": 7,
               "actualPoints": 8,
-              "played": true
-            },
-            {
-              "id": 398,
-              "name": "Foden",
-              "team": "MCI",
-              "position": "MID",
-              "projectedXp": 8.5,
-              "actualPoints": 1,
-              "played": true
+              "played": true,
+              "subbedIn": true
             },
             {
               "id": 68,
@@ -2573,6 +2551,24 @@
               "actualPoints": 10,
               "played": true,
               "subbedIn": true
+            },
+            {
+              "id": 387,
+              "name": "O'Reilly",
+              "team": "MCI",
+              "position": "DEF",
+              "projectedXp": 8.9,
+              "actualPoints": 0,
+              "played": false
+            },
+            {
+              "id": 398,
+              "name": "Foden",
+              "team": "MCI",
+              "position": "MID",
+              "projectedXp": 8.5,
+              "actualPoints": 1,
+              "played": true
             },
             {
               "id": 480,
@@ -2605,21 +2601,21 @@
               "subbedIn": false
             },
             {
-              "id": 232,
-              "name": "O'Brien",
+              "id": 231,
+              "name": "Keane",
               "team": "EVE",
               "position": "DEF",
-              "projectedXp": 7.2,
+              "projectedXp": 7.1,
               "actualPoints": 0,
               "played": false,
               "subbedIn": false
             },
             {
-              "id": 400,
-              "name": "Doku",
-              "team": "MCI",
+              "id": 369,
+              "name": "Ngumoha",
+              "team": "LIV",
               "position": "MID",
-              "projectedXp": 7.8,
+              "projectedXp": 7.6,
               "actualPoints": 0,
               "played": false,
               "subbedIn": false
@@ -2643,26 +2639,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 91.3,
-            "median": 91,
-            "p10": 68,
-            "p90": 115,
+            "meanXp": 93.8,
+            "median": 93,
+            "p10": 71,
+            "p90": 118,
             "confidenceInterval": [
-              68,
-              115
+              71,
+              118
             ],
-            "haulProbability": 82,
+            "haulProbability": 86,
             "blankProbability": 0,
-            "variance": 342.8
+            "variance": 357.4
           },
           "reconciliation": {
-            "actualScore": 45,
-            "netActualScore": 45,
+            "actualScore": 40,
+            "netActualScore": 40,
             "insideConfidenceInterval": false,
-            "predictionError": -46.3,
+            "predictionError": -53.8,
             "haulAchieved": false,
-            "blankOccurred": false,
-            "alphaVsTemplate": -15.4
+            "blankOccurred": true,
+            "alphaVsTemplate": -20.4
           }
         },
         "quant_value": {
@@ -2699,12 +2695,12 @@
               "subbedIn": true
             },
             {
-              "id": 585,
-              "name": "Herrington",
-              "team": "HUL",
+              "id": 649,
+              "name": "Maitland-Niles",
+              "team": "EVE",
               "position": "DEF",
-              "projectedXp": 6.8,
-              "actualPoints": 1,
+              "projectedXp": 7,
+              "actualPoints": 7,
               "played": true
             },
             {
@@ -2783,22 +2779,22 @@
               "subbedIn": false
             },
             {
-              "id": 617,
-              "name": "Cho",
+              "id": 585,
+              "name": "Herrington",
               "team": "HUL",
-              "position": "MID",
-              "projectedXp": 6.3,
+              "position": "DEF",
+              "projectedXp": 6.8,
               "actualPoints": 1,
               "played": true
             },
             {
-              "id": 473,
-              "name": "Aina",
-              "team": "NFO",
-              "position": "DEF",
-              "projectedXp": 5.9,
-              "actualPoints": 1,
-              "played": true
+              "id": 243,
+              "name": "Alcaraz",
+              "team": "EVE",
+              "position": "MID",
+              "projectedXp": 6.2,
+              "actualPoints": 0,
+              "played": false
             },
             {
               "id": 601,
@@ -2828,26 +2824,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 90.2,
+            "meanXp": 90.5,
             "median": 90,
-            "p10": 65,
+            "p10": 66,
             "p90": 115,
             "confidenceInterval": [
-              65,
+              66,
               115
             ],
             "haulProbability": 79,
             "blankProbability": 0,
-            "variance": 375.4
+            "variance": 366.4
           },
           "reconciliation": {
-            "actualScore": 66,
-            "netActualScore": 66,
+            "actualScore": 72,
+            "netActualScore": 72,
             "insideConfidenceInterval": true,
-            "predictionError": -24.2,
+            "predictionError": -18.5,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 5.6
+            "alphaVsTemplate": 11.6
           }
         },
         "template_safe": {
@@ -3011,23 +3007,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 97.6,
-            "median": 97,
-            "p10": 72,
+            "meanXp": 98.2,
+            "median": 98,
+            "p10": 73,
             "p90": 124,
             "confidenceInterval": [
-              72,
+              73,
               124
             ],
-            "haulProbability": 87,
+            "haulProbability": 89,
             "blankProbability": 0,
-            "variance": 425.4
+            "variance": 406.3
           },
           "reconciliation": {
             "actualScore": 54,
             "netActualScore": 54,
             "insideConfidenceInterval": false,
-            "predictionError": -43.6,
+            "predictionError": -44.2,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -6.4
@@ -3066,15 +3062,6 @@
               "played": true
             },
             {
-              "id": 57,
-              "name": "Petrović",
-              "team": "BOU",
-              "position": "GKP",
-              "projectedXp": 6,
-              "actualPoints": 1,
-              "played": true
-            },
-            {
               "id": 224,
               "name": "Nketiah",
               "team": "CRY",
@@ -3093,12 +3080,21 @@
               "played": true
             },
             {
-              "id": 233,
-              "name": "Mykolenko",
+              "id": 226,
+              "name": "Pickford",
+              "team": "EVE",
+              "position": "GKP",
+              "projectedXp": 6,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 649,
+              "name": "Maitland-Niles",
               "team": "EVE",
               "position": "DEF",
-              "projectedXp": 7.1,
-              "actualPoints": 1,
+              "projectedXp": 7,
+              "actualPoints": 7,
               "played": true
             },
             {
@@ -3160,13 +3156,13 @@
               "subbedIn": false
             },
             {
-              "id": 123,
-              "name": "Hinshelwood",
-              "team": "BHA",
+              "id": 617,
+              "name": "Cho",
+              "team": "HUL",
               "position": "MID",
-              "projectedXp": 6.4,
-              "actualPoints": 0,
-              "played": false
+              "projectedXp": 6.3,
+              "actualPoints": 1,
+              "played": true
             },
             {
               "id": 480,
@@ -3196,26 +3192,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 98.9,
-            "median": 99,
-            "p10": 73,
-            "p90": 126,
+            "meanXp": 97.6,
+            "median": 96,
+            "p10": 72,
+            "p90": 125,
             "confidenceInterval": [
-              73,
-              126
+              72,
+              125
             ],
-            "haulProbability": 89,
+            "haulProbability": 87,
             "blankProbability": 0,
-            "variance": 448.2
+            "variance": 458.2
           },
           "reconciliation": {
-            "actualScore": 40,
-            "netActualScore": 40,
+            "actualScore": 46,
+            "netActualScore": 46,
             "insideConfidenceInterval": false,
-            "predictionError": -58.9,
+            "predictionError": -51.6,
             "haulAchieved": false,
-            "blankOccurred": true,
-            "alphaVsTemplate": -20.4
+            "blankOccurred": false,
+            "alphaVsTemplate": -14.4
           }
         },
         "template_value": {
@@ -3381,23 +3377,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 97.6,
-            "median": 97,
-            "p10": 72,
-            "p90": 126,
+            "meanXp": 98.9,
+            "median": 99,
+            "p10": 74,
+            "p90": 125,
             "confidenceInterval": [
-              72,
-              126
+              74,
+              125
             ],
-            "haulProbability": 87,
+            "haulProbability": 88,
             "blankProbability": 0,
-            "variance": 492.3
+            "variance": 415.8
           },
           "reconciliation": {
             "actualScore": 53,
             "netActualScore": 53,
             "insideConfidenceInterval": false,
-            "predictionError": -44.6,
+            "predictionError": -45.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -7.4
@@ -3575,23 +3571,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 89.1,
+            "meanXp": 90.1,
             "median": 89,
             "p10": 68,
-            "p90": 111,
+            "p90": 113,
             "confidenceInterval": [
               68,
-              111
+              113
             ],
-            "haulProbability": 79,
+            "haulProbability": 81,
             "blankProbability": 0,
-            "variance": 292.7
+            "variance": 320.1
           },
           "reconciliation": {
             "actualScore": 31,
             "netActualScore": 31,
             "insideConfidenceInterval": false,
-            "predictionError": -58.1,
+            "predictionError": -59.1,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -68.2
@@ -3762,23 +3758,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 85.5,
+            "meanXp": 85.1,
             "median": 85,
-            "p10": 66,
-            "p90": 106,
+            "p10": 65,
+            "p90": 105,
             "confidenceInterval": [
-              66,
-              106
+              65,
+              105
             ],
-            "haulProbability": 76,
+            "haulProbability": 74,
             "blankProbability": 0,
-            "variance": 256.5
+            "variance": 241.7
           },
           "reconciliation": {
             "actualScore": 20,
             "netActualScore": 20,
             "insideConfidenceInterval": false,
-            "predictionError": -65.5,
+            "predictionError": -65.1,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -79.2
@@ -3866,7 +3862,7 @@
               "name": "Calvert-Lewin",
               "team": "LEE",
               "position": "FWD",
-              "projectedXp": 5.8,
+              "projectedXp": 5.9,
               "actualPoints": 10,
               "played": true
             },
@@ -3945,23 +3941,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 85,
-            "median": 84,
-            "p10": 64,
-            "p90": 107,
+            "meanXp": 86.2,
+            "median": 86,
+            "p10": 63,
+            "p90": 111,
             "confidenceInterval": [
-              64,
-              107
+              63,
+              111
             ],
-            "haulProbability": 71,
+            "haulProbability": 73,
             "blankProbability": 0,
-            "variance": 295.4
+            "variance": 375.4
           },
           "reconciliation": {
             "actualScore": 105,
             "netActualScore": 105,
             "insideConfidenceInterval": true,
-            "predictionError": 20,
+            "predictionError": 18.8,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 5.8
@@ -4132,10 +4128,10 @@
           "monteCarlo": {
             "meanXp": 87.7,
             "median": 87,
-            "p10": 67,
+            "p10": 65,
             "p90": 109,
             "confidenceInterval": [
-              67,
+              65,
               109
             ],
             "haulProbability": 78,
@@ -4315,23 +4311,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 87.3,
-            "median": 86,
-            "p10": 64,
-            "p90": 111,
+            "meanXp": 88.6,
+            "median": 89,
+            "p10": 65,
+            "p90": 113,
             "confidenceInterval": [
-              64,
-              111
+              65,
+              113
             ],
-            "haulProbability": 76,
+            "haulProbability": 78,
             "blankProbability": 0,
-            "variance": 342.8
+            "variance": 363.4
           },
           "reconciliation": {
             "actualScore": 51,
             "netActualScore": 51,
             "insideConfidenceInterval": false,
-            "predictionError": -36.3,
+            "predictionError": -37.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -48.2
@@ -4500,23 +4496,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 87.5,
+            "meanXp": 87.3,
             "median": 87,
-            "p10": 64,
-            "p90": 110,
+            "p10": 66,
+            "p90": 111,
             "confidenceInterval": [
-              64,
-              110
+              66,
+              111
             ],
             "haulProbability": 76,
             "blankProbability": 0,
-            "variance": 309
+            "variance": 342.8
           },
           "reconciliation": {
             "actualScore": 50,
             "netActualScore": 50,
             "insideConfidenceInterval": false,
-            "predictionError": -37.5,
+            "predictionError": -37.3,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -49.2
@@ -4526,7 +4522,7 @@
     },
     {
       "gameweek": 5,
-      "templateScore": 64.8,
+      "templateScore": 61.5,
       "averageScore": 48,
       "results": {
         "quant_safe": {
@@ -4696,26 +4692,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 93.7,
+            "meanXp": 93.4,
             "median": 93,
-            "p10": 70,
-            "p90": 118,
+            "p10": 69,
+            "p90": 119,
             "confidenceInterval": [
-              70,
-              118
+              69,
+              119
             ],
             "haulProbability": 84,
             "blankProbability": 0,
-            "variance": 360.4
+            "variance": 400
           },
           "reconciliation": {
             "actualScore": 35,
             "netActualScore": 35,
             "insideConfidenceInterval": false,
-            "predictionError": -58.7,
+            "predictionError": -58.4,
             "haulAchieved": false,
             "blankOccurred": true,
-            "alphaVsTemplate": -29.8
+            "alphaVsTemplate": -26.5
           }
         },
         "quant_aggressive": {
@@ -4883,8 +4879,8 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 91.2,
-            "median": 91,
+            "meanXp": 90.9,
+            "median": 90,
             "p10": 66,
             "p90": 116,
             "confidenceInterval": [
@@ -4893,16 +4889,16 @@
             ],
             "haulProbability": 80,
             "blankProbability": 0,
-            "variance": 375.4
+            "variance": 384.5
           },
           "reconciliation": {
             "actualScore": 34,
             "netActualScore": 34,
             "insideConfidenceInterval": false,
-            "predictionError": -57.2,
+            "predictionError": -56.9,
             "haulAchieved": false,
             "blankOccurred": true,
-            "alphaVsTemplate": -30.8
+            "alphaVsTemplate": -27.5
           }
         },
         "quant_value": {
@@ -5070,26 +5066,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 72.7,
+            "meanXp": 72.8,
             "median": 72,
-            "p10": 50,
+            "p10": 51,
             "p90": 97,
             "confidenceInterval": [
-              50,
+              51,
               97
             ],
-            "haulProbability": 44,
-            "blankProbability": 3,
-            "variance": 360.4
+            "haulProbability": 45,
+            "blankProbability": 2,
+            "variance": 357.4
           },
           "reconciliation": {
             "actualScore": 55,
             "netActualScore": 55,
             "insideConfidenceInterval": true,
-            "predictionError": -17.7,
+            "predictionError": -17.8,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -9.8
+            "alphaVsTemplate": -6.5
           }
         },
         "template_safe": {
@@ -5259,26 +5255,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 85.4,
+            "meanXp": 85.8,
             "median": 86,
-            "p10": 63,
-            "p90": 108,
+            "p10": 62,
+            "p90": 110,
             "confidenceInterval": [
-              63,
-              108
+              62,
+              110
             ],
-            "haulProbability": 73,
+            "haulProbability": 72,
             "blankProbability": 0,
-            "variance": 311.7
+            "variance": 357.4
           },
           "reconciliation": {
             "actualScore": 35,
             "netActualScore": 35,
             "insideConfidenceInterval": false,
-            "predictionError": -50.4,
+            "predictionError": -50.8,
             "haulAchieved": false,
             "blankOccurred": true,
-            "alphaVsTemplate": -29.8
+            "alphaVsTemplate": -26.5
           }
         },
         "template_aggressive": {
@@ -5446,26 +5442,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81,
-            "median": 81,
+            "meanXp": 80.9,
+            "median": 80,
             "p10": 59,
-            "p90": 105,
+            "p90": 104,
             "confidenceInterval": [
               59,
-              105
+              104
             ],
-            "haulProbability": 63,
+            "haulProbability": 62,
             "blankProbability": 1,
-            "variance": 351.6
+            "variance": 325.7
           },
           "reconciliation": {
             "actualScore": 30,
             "netActualScore": 30,
             "insideConfidenceInterval": false,
-            "predictionError": -51,
+            "predictionError": -50.9,
             "haulAchieved": false,
             "blankOccurred": true,
-            "alphaVsTemplate": -34.8
+            "alphaVsTemplate": -31.5
           }
         },
         "template_value": {
@@ -5635,26 +5631,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 84.3,
-            "median": 84,
-            "p10": 60,
-            "p90": 108,
+            "meanXp": 85.3,
+            "median": 85,
+            "p10": 62,
+            "p90": 110,
             "confidenceInterval": [
-              60,
-              108
+              62,
+              110
             ],
             "haulProbability": 71,
             "blankProbability": 1,
-            "variance": 342.8
+            "variance": 372.4
           },
           "reconciliation": {
             "actualScore": 35,
             "netActualScore": 35,
             "insideConfidenceInterval": false,
-            "predictionError": -49.3,
+            "predictionError": -50.3,
             "haulAchieved": false,
             "blankOccurred": true,
-            "alphaVsTemplate": -29.8
+            "alphaVsTemplate": -26.5
           }
         }
       }
@@ -5829,23 +5825,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.8,
-            "median": 82,
-            "p10": 61,
-            "p90": 103,
+            "meanXp": 80.7,
+            "median": 80,
+            "p10": 60,
+            "p90": 102,
             "confidenceInterval": [
-              61,
-              103
+              60,
+              102
             ],
-            "haulProbability": 67,
+            "haulProbability": 63,
             "blankProbability": 0,
-            "variance": 274.3
+            "variance": 276.9
           },
           "reconciliation": {
             "actualScore": 35,
             "netActualScore": 35,
             "insideConfidenceInterval": false,
-            "predictionError": -46.8,
+            "predictionError": -45.7,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -47.2
@@ -6018,23 +6014,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 77.1,
+            "meanXp": 77.3,
             "median": 77,
-            "p10": 57,
-            "p90": 96,
+            "p10": 59,
+            "p90": 98,
             "confidenceInterval": [
-              57,
-              96
+              59,
+              98
             ],
-            "haulProbability": 56,
+            "haulProbability": 55,
             "blankProbability": 1,
-            "variance": 218
+            "variance": 261.5
           },
           "reconciliation": {
             "actualScore": 31,
             "netActualScore": 31,
             "insideConfidenceInterval": false,
-            "predictionError": -46.1,
+            "predictionError": -46.3,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -51.2
@@ -6203,23 +6199,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.2,
+            "meanXp": 82.1,
             "median": 81,
-            "p10": 61,
-            "p90": 101,
+            "p10": 63,
+            "p90": 103,
             "confidenceInterval": [
-              61,
-              101
+              63,
+              103
             ],
-            "haulProbability": 65,
+            "haulProbability": 67,
             "blankProbability": 0,
-            "variance": 239.3
+            "variance": 266.6
           },
           "reconciliation": {
             "actualScore": 84,
             "netActualScore": 84,
             "insideConfidenceInterval": true,
-            "predictionError": 2.8,
+            "predictionError": 1.9,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 1.8
@@ -6390,23 +6386,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 82,
-            "median": 81,
-            "p10": 61,
-            "p90": 104,
+            "meanXp": 80.6,
+            "median": 80,
+            "p10": 60,
+            "p90": 101,
             "confidenceInterval": [
-              61,
-              104
+              60,
+              101
             ],
-            "haulProbability": 67,
-            "blankProbability": 0,
-            "variance": 295.4
+            "haulProbability": 64,
+            "blankProbability": 1,
+            "variance": 254
           },
           "reconciliation": {
             "actualScore": 68,
             "netActualScore": 68,
             "insideConfidenceInterval": true,
-            "predictionError": -14,
+            "predictionError": -12.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -14.2
@@ -6579,23 +6575,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 79,
-            "median": 79,
-            "p10": 59,
+            "meanXp": 78.2,
+            "median": 78,
+            "p10": 57,
             "p90": 99,
             "confidenceInterval": [
-              59,
+              57,
               99
             ],
-            "haulProbability": 61,
-            "blankProbability": 0,
-            "variance": 244.1
+            "haulProbability": 58,
+            "blankProbability": 1,
+            "variance": 264.1
           },
           "reconciliation": {
             "actualScore": 55,
             "netActualScore": 55,
             "insideConfidenceInterval": false,
-            "predictionError": -24,
+            "predictionError": -23.2,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -27.2
@@ -6766,23 +6762,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.6,
-            "median": 81,
-            "p10": 62,
-            "p90": 103,
+            "meanXp": 81,
+            "median": 82,
+            "p10": 60,
+            "p90": 101,
             "confidenceInterval": [
-              62,
-              103
+              60,
+              101
             ],
-            "haulProbability": 67,
-            "blankProbability": 0,
-            "variance": 279.5
+            "haulProbability": 64,
+            "blankProbability": 1,
+            "variance": 244.1
           },
           "reconciliation": {
             "actualScore": 68,
             "netActualScore": 68,
             "insideConfidenceInterval": true,
-            "predictionError": -13.6,
+            "predictionError": -13,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -14.2
@@ -6792,7 +6788,7 @@
     },
     {
       "gameweek": 7,
-      "templateScore": 73,
+      "templateScore": 67.3,
       "averageScore": 59,
       "results": {
         "quant_safe": {
@@ -6960,10 +6956,10 @@
           "monteCarlo": {
             "meanXp": 94.1,
             "median": 94,
-            "p10": 69,
+            "p10": 71,
             "p90": 119,
             "confidenceInterval": [
-              69,
+              71,
               119
             ],
             "haulProbability": 85,
@@ -6977,7 +6973,7 @@
             "predictionError": -14.1,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 7
+            "alphaVsTemplate": 12.7
           }
         },
         "quant_aggressive": {
@@ -7145,26 +7141,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 93.7,
+            "meanXp": 94.1,
             "median": 93,
             "p10": 70,
-            "p90": 120,
+            "p90": 119,
             "confidenceInterval": [
               70,
-              120
+              119
             ],
-            "haulProbability": 83,
+            "haulProbability": 84,
             "blankProbability": 0,
-            "variance": 422.2
+            "variance": 378.4
           },
           "reconciliation": {
             "actualScore": 81,
             "netActualScore": 81,
             "insideConfidenceInterval": true,
-            "predictionError": -12.7,
+            "predictionError": -13.1,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 8
+            "alphaVsTemplate": 13.7
           }
         },
         "quant_value": {
@@ -7328,26 +7324,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 84.6,
-            "median": 83,
-            "p10": 62,
-            "p90": 108,
+            "meanXp": 86.1,
+            "median": 85,
+            "p10": 61,
+            "p90": 111,
             "confidenceInterval": [
-              62,
-              108
+              61,
+              111
             ],
-            "haulProbability": 70,
+            "haulProbability": 73,
             "blankProbability": 0,
-            "variance": 334.2
+            "variance": 378.4
           },
           "reconciliation": {
             "actualScore": 82,
             "netActualScore": 82,
             "insideConfidenceInterval": true,
-            "predictionError": -2.6,
+            "predictionError": -4.1,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 9
+            "alphaVsTemplate": 14.7
           }
         },
         "template_safe": {
@@ -7511,26 +7507,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 93.7,
+            "meanXp": 94,
             "median": 93,
-            "p10": 69,
-            "p90": 118,
+            "p10": 70,
+            "p90": 119,
             "confidenceInterval": [
-              69,
-              118
+              70,
+              119
             ],
             "haulProbability": 85,
             "blankProbability": 0,
-            "variance": 360.4
+            "variance": 381.5
           },
           "reconciliation": {
             "actualScore": 79,
             "netActualScore": 79,
             "insideConfidenceInterval": true,
-            "predictionError": -14.7,
+            "predictionError": -15,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 6
+            "alphaVsTemplate": 11.7
           }
         },
         "template_aggressive": {
@@ -7696,26 +7692,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 92.8,
+            "meanXp": 92.2,
             "median": 92,
-            "p10": 69,
-            "p90": 118,
+            "p10": 70,
+            "p90": 116,
             "confidenceInterval": [
-              69,
-              118
+              70,
+              116
             ],
-            "haulProbability": 81,
+            "haulProbability": 84,
             "blankProbability": 0,
-            "variance": 387.6
+            "variance": 345.7
           },
           "reconciliation": {
             "actualScore": 86,
             "netActualScore": 86,
             "insideConfidenceInterval": true,
-            "predictionError": -6.8,
+            "predictionError": -6.2,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 13
+            "alphaVsTemplate": 18.7
           }
         },
         "template_value": {
@@ -7879,26 +7875,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 94.3,
-            "median": 94,
-            "p10": 72,
-            "p90": 118,
+            "meanXp": 92.9,
+            "median": 92,
+            "p10": 69,
+            "p90": 117,
             "confidenceInterval": [
-              72,
-              118
+              69,
+              117
             ],
-            "haulProbability": 87,
+            "haulProbability": 83,
             "blankProbability": 0,
-            "variance": 342.8
+            "variance": 354.5
           },
           "reconciliation": {
             "actualScore": 74,
             "netActualScore": 74,
             "insideConfidenceInterval": true,
-            "predictionError": -20.3,
+            "predictionError": -18.9,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 1
+            "alphaVsTemplate": 6.7
           }
         }
       }
@@ -8075,23 +8071,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 83.1,
-            "median": 82,
-            "p10": 62,
-            "p90": 105,
+            "meanXp": 83.8,
+            "median": 83,
+            "p10": 64,
+            "p90": 106,
             "confidenceInterval": [
-              62,
-              105
+              64,
+              106
             ],
-            "haulProbability": 69,
+            "haulProbability": 71,
             "blankProbability": 0,
-            "variance": 292.7
+            "variance": 300.8
           },
           "reconciliation": {
             "actualScore": 64,
             "netActualScore": 64,
             "insideConfidenceInterval": true,
-            "predictionError": -19.1,
+            "predictionError": -19.8,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 32.4
@@ -8263,23 +8259,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 78.1,
-            "median": 78,
-            "p10": 59,
+            "meanXp": 77.3,
+            "median": 77,
+            "p10": 58,
             "p90": 98,
             "confidenceInterval": [
-              59,
+              58,
               98
             ],
-            "haulProbability": 58,
-            "blankProbability": 0,
-            "variance": 241.7
+            "haulProbability": 56,
+            "blankProbability": 1,
+            "variance": 261.5
           },
           "reconciliation": {
             "actualScore": 82,
             "netActualScore": 82,
             "insideConfidenceInterval": true,
-            "predictionError": 3.9,
+            "predictionError": 4.7,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 50.4
@@ -8446,23 +8442,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 67.5,
-            "median": 67,
-            "p10": 50,
-            "p90": 87,
+            "meanXp": 66.7,
+            "median": 66,
+            "p10": 49,
+            "p90": 86,
             "confidenceInterval": [
-              50,
-              87
+              49,
+              86
             ],
-            "haulProbability": 31,
-            "blankProbability": 3,
-            "variance": 232.1
+            "haulProbability": 29,
+            "blankProbability": 2,
+            "variance": 227.3
           },
           "reconciliation": {
             "actualScore": 60,
             "netActualScore": 60,
             "insideConfidenceInterval": true,
-            "predictionError": -7.5,
+            "predictionError": -6.7,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 28.4
@@ -8633,23 +8629,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 82.6,
-            "median": 82,
+            "meanXp": 81.9,
+            "median": 81,
             "p10": 62,
-            "p90": 104,
+            "p90": 103,
             "confidenceInterval": [
               62,
-              104
+              103
             ],
-            "haulProbability": 68,
+            "haulProbability": 67,
             "blankProbability": 0,
-            "variance": 279.5
+            "variance": 271.7
           },
           "reconciliation": {
             "actualScore": 55,
             "netActualScore": 55,
             "insideConfidenceInterval": false,
-            "predictionError": -27.6,
+            "predictionError": -26.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 23.4
@@ -8818,23 +8814,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 79.9,
-            "median": 79,
-            "p10": 59,
-            "p90": 100,
+            "meanXp": 81.3,
+            "median": 81,
+            "p10": 62,
+            "p90": 102,
             "confidenceInterval": [
-              59,
-              100
+              62,
+              102
             ],
-            "haulProbability": 62,
+            "haulProbability": 66,
             "blankProbability": 0,
-            "variance": 246.6
+            "variance": 261.5
           },
           "reconciliation": {
             "actualScore": 53,
             "netActualScore": 53,
             "insideConfidenceInterval": false,
-            "predictionError": -26.9,
+            "predictionError": -28.3,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 21.4
@@ -9005,23 +9001,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 82.1,
-            "median": 82,
-            "p10": 61,
-            "p90": 103,
+            "meanXp": 82,
+            "median": 81,
+            "p10": 62,
+            "p90": 104,
             "confidenceInterval": [
-              61,
-              103
+              62,
+              104
             ],
-            "haulProbability": 67,
+            "haulProbability": 65,
             "blankProbability": 0,
-            "variance": 266.6
+            "variance": 295.4
           },
           "reconciliation": {
             "actualScore": 55,
             "netActualScore": 55,
             "insideConfidenceInterval": false,
-            "predictionError": -27.1,
+            "predictionError": -27,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 23.4
@@ -9195,23 +9191,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 85.3,
-            "median": 85,
-            "p10": 65,
-            "p90": 106,
+            "meanXp": 84.7,
+            "median": 84,
+            "p10": 63,
+            "p90": 107,
             "confidenceInterval": [
-              65,
-              106
+              63,
+              107
             ],
-            "haulProbability": 74,
+            "haulProbability": 72,
             "blankProbability": 0,
-            "variance": 261.5
+            "variance": 303.5
           },
           "reconciliation": {
             "actualScore": 42,
             "netActualScore": 42,
             "insideConfidenceInterval": false,
-            "predictionError": -43.3,
+            "predictionError": -42.7,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -26.3
@@ -9378,23 +9374,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 82.1,
+            "meanXp": 81.7,
             "median": 81,
-            "p10": 62,
+            "p10": 63,
             "p90": 103,
             "confidenceInterval": [
-              62,
+              63,
               103
             ],
-            "haulProbability": 68,
+            "haulProbability": 67,
             "blankProbability": 0,
-            "variance": 266.6
+            "variance": 276.9
           },
           "reconciliation": {
             "actualScore": 30,
             "netActualScore": 30,
             "insideConfidenceInterval": false,
-            "predictionError": -52.1,
+            "predictionError": -51.7,
             "haulAchieved": false,
             "blankOccurred": true,
             "alphaVsTemplate": -38.3
@@ -9561,23 +9557,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 73.4,
-            "median": 73,
-            "p10": 54,
-            "p90": 94,
+            "meanXp": 73.1,
+            "median": 72,
+            "p10": 55,
+            "p90": 92,
             "confidenceInterval": [
-              54,
-              94
+              55,
+              92
             ],
-            "haulProbability": 46,
+            "haulProbability": 45,
             "blankProbability": 1,
-            "variance": 259
+            "variance": 218
           },
           "reconciliation": {
             "actualScore": 70,
             "netActualScore": 70,
             "insideConfidenceInterval": true,
-            "predictionError": -3.4,
+            "predictionError": -3.1,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 1.7
@@ -9744,23 +9740,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 80.1,
-            "median": 80,
-            "p10": 61,
-            "p90": 100,
+            "meanXp": 79.2,
+            "median": 79,
+            "p10": 60,
+            "p90": 99,
             "confidenceInterval": [
-              61,
-              100
+              60,
+              99
             ],
             "haulProbability": 63,
-            "blankProbability": 0,
-            "variance": 241.7
+            "blankProbability": 1,
+            "variance": 239.3
           },
           "reconciliation": {
             "actualScore": 52,
             "netActualScore": 52,
             "insideConfidenceInterval": false,
-            "predictionError": -28.1,
+            "predictionError": -27.2,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -16.3
@@ -9927,23 +9923,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 79.7,
-            "median": 79,
-            "p10": 60,
-            "p90": 101,
+            "meanXp": 80.2,
+            "median": 80,
+            "p10": 61,
+            "p90": 100,
             "confidenceInterval": [
-              60,
-              101
+              61,
+              100
             ],
-            "haulProbability": 61,
-            "blankProbability": 1,
-            "variance": 276.9
+            "haulProbability": 64,
+            "blankProbability": 0,
+            "variance": 239.3
           },
           "reconciliation": {
             "actualScore": 41,
             "netActualScore": 41,
             "insideConfidenceInterval": false,
-            "predictionError": -38.7,
+            "predictionError": -39.2,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -27.3
@@ -10110,23 +10106,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 80.5,
+            "meanXp": 79.7,
             "median": 80,
             "p10": 60,
-            "p90": 102,
+            "p90": 100,
             "confidenceInterval": [
               60,
-              102
+              100
             ],
-            "haulProbability": 65,
-            "blankProbability": 1,
-            "variance": 282.1
+            "haulProbability": 62,
+            "blankProbability": 0,
+            "variance": 251.5
           },
           "reconciliation": {
             "actualScore": 51,
             "netActualScore": 51,
             "insideConfidenceInterval": false,
-            "predictionError": -29.5,
+            "predictionError": -28.7,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -17.3
@@ -10136,7 +10132,7 @@
     },
     {
       "gameweek": 10,
-      "templateScore": 65.4,
+      "templateScore": 70.5,
       "averageScore": 55,
       "results": {
         "quant_safe": {
@@ -10150,24 +10146,6 @@
               "team": "BOU",
               "position": "MID",
               "projectedXp": 7.1,
-              "actualPoints": 3,
-              "played": true
-            },
-            {
-              "id": 70,
-              "name": "Kluivert",
-              "team": "BOU",
-              "position": "MID",
-              "projectedXp": 6.6,
-              "actualPoints": 3,
-              "played": true
-            },
-            {
-              "id": 566,
-              "name": "Silva",
-              "team": "BOU",
-              "position": "DEF",
-              "projectedXp": 7.2,
               "actualPoints": 3,
               "played": true
             },
@@ -10190,6 +10168,15 @@
               "played": true
             },
             {
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 5.6,
+              "actualPoints": 2,
+              "played": true
+            },
+            {
               "id": 368,
               "name": "Szoboszlai",
               "team": "LIV",
@@ -10199,12 +10186,12 @@
               "played": true
             },
             {
-              "id": 379,
-              "name": "Isak",
-              "team": "LIV",
-              "position": "FWD",
-              "projectedXp": 6.2,
-              "actualPoints": 8,
+              "id": 387,
+              "name": "O'Reilly",
+              "team": "MCI",
+              "position": "DEF",
+              "projectedXp": 7.1,
+              "actualPoints": 1,
               "played": true
             },
             {
@@ -10223,6 +10210,15 @@
               "position": "MID",
               "projectedXp": 7.6,
               "actualPoints": 10,
+              "played": true
+            },
+            {
+              "id": 427,
+              "name": "Mbeumo",
+              "team": "MUN",
+              "position": "MID",
+              "projectedXp": 6.5,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -10300,7 +10296,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 83.6,
+            "meanXp": 83.7,
             "median": 83,
             "p10": 63,
             "p90": 105,
@@ -10308,18 +10304,18 @@
               63,
               105
             ],
-            "haulProbability": 68,
+            "haulProbability": 70,
             "blankProbability": 0,
-            "variance": 279.5
+            "variance": 276.9
           },
           "reconciliation": {
-            "actualScore": 59,
-            "netActualScore": 59,
+            "actualScore": 50,
+            "netActualScore": 50,
             "insideConfidenceInterval": false,
-            "predictionError": -24.6,
+            "predictionError": -33.7,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -6.4
+            "alphaVsTemplate": -20.5
           }
         },
         "quant_aggressive": {
@@ -10447,21 +10443,21 @@
               "played": true
             },
             {
-              "id": 499,
-              "name": "Pedro Porro",
-              "team": "TOT",
-              "position": "DEF",
-              "projectedXp": 4,
-              "actualPoints": 5,
-              "played": true
-            },
-            {
               "id": 106,
               "name": "Thiago",
               "team": "BRE",
               "position": "FWD",
               "projectedXp": 4.6,
               "actualPoints": -2,
+              "played": true
+            },
+            {
+              "id": 499,
+              "name": "Pedro Porro",
+              "team": "TOT",
+              "position": "DEF",
+              "projectedXp": 4,
+              "actualPoints": 5,
               "played": true
             }
           ],
@@ -10483,26 +10479,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 77.3,
-            "median": 77,
+            "meanXp": 77,
+            "median": 76,
             "p10": 57,
-            "p90": 99,
+            "p90": 98,
             "confidenceInterval": [
               57,
-              99
+              98
             ],
-            "haulProbability": 57,
+            "haulProbability": 55,
             "blankProbability": 1,
-            "variance": 287.4
+            "variance": 269.2
           },
           "reconciliation": {
             "actualScore": 71,
             "netActualScore": 71,
             "insideConfidenceInterval": true,
-            "predictionError": -6.3,
+            "predictionError": -6,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 5.6
+            "alphaVsTemplate": 0.5
           }
         },
         "quant_value": {
@@ -10666,26 +10662,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 63.8,
-            "median": 64,
-            "p10": 46,
-            "p90": 82,
+            "meanXp": 62.9,
+            "median": 62,
+            "p10": 45,
+            "p90": 81,
             "confidenceInterval": [
-              46,
-              82
+              45,
+              81
             ],
-            "haulProbability": 21,
+            "haulProbability": 19,
             "blankProbability": 5,
-            "variance": 202.2
+            "variance": 200
           },
           "reconciliation": {
             "actualScore": 64,
             "netActualScore": 64,
             "insideConfidenceInterval": true,
-            "predictionError": 0.2,
+            "predictionError": 1.1,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -1.4
+            "alphaVsTemplate": -6.5
           }
         },
         "template_safe": {
@@ -10739,21 +10735,21 @@
               "played": true
             },
             {
-              "id": 249,
-              "name": "Barry",
-              "team": "EVE",
-              "position": "FWD",
-              "projectedXp": 6.2,
-              "actualPoints": 16,
+              "id": 300,
+              "name": "Walton",
+              "team": "IPS",
+              "position": "GKP",
+              "projectedXp": 6,
+              "actualPoints": 2,
               "played": true
             },
             {
-              "id": 366,
-              "name": "Wirtz",
-              "team": "LIV",
-              "position": "MID",
-              "projectedXp": 6.7,
-              "actualPoints": 13,
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 5.6,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -10775,12 +10771,12 @@
               "played": true
             },
             {
-              "id": 529,
-              "name": "Roefs",
-              "team": "SUN",
-              "position": "GKP",
-              "projectedXp": 6,
-              "actualPoints": 9,
+              "id": 427,
+              "name": "Mbeumo",
+              "team": "MUN",
+              "position": "MID",
+              "projectedXp": 6.5,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -10849,26 +10845,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 79.8,
-            "median": 80,
-            "p10": 60,
+            "meanXp": 79.3,
+            "median": 79,
+            "p10": 58,
             "p90": 100,
             "confidenceInterval": [
-              60,
+              58,
               100
             ],
-            "haulProbability": 63,
-            "blankProbability": 1,
-            "variance": 249
+            "haulProbability": 61,
+            "blankProbability": 0,
+            "variance": 261.5
           },
           "reconciliation": {
-            "actualScore": 85,
-            "netActualScore": 85,
-            "insideConfidenceInterval": true,
-            "predictionError": 5.2,
-            "haulAchieved": true,
+            "actualScore": 53,
+            "netActualScore": 53,
+            "insideConfidenceInterval": false,
+            "predictionError": -26.3,
+            "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 19.6
+            "alphaVsTemplate": -17.5
           }
         },
         "template_aggressive": {
@@ -11032,26 +11028,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 78.3,
-            "median": 77,
+            "meanXp": 77.8,
+            "median": 78,
             "p10": 58,
-            "p90": 98,
+            "p90": 97,
             "confidenceInterval": [
               58,
-              98
+              97
             ],
             "haulProbability": 59,
             "blankProbability": 0,
-            "variance": 236.9
+            "variance": 225
           },
           "reconciliation": {
             "actualScore": 66,
             "netActualScore": 66,
             "insideConfidenceInterval": true,
-            "predictionError": -12.3,
+            "predictionError": -11.8,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 0.6
+            "alphaVsTemplate": -4.5
           }
         },
         "template_value": {
@@ -11105,21 +11101,21 @@
               "played": true
             },
             {
-              "id": 249,
-              "name": "Barry",
-              "team": "EVE",
-              "position": "FWD",
-              "projectedXp": 6.2,
-              "actualPoints": 16,
+              "id": 300,
+              "name": "Walton",
+              "team": "IPS",
+              "position": "GKP",
+              "projectedXp": 6,
+              "actualPoints": 2,
               "played": true
             },
             {
-              "id": 366,
-              "name": "Wirtz",
-              "team": "LIV",
-              "position": "MID",
-              "projectedXp": 6.7,
-              "actualPoints": 13,
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 5.6,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -11141,12 +11137,12 @@
               "played": true
             },
             {
-              "id": 529,
-              "name": "Roefs",
-              "team": "SUN",
-              "position": "GKP",
-              "projectedXp": 6,
-              "actualPoints": 9,
+              "id": 427,
+              "name": "Mbeumo",
+              "team": "MUN",
+              "position": "MID",
+              "projectedXp": 6.5,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -11215,33 +11211,33 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 80.6,
-            "median": 81,
+            "meanXp": 79.5,
+            "median": 79,
             "p10": 60,
             "p90": 101,
             "confidenceInterval": [
               60,
               101
             ],
-            "haulProbability": 64,
+            "haulProbability": 61,
             "blankProbability": 0,
-            "variance": 254
+            "variance": 282.1
           },
           "reconciliation": {
-            "actualScore": 85,
-            "netActualScore": 85,
-            "insideConfidenceInterval": true,
-            "predictionError": 4.4,
-            "haulAchieved": true,
+            "actualScore": 53,
+            "netActualScore": 53,
+            "insideConfidenceInterval": false,
+            "predictionError": -26.5,
+            "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 19.6
+            "alphaVsTemplate": -17.5
           }
         }
       }
     },
     {
       "gameweek": 11,
-      "templateScore": 47.9,
+      "templateScore": 56.7,
       "averageScore": 35,
       "results": {
         "quant_safe": {
@@ -11405,26 +11401,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 88.6,
-            "median": 88,
-            "p10": 66,
+            "meanXp": 89.6,
+            "median": 89,
+            "p10": 67,
             "p90": 112,
             "confidenceInterval": [
-              66,
+              67,
               112
             ],
-            "haulProbability": 79,
+            "haulProbability": 81,
             "blankProbability": 0,
-            "variance": 334.2
+            "variance": 306.3
           },
           "reconciliation": {
             "actualScore": 63,
             "netActualScore": 63,
             "insideConfidenceInterval": false,
-            "predictionError": -25.6,
+            "predictionError": -26.6,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 15.1
+            "alphaVsTemplate": 6.3
           }
         },
         "quant_aggressive": {
@@ -11588,7 +11584,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 82.6,
+            "meanXp": 82.4,
             "median": 82,
             "p10": 63,
             "p90": 103,
@@ -11596,18 +11592,18 @@
               63,
               103
             ],
-            "haulProbability": 69,
+            "haulProbability": 68,
             "blankProbability": 0,
-            "variance": 254
+            "variance": 259
           },
           "reconciliation": {
             "actualScore": 66,
             "netActualScore": 66,
             "insideConfidenceInterval": true,
-            "predictionError": -16.6,
+            "predictionError": -16.4,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 18.1
+            "alphaVsTemplate": 9.3
           }
         },
         "quant_value": {
@@ -11726,12 +11722,12 @@
               "played": true
             },
             {
-              "id": 368,
-              "name": "Szoboszlai",
-              "team": "LIV",
+              "id": 45,
+              "name": "McGinn",
+              "team": "AVL",
               "position": "MID",
-              "projectedXp": 6.8,
-              "actualPoints": 9,
+              "projectedXp": 6.7,
+              "actualPoints": 1,
               "played": true
             },
             {
@@ -11744,12 +11740,12 @@
               "played": true
             },
             {
-              "id": 194,
-              "name": "Thomas-Asante",
-              "team": "COV",
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
               "position": "FWD",
-              "projectedXp": 5.6,
-              "actualPoints": 4,
+              "projectedXp": 4.5,
+              "actualPoints": 9,
               "played": true
             }
           ],
@@ -11771,26 +11767,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 76.6,
+            "meanXp": 76.3,
             "median": 76,
-            "p10": 56,
+            "p10": 57,
             "p90": 97,
             "confidenceInterval": [
-              56,
+              57,
               97
             ],
             "haulProbability": 55,
             "blankProbability": 1,
-            "variance": 254
+            "variance": 261.5
           },
           "reconciliation": {
             "actualScore": 43,
             "netActualScore": 43,
             "insideConfidenceInterval": false,
-            "predictionError": -33.6,
+            "predictionError": -33.3,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -4.9
+            "alphaVsTemplate": -13.7
           }
         },
         "template_safe": {
@@ -11798,15 +11794,6 @@
           "scenario": "template",
           "scenarioLabel": "Risky Template Shield",
           "startingXI": [
-            {
-              "id": 1,
-              "name": "Raya",
-              "team": "ARS",
-              "position": "GKP",
-              "projectedXp": 5.9,
-              "actualPoints": 1,
-              "played": true
-            },
             {
               "id": 31,
               "name": "Konsa",
@@ -11871,6 +11858,15 @@
               "played": true
             },
             {
+              "id": 300,
+              "name": "Walton",
+              "team": "IPS",
+              "position": "GKP",
+              "projectedXp": 6,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
               "id": 411,
               "name": "Haaland",
               "team": "MCI",
@@ -11880,11 +11876,11 @@
               "played": true
             },
             {
-              "id": 480,
-              "name": "Gibbs-White",
-              "team": "NFO",
+              "id": 426,
+              "name": "B.Fernandes",
+              "team": "MUN",
               "position": "MID",
-              "projectedXp": 6.3,
+              "projectedXp": 5.9,
               "actualPoints": 2,
               "played": true
             },
@@ -11900,12 +11896,12 @@
           ],
           "bench": [
             {
-              "id": 529,
-              "name": "Roefs",
-              "team": "SUN",
+              "id": 110,
+              "name": "Rushworth",
+              "team": "COV",
               "position": "GKP",
               "projectedXp": 6,
-              "actualPoints": 11,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -11918,21 +11914,21 @@
               "played": true
             },
             {
-              "id": 106,
-              "name": "Thiago",
-              "team": "BRE",
-              "position": "FWD",
-              "projectedXp": 5.8,
-              "actualPoints": 0,
-              "played": false
-            },
-            {
               "id": 427,
               "name": "Mbeumo",
               "team": "MUN",
               "position": "MID",
               "projectedXp": 5,
               "actualPoints": 1,
+              "played": true
+            },
+            {
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 4.5,
+              "actualPoints": 9,
               "played": true
             }
           ],
@@ -11954,26 +11950,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 85.7,
+            "meanXp": 84.5,
             "median": 85,
-            "p10": 64,
-            "p90": 108,
+            "p10": 63,
+            "p90": 106,
             "confidenceInterval": [
-              64,
-              108
+              63,
+              106
             ],
-            "haulProbability": 73,
+            "haulProbability": 71,
             "blankProbability": 0,
-            "variance": 303.5
+            "variance": 282.1
           },
           "reconciliation": {
-            "actualScore": 45,
-            "netActualScore": 45,
+            "actualScore": 47,
+            "netActualScore": 47,
             "insideConfidenceInterval": false,
-            "predictionError": -40.7,
+            "predictionError": -37.5,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -2.9
+            "alphaVsTemplate": -9.7
           }
         },
         "template_aggressive": {
@@ -12137,26 +12133,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 84.6,
-            "median": 84,
+            "meanXp": 84.7,
+            "median": 83,
             "p10": 64,
-            "p90": 108,
+            "p90": 107,
             "confidenceInterval": [
               64,
-              108
+              107
             ],
-            "haulProbability": 72,
+            "haulProbability": 70,
             "blankProbability": 0,
-            "variance": 334.2
+            "variance": 303.5
           },
           "reconciliation": {
             "actualScore": 51,
             "netActualScore": 51,
             "insideConfidenceInterval": false,
-            "predictionError": -33.6,
+            "predictionError": -33.7,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 3.1
+            "alphaVsTemplate": -5.7
           }
         },
         "template_value": {
@@ -12228,6 +12224,15 @@
               "played": true
             },
             {
+              "id": 300,
+              "name": "Walton",
+              "team": "IPS",
+              "position": "GKP",
+              "projectedXp": 6,
+              "actualPoints": 3,
+              "played": true
+            },
+            {
               "id": 411,
               "name": "Haaland",
               "team": "MCI",
@@ -12253,15 +12258,6 @@
               "projectedXp": 8.3,
               "actualPoints": 11,
               "played": true
-            },
-            {
-              "id": 529,
-              "name": "Roefs",
-              "team": "SUN",
-              "position": "GKP",
-              "projectedXp": 6,
-              "actualPoints": 11,
-              "played": true
             }
           ],
           "bench": [
@@ -12284,21 +12280,21 @@
               "played": true
             },
             {
-              "id": 106,
-              "name": "Thiago",
-              "team": "BRE",
-              "position": "FWD",
-              "projectedXp": 5.8,
-              "actualPoints": 0,
-              "played": false
+              "id": 427,
+              "name": "Mbeumo",
+              "team": "MUN",
+              "position": "MID",
+              "projectedXp": 5,
+              "actualPoints": 1,
+              "played": true
             },
             {
-              "id": 542,
-              "name": "E.Le Fée",
-              "team": "SUN",
-              "position": "MID",
-              "projectedXp": 5.5,
-              "actualPoints": 3,
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 4.5,
+              "actualPoints": 9,
               "played": true
             }
           ],
@@ -12320,33 +12316,33 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 84.9,
-            "median": 84,
+            "meanXp": 85.3,
+            "median": 85,
             "p10": 63,
-            "p90": 107,
+            "p90": 109,
             "confidenceInterval": [
               63,
-              107
+              109
             ],
-            "haulProbability": 74,
-            "blankProbability": 0,
-            "variance": 298.1
+            "haulProbability": 72,
+            "blankProbability": 1,
+            "variance": 342.8
           },
           "reconciliation": {
-            "actualScore": 55,
-            "netActualScore": 55,
+            "actualScore": 47,
+            "netActualScore": 47,
             "insideConfidenceInterval": false,
-            "predictionError": -29.9,
+            "predictionError": -38.3,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 7.1
+            "alphaVsTemplate": -9.7
           }
         }
       }
     },
     {
       "gameweek": 12,
-      "templateScore": 59.6,
+      "templateScore": 62.6,
       "averageScore": 46,
       "results": {
         "quant_safe": {
@@ -12373,15 +12369,6 @@
               "played": true
             },
             {
-              "id": 166,
-              "name": "N.Jackson",
-              "team": "AVL",
-              "position": "FWD",
-              "projectedXp": 6.1,
-              "actualPoints": 2,
-              "played": true
-            },
-            {
               "id": 114,
               "name": "Boscagli",
               "team": "BHA",
@@ -12391,12 +12378,21 @@
               "played": true
             },
             {
-              "id": 423,
-              "name": "Shaw",
-              "team": "MUN",
+              "id": 330,
+              "name": "Bogle",
+              "team": "LEE",
               "position": "DEF",
-              "projectedXp": 5.6,
-              "actualPoints": 0,
+              "projectedXp": 7.6,
+              "actualPoints": 5,
+              "played": true
+            },
+            {
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 6.4,
+              "actualPoints": 7,
               "played": true
             },
             {
@@ -12418,21 +12414,21 @@
               "played": true
             },
             {
+              "id": 467,
+              "name": "Sels",
+              "team": "NFO",
+              "position": "GKP",
+              "projectedXp": 6,
+              "actualPoints": 1,
+              "played": true
+            },
+            {
               "id": 480,
               "name": "Gibbs-White",
               "team": "NFO",
               "position": "MID",
               "projectedXp": 6.7,
               "actualPoints": 13,
-              "played": true
-            },
-            {
-              "id": 529,
-              "name": "Roefs",
-              "team": "SUN",
-              "position": "GKP",
-              "projectedXp": 6,
-              "actualPoints": 1,
               "played": true
             },
             {
@@ -12456,12 +12452,12 @@
           ],
           "bench": [
             {
-              "id": 467,
-              "name": "Sels",
-              "team": "NFO",
+              "id": 110,
+              "name": "Rushworth",
+              "team": "COV",
               "position": "GKP",
-              "projectedXp": 6,
-              "actualPoints": 1,
+              "projectedXp": 4.8,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -12510,26 +12506,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 79.6,
-            "median": 80,
-            "p10": 60,
-            "p90": 100,
+            "meanXp": 82.2,
+            "median": 81,
+            "p10": 62,
+            "p90": 104,
             "confidenceInterval": [
-              60,
-              100
+              62,
+              104
             ],
-            "haulProbability": 62,
+            "haulProbability": 68,
             "blankProbability": 0,
-            "variance": 254
+            "variance": 290.1
           },
           "reconciliation": {
-            "actualScore": 31,
-            "netActualScore": 31,
+            "actualScore": 41,
+            "netActualScore": 41,
             "insideConfidenceInterval": false,
-            "predictionError": -48.6,
+            "predictionError": -41.2,
             "haulAchieved": false,
-            "blankOccurred": true,
-            "alphaVsTemplate": -28.6
+            "blankOccurred": false,
+            "alphaVsTemplate": -21.6
           }
         },
         "quant_aggressive": {
@@ -12537,15 +12533,6 @@
           "scenario": "quant",
           "scenarioLabel": "Quant Optimal",
           "startingXI": [
-            {
-              "id": 26,
-              "name": "Havertz",
-              "team": "ARS",
-              "position": "FWD",
-              "projectedXp": 3.8,
-              "actualPoints": 8,
-              "played": true
-            },
             {
               "id": 34,
               "name": "Pau",
@@ -12626,6 +12613,15 @@
               "position": "MID",
               "projectedXp": 6.7,
               "actualPoints": 13,
+              "played": true
+            },
+            {
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 6.4,
+              "actualPoints": 7,
               "played": true,
               "subbedIn": true
             },
@@ -12687,9 +12683,9 @@
             "isVcPromoted": false
           },
           "viceCaptain": {
-            "id": 379,
-            "name": "Isak",
-            "actualPoints": 2
+            "id": 480,
+            "name": "Gibbs-White",
+            "actualPoints": 13
           },
           "transfers": {
             "in": [],
@@ -12697,26 +12693,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 76.9,
-            "median": 76,
-            "p10": 57,
-            "p90": 98,
+            "meanXp": 80.6,
+            "median": 80,
+            "p10": 60,
+            "p90": 101,
             "confidenceInterval": [
-              57,
-              98
+              60,
+              101
             ],
-            "haulProbability": 55,
+            "haulProbability": 64,
             "blankProbability": 1,
-            "variance": 271.7
+            "variance": 254
           },
           "reconciliation": {
-            "actualScore": 58,
-            "netActualScore": 58,
-            "insideConfidenceInterval": true,
-            "predictionError": -18.9,
+            "actualScore": 57,
+            "netActualScore": 57,
+            "insideConfidenceInterval": false,
+            "predictionError": -23.6,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -1.6
+            "alphaVsTemplate": -5.6
           }
         },
         "quant_value": {
@@ -12783,7 +12779,7 @@
               "name": "Calvert-Lewin",
               "team": "LEE",
               "position": "FWD",
-              "projectedXp": 6.3,
+              "projectedXp": 6.4,
               "actualPoints": 7,
               "played": true
             },
@@ -12880,26 +12876,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 65.5,
+            "meanXp": 65.1,
             "median": 65,
-            "p10": 49,
-            "p90": 83,
+            "p10": 50,
+            "p90": 80,
             "confidenceInterval": [
-              49,
-              83
+              50,
+              80
             ],
-            "haulProbability": 25,
-            "blankProbability": 2,
-            "variance": 186.9
+            "haulProbability": 21,
+            "blankProbability": 3,
+            "variance": 135.5
           },
           "reconciliation": {
             "actualScore": 66,
             "netActualScore": 66,
             "insideConfidenceInterval": true,
-            "predictionError": 0.5,
+            "predictionError": 0.9,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 6.4
+            "alphaVsTemplate": 3.4
           }
         },
         "template_safe": {
@@ -12957,7 +12953,7 @@
               "name": "Calvert-Lewin",
               "team": "LEE",
               "position": "FWD",
-              "projectedXp": 6.3,
+              "projectedXp": 6.4,
               "actualPoints": 7,
               "played": true
             },
@@ -13064,16 +13060,16 @@
           },
           "monteCarlo": {
             "meanXp": 73.3,
-            "median": 73,
-            "p10": 55,
-            "p90": 91,
+            "median": 72,
+            "p10": 56,
+            "p90": 92,
             "confidenceInterval": [
-              55,
-              91
+              56,
+              92
             ],
             "haulProbability": 45,
             "blankProbability": 1,
-            "variance": 191.2
+            "variance": 213.4
           },
           "reconciliation": {
             "actualScore": 62,
@@ -13082,7 +13078,7 @@
             "predictionError": -11.3,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 2.4
+            "alphaVsTemplate": -0.6
           }
         },
         "template_aggressive": {
@@ -13136,12 +13132,12 @@
               "played": true
             },
             {
-              "id": 366,
-              "name": "Wirtz",
+              "id": 368,
+              "name": "Szoboszlai",
               "team": "LIV",
               "position": "MID",
-              "projectedXp": 5.7,
-              "actualPoints": 7,
+              "projectedXp": 5.4,
+              "actualPoints": 10,
               "played": true
             },
             {
@@ -13210,6 +13206,15 @@
               "played": true
             },
             {
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 6.4,
+              "actualPoints": 7,
+              "played": true
+            },
+            {
               "id": 106,
               "name": "Thiago",
               "team": "BRE",
@@ -13217,15 +13222,6 @@
               "projectedXp": 5.5,
               "actualPoints": 0,
               "played": false
-            },
-            {
-              "id": 138,
-              "name": "Kostoulas",
-              "team": "BHA",
-              "position": "FWD",
-              "projectedXp": 4.3,
-              "actualPoints": 0,
-              "played": true
             }
           ],
           "captain": {
@@ -13246,25 +13242,25 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 74.4,
+            "meanXp": 74.3,
             "median": 74,
             "p10": 55,
-            "p90": 94,
+            "p90": 93,
             "confidenceInterval": [
               55,
-              94
+              93
             ],
-            "haulProbability": 49,
+            "haulProbability": 48,
             "blankProbability": 1,
-            "variance": 234.5
+            "variance": 213.4
           },
           "reconciliation": {
-            "actualScore": 39,
-            "netActualScore": 39,
+            "actualScore": 42,
+            "netActualScore": 42,
             "insideConfidenceInterval": false,
-            "predictionError": -35.4,
+            "predictionError": -32.3,
             "haulAchieved": false,
-            "blankOccurred": true,
+            "blankOccurred": false,
             "alphaVsTemplate": -20.6
           }
         },
@@ -13323,7 +13319,7 @@
               "name": "Calvert-Lewin",
               "team": "LEE",
               "position": "FWD",
-              "projectedXp": 6.3,
+              "projectedXp": 6.4,
               "actualPoints": 7,
               "played": true
             },
@@ -13429,26 +13425,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 73.7,
+            "meanXp": 73.6,
             "median": 73,
             "p10": 56,
-            "p90": 92,
+            "p90": 91,
             "confidenceInterval": [
               56,
-              92
+              91
             ],
-            "haulProbability": 47,
-            "blankProbability": 0,
-            "variance": 204.4
+            "haulProbability": 46,
+            "blankProbability": 1,
+            "variance": 184.8
           },
           "reconciliation": {
             "actualScore": 62,
             "netActualScore": 62,
             "insideConfidenceInterval": true,
-            "predictionError": -11.7,
+            "predictionError": -11.6,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 2.4
+            "alphaVsTemplate": -0.6
           }
         }
       }
@@ -13621,23 +13617,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 80,
+            "meanXp": 80.3,
             "median": 80,
-            "p10": 58,
-            "p90": 102,
+            "p10": 61,
+            "p90": 101,
             "confidenceInterval": [
-              58,
-              102
+              61,
+              101
             ],
-            "haulProbability": 62,
-            "blankProbability": 1,
-            "variance": 295.4
+            "haulProbability": 63,
+            "blankProbability": 0,
+            "variance": 261.5
           },
           "reconciliation": {
             "actualScore": 73,
             "netActualScore": 73,
             "insideConfidenceInterval": true,
-            "predictionError": -7,
+            "predictionError": -7.3,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 18.4
@@ -13810,7 +13806,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 71.9,
+            "meanXp": 71.6,
             "median": 71,
             "p10": 54,
             "p90": 90,
@@ -13818,15 +13814,15 @@
               54,
               90
             ],
-            "haulProbability": 43,
+            "haulProbability": 40,
             "blankProbability": 1,
-            "variance": 200
+            "variance": 206.6
           },
           "reconciliation": {
             "actualScore": 64,
             "netActualScore": 64,
             "insideConfidenceInterval": true,
-            "predictionError": -7.9,
+            "predictionError": -7.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 9.4
@@ -13993,23 +13989,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 71,
-            "median": 71,
-            "p10": 52,
-            "p90": 90,
+            "meanXp": 70.1,
+            "median": 70,
+            "p10": 50,
+            "p90": 89,
             "confidenceInterval": [
-              52,
-              90
+              50,
+              89
             ],
-            "haulProbability": 41,
-            "blankProbability": 2,
-            "variance": 220.3
+            "haulProbability": 38,
+            "blankProbability": 1,
+            "variance": 218
           },
           "reconciliation": {
             "actualScore": 50,
             "netActualScore": 50,
-            "insideConfidenceInterval": false,
-            "predictionError": -21,
+            "insideConfidenceInterval": true,
+            "predictionError": -20.1,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -4.6
@@ -14180,20 +14176,20 @@
           "monteCarlo": {
             "meanXp": 78.1,
             "median": 78,
-            "p10": 59,
-            "p90": 98,
+            "p10": 58,
+            "p90": 100,
             "confidenceInterval": [
-              59,
-              98
+              58,
+              100
             ],
             "haulProbability": 59,
-            "blankProbability": 0,
-            "variance": 241.7
+            "blankProbability": 1,
+            "variance": 292.7
           },
           "reconciliation": {
             "actualScore": 58,
             "netActualScore": 58,
-            "insideConfidenceInterval": false,
+            "insideConfidenceInterval": true,
             "predictionError": -20.1,
             "haulAchieved": false,
             "blankOccurred": false,
@@ -14365,23 +14361,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 79.2,
+            "meanXp": 78.9,
             "median": 79,
-            "p10": 60,
-            "p90": 100,
+            "p10": 59,
+            "p90": 99,
             "confidenceInterval": [
-              60,
-              100
+              59,
+              99
             ],
-            "haulProbability": 62,
-            "blankProbability": 1,
-            "variance": 264.1
+            "haulProbability": 59,
+            "blankProbability": 0,
+            "variance": 246.6
           },
           "reconciliation": {
             "actualScore": 60,
             "netActualScore": 60,
             "insideConfidenceInterval": true,
-            "predictionError": -19.2,
+            "predictionError": -18.9,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 5.4
@@ -14552,23 +14548,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 79.9,
+            "meanXp": 79.3,
             "median": 79,
             "p10": 60,
-            "p90": 102,
+            "p90": 99,
             "confidenceInterval": [
               60,
-              102
+              99
             ],
-            "haulProbability": 61,
+            "haulProbability": 62,
             "blankProbability": 0,
-            "variance": 298.1
+            "variance": 236.9
           },
           "reconciliation": {
             "actualScore": 66,
             "netActualScore": 66,
             "insideConfidenceInterval": true,
-            "predictionError": -13.9,
+            "predictionError": -13.3,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 11.4
@@ -14578,7 +14574,7 @@
     },
     {
       "gameweek": 14,
-      "templateScore": 60.5,
+      "templateScore": 56.3,
       "averageScore": 48,
       "results": {
         "quant_safe": {
@@ -14746,26 +14742,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 80.5,
+            "meanXp": 80,
             "median": 79,
             "p10": 60,
-            "p90": 103,
+            "p90": 101,
             "confidenceInterval": [
               60,
-              103
+              101
             ],
             "haulProbability": 63,
             "blankProbability": 0,
-            "variance": 309
+            "variance": 269.2
           },
           "reconciliation": {
             "actualScore": 77,
             "netActualScore": 77,
             "insideConfidenceInterval": true,
-            "predictionError": -3.5,
+            "predictionError": -3,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 16.5
+            "alphaVsTemplate": 20.7
           }
         },
         "quant_aggressive": {
@@ -14933,26 +14929,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 80.8,
-            "median": 81,
-            "p10": 61,
-            "p90": 101,
+            "meanXp": 79.7,
+            "median": 79,
+            "p10": 59,
+            "p90": 102,
             "confidenceInterval": [
-              61,
-              101
+              59,
+              102
             ],
-            "haulProbability": 65,
+            "haulProbability": 61,
             "blankProbability": 0,
-            "variance": 249
+            "variance": 303.5
           },
           "reconciliation": {
             "actualScore": 80,
             "netActualScore": 80,
             "insideConfidenceInterval": true,
-            "predictionError": -0.8,
+            "predictionError": 0.3,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 19.5
+            "alphaVsTemplate": 23.7
           }
         },
         "quant_value": {
@@ -15019,7 +15015,7 @@
               "name": "Calvert-Lewin",
               "team": "LEE",
               "position": "FWD",
-              "projectedXp": 2.7,
+              "projectedXp": 2.8,
               "actualPoints": 13,
               "played": true
             },
@@ -15116,26 +15112,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 63,
-            "median": 63,
-            "p10": 46,
-            "p90": 80,
+            "meanXp": 64.1,
+            "median": 64,
+            "p10": 48,
+            "p90": 81,
             "confidenceInterval": [
-              46,
-              80
+              48,
+              81
             ],
-            "haulProbability": 19,
-            "blankProbability": 4,
-            "variance": 176.4
+            "haulProbability": 21,
+            "blankProbability": 3,
+            "variance": 174.3
           },
           "reconciliation": {
             "actualScore": 62,
             "netActualScore": 62,
             "insideConfidenceInterval": true,
-            "predictionError": -1,
+            "predictionError": -2.1,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 1.5
+            "alphaVsTemplate": 5.7
           }
         },
         "template_safe": {
@@ -15301,26 +15297,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 71.8,
+            "meanXp": 71.3,
             "median": 71,
-            "p10": 53,
+            "p10": 54,
             "p90": 91,
             "confidenceInterval": [
-              53,
+              54,
               91
             ],
             "haulProbability": 40,
             "blankProbability": 1,
-            "variance": 225
+            "variance": 236.9
           },
           "reconciliation": {
             "actualScore": 51,
             "netActualScore": 51,
             "insideConfidenceInterval": false,
-            "predictionError": -20.8,
+            "predictionError": -20.3,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -9.5
+            "alphaVsTemplate": -5.3
           }
         },
         "template_aggressive": {
@@ -15488,26 +15484,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 74.1,
-            "median": 73,
-            "p10": 55,
+            "meanXp": 73.8,
+            "median": 74,
+            "p10": 54,
             "p90": 94,
             "confidenceInterval": [
-              55,
+              54,
               94
             ],
             "haulProbability": 48,
             "blankProbability": 1,
-            "variance": 241.7
+            "variance": 249
           },
           "reconciliation": {
             "actualScore": 82,
             "netActualScore": 82,
             "insideConfidenceInterval": true,
-            "predictionError": 7.9,
+            "predictionError": 8.2,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 21.5
+            "alphaVsTemplate": 25.7
           }
         },
         "template_value": {
@@ -15675,26 +15671,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 70,
+            "meanXp": 69.7,
             "median": 70,
             "p10": 53,
-            "p90": 88,
+            "p90": 87,
             "confidenceInterval": [
               53,
-              88
+              87
             ],
-            "haulProbability": 36,
+            "haulProbability": 34,
             "blankProbability": 1,
-            "variance": 197.8
+            "variance": 182.7
           },
           "reconciliation": {
             "actualScore": 51,
             "netActualScore": 51,
             "insideConfidenceInterval": false,
-            "predictionError": -19,
+            "predictionError": -18.7,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -9.5
+            "alphaVsTemplate": -5.3
           }
         }
       }
@@ -15865,23 +15861,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 83.8,
+            "meanXp": 83.6,
             "median": 83,
-            "p10": 64,
-            "p90": 106,
+            "p10": 62,
+            "p90": 105,
             "confidenceInterval": [
-              64,
-              106
+              62,
+              105
             ],
-            "haulProbability": 70,
+            "haulProbability": 71,
             "blankProbability": 0,
-            "variance": 300.8
+            "variance": 279.5
           },
           "reconciliation": {
             "actualScore": 60,
             "netActualScore": 60,
             "insideConfidenceInterval": false,
-            "predictionError": -23.8,
+            "predictionError": -23.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 0.5
@@ -16050,23 +16046,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.5,
+            "meanXp": 81.4,
             "median": 81,
             "p10": 61,
-            "p90": 104,
+            "p90": 103,
             "confidenceInterval": [
               61,
-              104
+              103
             ],
-            "haulProbability": 67,
+            "haulProbability": 65,
             "blankProbability": 0,
-            "variance": 309
+            "variance": 284.8
           },
           "reconciliation": {
             "actualScore": 51,
             "netActualScore": 51,
             "insideConfidenceInterval": false,
-            "predictionError": -30.5,
+            "predictionError": -30.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -8.5
@@ -16233,23 +16229,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 57.2,
-            "median": 57,
-            "p10": 40,
+            "meanXp": 56.9,
+            "median": 56,
+            "p10": 39,
             "p90": 75,
             "confidenceInterval": [
-              40,
+              39,
               75
             ],
-            "haulProbability": 11,
-            "blankProbability": 11,
-            "variance": 193.4
+            "haulProbability": 10,
+            "blankProbability": 12,
+            "variance": 200
           },
           "reconciliation": {
             "actualScore": 72,
             "netActualScore": 72,
             "insideConfidenceInterval": true,
-            "predictionError": 14.8,
+            "predictionError": 15.1,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": 12.5
@@ -16420,23 +16416,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.6,
+            "meanXp": 81,
             "median": 81,
-            "p10": 61,
-            "p90": 104,
+            "p10": 60,
+            "p90": 103,
             "confidenceInterval": [
-              61,
-              104
+              60,
+              103
             ],
-            "haulProbability": 66,
+            "haulProbability": 63,
             "blankProbability": 0,
-            "variance": 306.3
+            "variance": 295.4
           },
           "reconciliation": {
             "actualScore": 75,
             "netActualScore": 75,
             "insideConfidenceInterval": true,
-            "predictionError": -6.6,
+            "predictionError": -6,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 15.5
@@ -16607,23 +16603,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.3,
+            "meanXp": 81.6,
             "median": 81,
-            "p10": 62,
+            "p10": 60,
             "p90": 103,
             "confidenceInterval": [
-              62,
+              60,
               103
             ],
             "haulProbability": 66,
             "blankProbability": 0,
-            "variance": 287.4
+            "variance": 279.5
           },
           "reconciliation": {
             "actualScore": 54,
             "netActualScore": 54,
             "insideConfidenceInterval": false,
-            "predictionError": -27.3,
+            "predictionError": -27.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -5.5
@@ -16797,14 +16793,14 @@
             "meanXp": 81.1,
             "median": 81,
             "p10": 61,
-            "p90": 103,
+            "p90": 101,
             "confidenceInterval": [
               61,
-              103
+              101
             ],
-            "haulProbability": 64,
+            "haulProbability": 65,
             "blankProbability": 0,
-            "variance": 292.7
+            "variance": 241.7
           },
           "reconciliation": {
             "actualScore": 50,
@@ -16986,23 +16982,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 87,
-            "median": 86,
-            "p10": 67,
-            "p90": 108,
+            "meanXp": 87.8,
+            "median": 87,
+            "p10": 68,
+            "p90": 109,
             "confidenceInterval": [
-              67,
-              108
+              68,
+              109
             ],
-            "haulProbability": 79,
+            "haulProbability": 80,
             "blankProbability": 0,
-            "variance": 269.2
+            "variance": 274.3
           },
           "reconciliation": {
             "actualScore": 77,
             "netActualScore": 77,
             "insideConfidenceInterval": true,
-            "predictionError": -10,
+            "predictionError": -10.8,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -11.4
@@ -17171,23 +17167,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.1,
-            "median": 81,
+            "meanXp": 80.6,
+            "median": 80,
             "p10": 62,
-            "p90": 101,
+            "p90": 100,
             "confidenceInterval": [
               62,
-              101
+              100
             ],
-            "haulProbability": 65,
+            "haulProbability": 66,
             "blankProbability": 0,
-            "variance": 241.7
+            "variance": 229.7
           },
           "reconciliation": {
             "actualScore": 53,
             "netActualScore": 53,
             "insideConfidenceInterval": false,
-            "predictionError": -28.1,
+            "predictionError": -27.6,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -35.4
@@ -17266,7 +17262,7 @@
               "name": "Calvert-Lewin",
               "team": "LEE",
               "position": "FWD",
-              "projectedXp": 6,
+              "projectedXp": 6.1,
               "actualPoints": 11,
               "played": true
             },
@@ -17354,23 +17350,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 69.6,
-            "median": 70,
-            "p10": 50,
-            "p90": 89,
+            "meanXp": 68.7,
+            "median": 68,
+            "p10": 49,
+            "p90": 88,
             "confidenceInterval": [
-              50,
-              89
+              49,
+              88
             ],
-            "haulProbability": 37,
+            "haulProbability": 33,
             "blankProbability": 2,
-            "variance": 229.7
+            "variance": 227.3
           },
           "reconciliation": {
             "actualScore": 102,
             "netActualScore": 102,
             "insideConfidenceInterval": false,
-            "predictionError": 32.4,
+            "predictionError": 33.3,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 13.6
@@ -17440,7 +17436,7 @@
               "name": "Calvert-Lewin",
               "team": "LEE",
               "position": "FWD",
-              "projectedXp": 6,
+              "projectedXp": 6.1,
               "actualPoints": 11,
               "played": true
             },
@@ -17537,23 +17533,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 85.6,
-            "median": 85,
-            "p10": 64,
-            "p90": 108,
+            "meanXp": 86.2,
+            "median": 86,
+            "p10": 66,
+            "p90": 106,
             "confidenceInterval": [
-              64,
-              108
+              66,
+              106
             ],
-            "haulProbability": 75,
+            "haulProbability": 76,
             "blankProbability": 0,
-            "variance": 306.3
+            "variance": 239.3
           },
           "reconciliation": {
             "actualScore": 90,
             "netActualScore": 90,
             "insideConfidenceInterval": true,
-            "predictionError": 4.4,
+            "predictionError": 3.8,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 1.6
@@ -17722,23 +17718,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 85.8,
+            "meanXp": 86.5,
             "median": 86,
-            "p10": 64,
-            "p90": 107,
+            "p10": 65,
+            "p90": 108,
             "confidenceInterval": [
-              64,
-              107
+              65,
+              108
             ],
             "haulProbability": 75,
             "blankProbability": 0,
-            "variance": 274.3
+            "variance": 282.1
           },
           "reconciliation": {
             "actualScore": 76,
             "netActualScore": 76,
             "insideConfidenceInterval": true,
-            "predictionError": -9.8,
+            "predictionError": -10.5,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": -12.4
@@ -17808,7 +17804,7 @@
               "name": "Calvert-Lewin",
               "team": "LEE",
               "position": "FWD",
-              "projectedXp": 6,
+              "projectedXp": 6.1,
               "actualPoints": 11,
               "played": true
             },
@@ -17905,23 +17901,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 85.3,
+            "meanXp": 84.8,
             "median": 85,
-            "p10": 65,
-            "p90": 107,
+            "p10": 63,
+            "p90": 106,
             "confidenceInterval": [
-              65,
-              107
+              63,
+              106
             ],
-            "haulProbability": 75,
+            "haulProbability": 71,
             "blankProbability": 0,
-            "variance": 287.4
+            "variance": 274.3
           },
           "reconciliation": {
             "actualScore": 90,
             "netActualScore": 90,
             "insideConfidenceInterval": true,
-            "predictionError": 4.7,
+            "predictionError": 5.2,
             "haulAchieved": true,
             "blankOccurred": false,
             "alphaVsTemplate": 1.6
@@ -18074,7 +18070,7 @@
               "name": "Calvert-Lewin",
               "team": "LEE",
               "position": "FWD",
-              "projectedXp": 5.4,
+              "projectedXp": 5.6,
               "actualPoints": 2,
               "played": true
             }
@@ -18097,23 +18093,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 82.7,
-            "median": 83,
+            "meanXp": 82.4,
+            "median": 82,
             "p10": 62,
-            "p90": 102,
+            "p90": 103,
             "confidenceInterval": [
               62,
-              102
+              103
             ],
-            "haulProbability": 70,
+            "haulProbability": 67,
             "blankProbability": 0,
-            "variance": 227.3
+            "variance": 259
           },
           "reconciliation": {
             "actualScore": 61,
             "netActualScore": 61,
             "insideConfidenceInterval": false,
-            "predictionError": -21.7,
+            "predictionError": -21.4,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -5.4
@@ -18189,15 +18185,6 @@
               "played": true
             },
             {
-              "id": 379,
-              "name": "Isak",
-              "team": "LIV",
-              "position": "FWD",
-              "projectedXp": 4.8,
-              "actualPoints": 2,
-              "played": true
-            },
-            {
               "id": 391,
               "name": "Gvardiol",
               "team": "MCI",
@@ -18213,6 +18200,15 @@
               "position": "MID",
               "projectedXp": 7.4,
               "actualPoints": 3,
+              "played": true
+            },
+            {
+              "id": 480,
+              "name": "Gibbs-White",
+              "team": "NFO",
+              "position": "MID",
+              "projectedXp": 6,
+              "actualPoints": 2,
               "played": true
             },
             {
@@ -18255,12 +18251,12 @@
               "played": true
             },
             {
-              "id": 124,
-              "name": "Groß",
-              "team": "BHA",
-              "position": "MID",
-              "projectedXp": 6.9,
-              "actualPoints": 3,
+              "id": 346,
+              "name": "Calvert-Lewin",
+              "team": "LEE",
+              "position": "FWD",
+              "projectedXp": 5.6,
+              "actualPoints": 2,
               "played": true
             }
           ],
@@ -18272,8 +18268,8 @@
             "isVcPromoted": false
           },
           "viceCaptain": {
-            "id": 106,
-            "name": "Thiago",
+            "id": 480,
+            "name": "Gibbs-White",
             "actualPoints": 2
           },
           "transfers": {
@@ -18282,23 +18278,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 75.6,
-            "median": 75,
-            "p10": 56,
-            "p90": 95,
+            "meanXp": 77.1,
+            "median": 77,
+            "p10": 57,
+            "p90": 96,
             "confidenceInterval": [
-              56,
-              95
+              57,
+              96
             ],
-            "haulProbability": 51,
-            "blankProbability": 1,
-            "variance": 229.7
+            "haulProbability": 56,
+            "blankProbability": 0,
+            "variance": 218
           },
           "reconciliation": {
             "actualScore": 41,
             "netActualScore": 41,
             "insideConfidenceInterval": false,
-            "predictionError": -34.6,
+            "predictionError": -36.1,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -25.4
@@ -18369,7 +18365,7 @@
               "name": "Calvert-Lewin",
               "team": "LEE",
               "position": "FWD",
-              "projectedXp": 5.4,
+              "projectedXp": 5.6,
               "actualPoints": 2,
               "played": true
             },
@@ -18467,23 +18463,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 79.7,
-            "median": 79,
-            "p10": 60,
-            "p90": 100,
+            "meanXp": 81.2,
+            "median": 81,
+            "p10": 61,
+            "p90": 103,
             "confidenceInterval": [
-              60,
-              100
+              61,
+              103
             ],
-            "haulProbability": 63,
-            "blankProbability": 1,
-            "variance": 251.5
+            "haulProbability": 65,
+            "blankProbability": 0,
+            "variance": 290.1
           },
           "reconciliation": {
             "actualScore": 61,
             "netActualScore": 61,
             "insideConfidenceInterval": true,
-            "predictionError": -18.7,
+            "predictionError": -20.2,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -5.4
@@ -18563,7 +18559,7 @@
               "name": "Calvert-Lewin",
               "team": "LEE",
               "position": "FWD",
-              "projectedXp": 5.4,
+              "projectedXp": 5.6,
               "actualPoints": 2,
               "played": true
             },
@@ -18652,23 +18648,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.3,
+            "meanXp": 82.2,
             "median": 81,
-            "p10": 59,
-            "p90": 103,
+            "p10": 63,
+            "p90": 104,
             "confidenceInterval": [
-              59,
-              103
+              63,
+              104
             ],
-            "haulProbability": 64,
+            "haulProbability": 67,
             "blankProbability": 0,
-            "variance": 287.4
+            "variance": 290.1
           },
           "reconciliation": {
             "actualScore": 60,
             "netActualScore": 60,
-            "insideConfidenceInterval": true,
-            "predictionError": -21.3,
+            "insideConfidenceInterval": false,
+            "predictionError": -22.2,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -6.4
@@ -18814,7 +18810,7 @@
               "name": "Calvert-Lewin",
               "team": "LEE",
               "position": "FWD",
-              "projectedXp": 5.4,
+              "projectedXp": 5.6,
               "actualPoints": 2,
               "played": true
             }
@@ -18837,23 +18833,23 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.7,
-            "median": 82,
+            "meanXp": 81.5,
+            "median": 81,
             "p10": 62,
-            "p90": 102,
+            "p90": 101,
             "confidenceInterval": [
               62,
-              102
+              101
             ],
-            "haulProbability": 66,
+            "haulProbability": 67,
             "blankProbability": 0,
-            "variance": 251.5
+            "variance": 232.1
           },
           "reconciliation": {
             "actualScore": 60,
             "netActualScore": 60,
             "insideConfidenceInterval": false,
-            "predictionError": -21.7,
+            "predictionError": -21.5,
             "haulAchieved": false,
             "blankOccurred": false,
             "alphaVsTemplate": -6.4
@@ -18933,7 +18929,7 @@
               "name": "Calvert-Lewin",
               "team": "LEE",
               "position": "FWD",
-              "projectedXp": 5.4,
+              "projectedXp": 5.6,
               "actualPoints": 2,
               "played": true
             },
@@ -19025,14 +19021,14 @@
             "meanXp": 82.5,
             "median": 82,
             "p10": 62,
-            "p90": 103,
+            "p90": 104,
             "confidenceInterval": [
               62,
-              103
+              104
             ],
-            "haulProbability": 68,
+            "haulProbability": 67,
             "blankProbability": 0,
-            "variance": 256.5
+            "variance": 282.1
           },
           "reconciliation": {
             "actualScore": 56,
@@ -19048,7 +19044,7 @@
     },
     {
       "gameweek": 18,
-      "templateScore": 70.1,
+      "templateScore": 85.2,
       "averageScore": 56,
       "results": {
         "quant_safe": {
@@ -19191,7 +19187,7 @@
               "name": "Barry",
               "team": "EVE",
               "position": "FWD",
-              "projectedXp": 4.4,
+              "projectedXp": 4.3,
               "actualPoints": 1,
               "played": true
             }
@@ -19214,26 +19210,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 82.2,
+            "meanXp": 81.9,
             "median": 81,
             "p10": 61,
-            "p90": 104,
+            "p90": 105,
             "confidenceInterval": [
               61,
-              104
+              105
             ],
-            "haulProbability": 67,
+            "haulProbability": 66,
             "blankProbability": 0,
-            "variance": 290.1
+            "variance": 325.7
           },
           "reconciliation": {
             "actualScore": 83,
             "netActualScore": 83,
             "insideConfidenceInterval": true,
-            "predictionError": 0.8,
+            "predictionError": 1.1,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 12.9
+            "alphaVsTemplate": -2.2
           }
         },
         "quant_aggressive": {
@@ -19399,26 +19395,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 78.3,
+            "meanXp": 78.5,
             "median": 78,
-            "p10": 57,
-            "p90": 100,
+            "p10": 59,
+            "p90": 99,
             "confidenceInterval": [
-              57,
-              100
+              59,
+              99
             ],
             "haulProbability": 59,
             "blankProbability": 1,
-            "variance": 287.4
+            "variance": 256.5
           },
           "reconciliation": {
             "actualScore": 66,
             "netActualScore": 66,
             "insideConfidenceInterval": true,
-            "predictionError": -12.3,
+            "predictionError": -12.5,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -4.1
+            "alphaVsTemplate": -19.2
           }
         },
         "quant_value": {
@@ -19494,7 +19490,7 @@
               "name": "Calvert-Lewin",
               "team": "LEE",
               "position": "FWD",
-              "projectedXp": 3.8,
+              "projectedXp": 4,
               "actualPoints": 6,
               "played": true
             },
@@ -19582,7 +19578,7 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 67.3,
+            "meanXp": 67.4,
             "median": 67,
             "p10": 49,
             "p90": 86,
@@ -19592,16 +19588,16 @@
             ],
             "haulProbability": 31,
             "blankProbability": 3,
-            "variance": 213.4
+            "variance": 211.2
           },
           "reconciliation": {
             "actualScore": 96,
             "netActualScore": 96,
             "insideConfidenceInterval": false,
-            "predictionError": 28.7,
+            "predictionError": 28.6,
             "haulAchieved": true,
             "blankOccurred": false,
-            "alphaVsTemplate": 25.9
+            "alphaVsTemplate": 10.8
           }
         },
         "template_safe": {
@@ -19733,7 +19729,7 @@
               "name": "Barry",
               "team": "EVE",
               "position": "FWD",
-              "projectedXp": 4.4,
+              "projectedXp": 4.3,
               "actualPoints": 1,
               "played": true
             },
@@ -19765,26 +19761,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 80.5,
-            "median": 81,
+            "meanXp": 79.6,
+            "median": 79,
             "p10": 60,
             "p90": 100,
             "confidenceInterval": [
               60,
               100
             ],
-            "haulProbability": 67,
+            "haulProbability": 63,
             "blankProbability": 0,
-            "variance": 232.1
+            "variance": 254
           },
           "reconciliation": {
             "actualScore": 73,
             "netActualScore": 73,
             "insideConfidenceInterval": true,
-            "predictionError": -7.5,
+            "predictionError": -6.6,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 2.9
+            "alphaVsTemplate": -12.2
           }
         },
         "template_aggressive": {
@@ -19948,26 +19944,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 77.2,
+            "meanXp": 77.4,
             "median": 77,
-            "p10": 58,
+            "p10": 59,
             "p90": 97,
             "confidenceInterval": [
-              58,
+              59,
               97
             ],
-            "haulProbability": 56,
-            "blankProbability": 1,
-            "variance": 239.3
+            "haulProbability": 57,
+            "blankProbability": 0,
+            "variance": 234.5
           },
           "reconciliation": {
             "actualScore": 50,
             "netActualScore": 50,
             "insideConfidenceInterval": false,
-            "predictionError": -27.2,
+            "predictionError": -27.4,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": -20.1
+            "alphaVsTemplate": -35.2
           }
         },
         "template_value": {
@@ -20099,7 +20095,7 @@
               "name": "Barry",
               "team": "EVE",
               "position": "FWD",
-              "projectedXp": 4.4,
+              "projectedXp": 4.3,
               "actualPoints": 1,
               "played": true
             },
@@ -20131,26 +20127,26 @@
             "hitCost": 0
           },
           "monteCarlo": {
-            "meanXp": 81.3,
-            "median": 81,
-            "p10": 63,
-            "p90": 102,
+            "meanXp": 79.4,
+            "median": 80,
+            "p10": 59,
+            "p90": 100,
             "confidenceInterval": [
-              63,
-              102
+              59,
+              100
             ],
-            "haulProbability": 66,
-            "blankProbability": 0,
-            "variance": 261.5
+            "haulProbability": 61,
+            "blankProbability": 1,
+            "variance": 259
           },
           "reconciliation": {
             "actualScore": 73,
             "netActualScore": 73,
             "insideConfidenceInterval": true,
-            "predictionError": -8.3,
+            "predictionError": -6.4,
             "haulAchieved": false,
             "blankOccurred": false,
-            "alphaVsTemplate": 2.9
+            "alphaVsTemplate": -12.2
           }
         }
       }
